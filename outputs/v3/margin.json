@@ -1,0 +1,1 @@
+{"threshold": 0.46, "tp": 3, "fp": 8, "fn": 12, "tn": 114, "precision": 0.2727272727272727, "recall": 0.2, "f1": 0.23076923076923078, "specificity": 0.9344262295081968, "fpr": 0.06557377049180324, "balanced": 0.5672131147540984, "healthy": 1, "other": 7, "pad": 0.5, "split": "val", "proposed": 129, "tomb_proposed": 14, "avg_ms": 137.91059602325655, "peak": 545.82421875}

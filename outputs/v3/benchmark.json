@@ -1,0 +1,11 @@
+{
+  "file": "datasets/boards/images/0b05df7b-f237730c-IMG20250423064210.jpg",
+  "count": 64,
+  "signals": 52,
+  "pad": 0.5,
+  "threshold": 0.46,
+  "loc_ms": 1750.9753079998518,
+  "roi_ms": 99.47827567189194,
+  "total_ms": 15280.60251199986,
+  "peak_mib": 506.94140625
+}

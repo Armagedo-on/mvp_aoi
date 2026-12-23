@@ -15,4 +15,5 @@ Invoke-ProjectPython -m pip check
 Invoke-ProjectPython -m scripts.check_environment
 Invoke-ProjectPython -m scripts.download_assets
 Invoke-ProjectPython -m scripts.download_v2
+Invoke-ProjectPython -m scripts.download_v3
 Invoke-ProjectPython check_pc.py

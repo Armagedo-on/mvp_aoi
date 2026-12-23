@@ -1,0 +1,1103 @@
+{
+  "status": "REVIEW REQUIRED",
+  "boxes": [],
+  "reason": "reference coordinates",
+  "inliers": 5000,
+  "ratio": 1.0,
+  "median_error_px": 0.0,
+  "coverage": 1.0,
+  "homography": [
+    [
+      1.0000000000000018,
+      7.410019998749273e-16,
+      -2.329843099654429e-12
+    ],
+    [
+      4.536112259094551e-16,
+      1.0000000000000016,
+      -1.6016980389954456e-12
+    ],
+    [
+      2.5708584328713325e-19,
+      2.7933434641720793e-19,
+      1.0
+    ]
+  ],
+  "checks": [
+    {
+      "id": "1_a",
+      "box": [
+        769,
+        366,
+        1366,
+        569
+      ],
+      "ncc": 0.9999999403953552,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "2_a",
+      "box": [
+        1387,
+        366,
+        1987,
+        560
+      ],
+      "ncc": 0.9999999403953552,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "3_b",
+      "box": [
+        2097,
+        501,
+        2149,
+        670
+      ],
+      "ncc": 0.999997615814209,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "4_b",
+      "box": [
+        2166,
+        507,
+        2219,
+        680
+      ],
+      "ncc": 0.9999986886978149,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "5_c",
+      "box": [
+        2261,
+        484,
+        2376,
+        727
+      ],
+      "ncc": 0.9999980926513672,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "6_6",
+      "box": [
+        2378,
+        393,
+        2660,
+        763
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "7_c",
+      "box": [
+        2688,
+        375,
+        2790,
+        594
+      ],
+      "status": "NOT INSPECTED",
+      "truth": "normal",
+      "decision": "NA"
+    },
+    {
+      "id": "8_d",
+      "box": [
+        2872,
+        382,
+        3031,
+        433
+      ],
+      "ncc": 0.999999463558197,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "9_d",
+      "box": [
+        2860,
+        443,
+        3034,
+        502
+      ],
+      "ncc": 0.999998927116394,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "10_p",
+      "box": [
+        2787,
+        587,
+        2999,
+        666
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "11_q",
+      "box": [
+        3015,
+        505,
+        3185,
+        821
+      ],
+      "ncc": 0.999999463558197,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "12_r",
+      "box": [
+        2693,
+        654,
+        3005,
+        769
+      ],
+      "ncc": 0.9999998807907104,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "13_s",
+      "box": [
+        643,
+        572,
+        755,
+        801
+      ],
+      "ncc": 0.9999991059303284,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "14_t",
+      "box": [
+        896,
+        643,
+        1057,
+        837
+      ],
+      "ncc": 0.9999999403953552,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "15_e",
+      "box": [
+        1450,
+        777,
+        1515,
+        911
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "16_k",
+      "box": [
+        1507,
+        784,
+        1666,
+        963
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "17_u",
+      "box": [
+        1913,
+        651,
+        2040,
+        998
+      ],
+      "ncc": 0.9999995231628418,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "18_v",
+      "box": [
+        2092,
+        968,
+        2228,
+        1040
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "19_w",
+      "box": [
+        2260,
+        1070,
+        2483,
+        1166
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "20_f",
+      "box": [
+        2364,
+        884,
+        2474,
+        1011
+      ],
+      "ncc": 0.999999463558197,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "21_g",
+      "box": [
+        2517,
+        725,
+        2890,
+        1082
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "22_g",
+      "box": [
+        2888,
+        816,
+        3263,
+        1186
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "23_h",
+      "box": [
+        626,
+        1015,
+        828,
+        1382
+      ],
+      "ncc": 0.9999969601631165,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "24_h",
+      "box": [
+        619,
+        1403,
+        811,
+        1778
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "25_f",
+      "box": [
+        872,
+        2305,
+        999,
+        2391
+      ],
+      "ncc": 0.9999996423721313,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "26_f",
+      "box": [
+        1447,
+        2238,
+        1562,
+        2361
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "27_x",
+      "box": [
+        1566,
+        2240,
+        2001,
+        2370
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "28_i",
+      "box": [
+        1910,
+        1895,
+        2099,
+        2098
+      ],
+      "ncc": 0.9999998807907104,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "29_i",
+      "box": [
+        1737,
+        1951,
+        1919,
+        2157
+      ],
+      "ncc": 0.9999998211860657,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "30_i",
+      "box": [
+        1590,
+        2057,
+        1784,
+        2266
+      ],
+      "ncc": 0.9999997615814209,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "31_j",
+      "box": [
+        1775,
+        2143,
+        1896,
+        2266
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "32_j",
+      "box": [
+        1894,
+        2110,
+        2013,
+        2238
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "33_e",
+      "box": [
+        1378,
+        1172,
+        1442,
+        1305
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "34_k",
+      "box": [
+        2322,
+        1998,
+        2478,
+        2169
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "35_k",
+      "box": [
+        2463,
+        1993,
+        2610,
+        2151
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "36_i",
+      "box": [
+        2631,
+        1969,
+        2828,
+        2193
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "37_i",
+      "box": [
+        2813,
+        1963,
+        3022,
+        2184
+      ],
+      "ncc": 0.9999998807907104,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "38_l",
+      "box": [
+        2254,
+        2247,
+        2640,
+        2384
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "39_l",
+      "box": [
+        2690,
+        2274,
+        3086,
+        2402
+      ],
+      "ncc": 0.999998927116394,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "40_l",
+      "box": [
+        2613,
+        1673,
+        3001,
+        1782
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "41_y",
+      "box": [
+        2417,
+        1148,
+        2546,
+        1516
+      ],
+      "ncc": 0.9999995827674866,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "42_z",
+      "box": [
+        3093,
+        1741,
+        3174,
+        1882
+      ],
+      "ncc": 0.9999992251396179,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "43_m",
+      "box": [
+        3031,
+        1891,
+        3158,
+        2057
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "44_m",
+      "box": [
+        3025,
+        2072,
+        3163,
+        2220
+      ],
+      "ncc": 0.9999997615814209,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "45_i",
+      "box": [
+        1149,
+        1801,
+        1278,
+        1934
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "47_n",
+      "box": [
+        1394,
+        1934,
+        1497,
+        2007
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "48_n",
+      "box": [
+        1419,
+        2054,
+        1501,
+        2136
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "49_aa",
+      "box": [
+        1287,
+        1710,
+        1378,
+        1787
+      ],
+      "ncc": 0.9999998211860657,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "46_n",
+      "box": [
+        2263,
+        1663,
+        2376,
+        1743
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "50_n",
+      "box": [
+        2234,
+        1745,
+        2338,
+        1810
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "51_n",
+      "box": [
+        2240,
+        1817,
+        2340,
+        1891
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "52_ab",
+      "box": [
+        2253,
+        1269,
+        2317,
+        1370
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "53_ac",
+      "box": [
+        2802,
+        1913,
+        3028,
+        1972
+      ],
+      "ncc": 0.9999997615814209,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "54_ad",
+      "box": [
+        2019,
+        2119,
+        2066,
+        2307
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "55_l",
+      "box": [
+        1619,
+        1752,
+        1987,
+        1890
+      ],
+      "ncc": 0.9999998807907104,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "56_ae",
+      "box": [
+        1990,
+        1734,
+        2167,
+        1895
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "57_af",
+      "box": [
+        2552,
+        1095,
+        2766,
+        1610
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "58_i",
+      "box": [
+        2757,
+        1495,
+        2884,
+        1622
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "59_o",
+      "box": [
+        1675,
+        613,
+        1781,
+        695
+      ],
+      "ncc": 1.0,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "60_o",
+      "box": [
+        1443,
+        613,
+        1547,
+        698
+      ],
+      "ncc": 0.9999997019767761,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    }
+  ],
+  "ms": 548.0651949999356
+}

@@ -1,0 +1,1274 @@
+{
+  "status": "REVIEW REQUIRED",
+  "boxes": [
+    {
+      "name": "anomaly",
+      "id": "4_b",
+      "box": [
+        2166,
+        507,
+        2219,
+        680
+      ],
+      "ncc": 0.5127630233764648,
+      "delta": [
+        -2,
+        -7
+      ],
+      "changed": 0.12989420874686444,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "anomaly",
+      "id": "10_p",
+      "box": [
+        2787,
+        587,
+        2999,
+        666
+      ],
+      "ncc": 0.22933758795261383,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.1590637688082159,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "anomaly",
+      "id": "16_k",
+      "box": [
+        1507,
+        784,
+        1666,
+        963
+      ],
+      "ncc": 0.3430063724517822,
+      "delta": [
+        25,
+        9
+      ],
+      "changed": 0.3744070833772531,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "anomaly",
+      "id": "17_u",
+      "box": [
+        1913,
+        651,
+        2040,
+        998
+      ],
+      "ncc": 0.5849639177322388,
+      "delta": [
+        -20,
+        2
+      ],
+      "changed": 0.10892010256642992,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "anomaly",
+      "id": "28_i",
+      "box": [
+        1910,
+        1895,
+        2099,
+        2098
+      ],
+      "ncc": 0.8760692477226257,
+      "delta": [
+        6,
+        21
+      ],
+      "changed": 0.3131336825918107,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "anomaly",
+      "id": "34_k",
+      "box": [
+        2322,
+        1998,
+        2478,
+        2169
+      ],
+      "ncc": 0.6808648705482483,
+      "delta": [
+        25,
+        -5
+      ],
+      "changed": 0.37025790973159395,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "anomaly",
+      "id": "36_i",
+      "box": [
+        2631,
+        1969,
+        2828,
+        2193
+      ],
+      "ncc": 0.35554054379463196,
+      "delta": [
+        1,
+        -1
+      ],
+      "changed": 0.17102519941986946,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "anomaly",
+      "id": "38_l",
+      "box": [
+        2254,
+        2247,
+        2640,
+        2384
+      ],
+      "ncc": 0.6000023484230042,
+      "delta": [
+        -1,
+        -22
+      ],
+      "changed": 0.05491471578230778,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "anomaly",
+      "id": "41_y",
+      "box": [
+        2417,
+        1148,
+        2546,
+        1516
+      ],
+      "ncc": 0.5534970760345459,
+      "delta": [
+        -21,
+        44
+      ],
+      "changed": 0.30295753286147625,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "anomaly",
+      "id": "53_ac",
+      "box": [
+        2802,
+        1913,
+        3028,
+        1972
+      ],
+      "ncc": 0.39179426431655884,
+      "delta": [
+        0,
+        -1
+      ],
+      "changed": 0.25948702564871756,
+      "status": "REVIEW REQUIRED"
+    }
+  ],
+  "reason": "reference coordinates",
+  "inliers": 3142,
+  "ratio": 0.9273907910271547,
+  "median_error_px": 0.21696355938911438,
+  "coverage": 1.0,
+  "homography": [
+    [
+      1.0011654211824819,
+      5.649792963700337e-05,
+      -1.0733306465278638
+    ],
+    [
+      0.0005691060619488255,
+      1.000843579139954,
+      -1.7077983872931903
+    ],
+    [
+      2.4122768392933497e-07,
+      4.1164784444357695e-08,
+      1.0
+    ]
+  ],
+  "checks": [
+    {
+      "id": "1_a",
+      "box": [
+        769,
+        366,
+        1366,
+        569
+      ],
+      "ncc": 0.9875227808952332,
+      "delta": [
+        -1,
+        -3
+      ],
+      "changed": 0.038633231840648236,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "2_a",
+      "box": [
+        1387,
+        366,
+        1987,
+        560
+      ],
+      "ncc": 0.9732555150985718,
+      "delta": [
+        -1,
+        4
+      ],
+      "changed": 0.07207903780068728,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "3_b",
+      "box": [
+        2097,
+        501,
+        2149,
+        670
+      ],
+      "ncc": 0.7558280229568481,
+      "delta": [
+        -6,
+        0
+      ],
+      "changed": 0.05109239872553482,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "4_b",
+      "box": [
+        2166,
+        507,
+        2219,
+        680
+      ],
+      "ncc": 0.5127630233764648,
+      "delta": [
+        -2,
+        -7
+      ],
+      "changed": 0.12989420874686444,
+      "status": "REVIEW REQUIRED",
+      "truth": "normal",
+      "decision": "FP"
+    },
+    {
+      "id": "5_c",
+      "box": [
+        2261,
+        484,
+        2376,
+        727
+      ],
+      "ncc": 0.9959460496902466,
+      "delta": [
+        0,
+        -1
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "6_6",
+      "box": [
+        2378,
+        393,
+        2660,
+        763
+      ],
+      "ncc": 0.9897716641426086,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.00039294613762698866,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "7_c",
+      "box": [
+        2688,
+        375,
+        2790,
+        594
+      ],
+      "status": "NOT INSPECTED",
+      "truth": "normal",
+      "decision": "NA"
+    },
+    {
+      "id": "8_d",
+      "box": [
+        2872,
+        382,
+        3031,
+        433
+      ],
+      "ncc": 0.9543337821960449,
+      "delta": [
+        -1,
+        -5
+      ],
+      "changed": 0.03872240720187446,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "9_d",
+      "box": [
+        2860,
+        443,
+        3034,
+        502
+      ],
+      "ncc": 0.9830756783485413,
+      "delta": [
+        -2,
+        -4
+      ],
+      "changed": 0.012565751022793687,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "10_p",
+      "box": [
+        2787,
+        587,
+        2999,
+        666
+      ],
+      "ncc": 0.22933758795261383,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.1590637688082159,
+      "status": "REVIEW REQUIRED",
+      "truth": "normal",
+      "decision": "FP"
+    },
+    {
+      "id": "11_q",
+      "box": [
+        3015,
+        505,
+        3185,
+        821
+      ],
+      "ncc": 0.9821367263793945,
+      "delta": [
+        -1,
+        -1
+      ],
+      "changed": 0.002736411020104244,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "12_r",
+      "box": [
+        2693,
+        654,
+        3005,
+        769
+      ],
+      "ncc": 0.9871333241462708,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.023160535117056857,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "13_s",
+      "box": [
+        643,
+        572,
+        755,
+        801
+      ],
+      "ncc": 0.9898041486740112,
+      "delta": [
+        0,
+        1
+      ],
+      "changed": 0.032088271990018714,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "14_t",
+      "box": [
+        896,
+        643,
+        1057,
+        837
+      ],
+      "ncc": 0.9742968082427979,
+      "delta": [
+        11,
+        -2
+      ],
+      "changed": 0.20202343599923162,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "15_e",
+      "box": [
+        1450,
+        777,
+        1515,
+        911
+      ],
+      "ncc": 0.6614285707473755,
+      "delta": [
+        -1,
+        0
+      ],
+      "changed": 0.05637198622273249,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "16_k",
+      "box": [
+        1507,
+        784,
+        1666,
+        963
+      ],
+      "ncc": 0.3430063724517822,
+      "delta": [
+        25,
+        9
+      ],
+      "changed": 0.3744070833772531,
+      "status": "REVIEW REQUIRED",
+      "truth": "normal",
+      "decision": "FP"
+    },
+    {
+      "id": "17_u",
+      "box": [
+        1913,
+        651,
+        2040,
+        998
+      ],
+      "ncc": 0.5849639177322388,
+      "delta": [
+        -20,
+        2
+      ],
+      "changed": 0.10892010256642992,
+      "status": "REVIEW REQUIRED",
+      "truth": "normal",
+      "decision": "FP"
+    },
+    {
+      "id": "18_v",
+      "box": [
+        2092,
+        968,
+        2228,
+        1040
+      ],
+      "ncc": 0.943088948726654,
+      "delta": [
+        -1,
+        2
+      ],
+      "changed": 0.00479983660130719,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "19_w",
+      "box": [
+        2260,
+        1070,
+        2483,
+        1166
+      ],
+      "ncc": 0.9369692206382751,
+      "delta": [
+        -1,
+        -3
+      ],
+      "changed": 0.11589125560538116,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "20_f",
+      "box": [
+        2364,
+        884,
+        2474,
+        1011
+      ],
+      "ncc": 0.9994298219680786,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "21_g",
+      "box": [
+        2517,
+        725,
+        2890,
+        1082
+      ],
+      "ncc": 0.9709143042564392,
+      "delta": [
+        5,
+        4
+      ],
+      "changed": 0.030962519055879725,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "22_g",
+      "box": [
+        2888,
+        816,
+        3263,
+        1186
+      ],
+      "ncc": 0.9926151037216187,
+      "delta": [
+        1,
+        0
+      ],
+      "changed": 0.007163963963963964,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "23_h",
+      "box": [
+        626,
+        1015,
+        828,
+        1382
+      ],
+      "ncc": 0.9971812963485718,
+      "delta": [
+        -1,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "24_h",
+      "box": [
+        619,
+        1403,
+        811,
+        1778
+      ],
+      "ncc": 0.9889024496078491,
+      "delta": [
+        -4,
+        3
+      ],
+      "changed": 0.0017777777777777779,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "25_f",
+      "box": [
+        872,
+        2305,
+        999,
+        2391
+      ],
+      "ncc": 0.9973686337471008,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "26_f",
+      "box": [
+        1447,
+        2238,
+        1562,
+        2361
+      ],
+      "ncc": 0.9991148710250854,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "27_x",
+      "box": [
+        1566,
+        2240,
+        2001,
+        2370
+      ],
+      "ncc": 0.9273637533187866,
+      "delta": [
+        0,
+        -1
+      ],
+      "changed": 0.07204244031830238,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "28_i",
+      "box": [
+        1910,
+        1895,
+        2099,
+        2098
+      ],
+      "ncc": 0.8760692477226257,
+      "delta": [
+        6,
+        21
+      ],
+      "changed": 0.3131336825918107,
+      "status": "REVIEW REQUIRED",
+      "truth": "normal",
+      "decision": "FP"
+    },
+    {
+      "id": "29_i",
+      "box": [
+        1737,
+        1951,
+        1919,
+        2157
+      ],
+      "ncc": 0.977546215057373,
+      "delta": [
+        -1,
+        -1
+      ],
+      "changed": 0.005281126640349941,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "30_i",
+      "box": [
+        1590,
+        2057,
+        1784,
+        2266
+      ],
+      "ncc": 0.9840721487998962,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.019632022887584474,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "31_j",
+      "box": [
+        1775,
+        2143,
+        1896,
+        2266
+      ],
+      "ncc": 0.9766436219215393,
+      "delta": [
+        0,
+        -2
+      ],
+      "changed": 0.03816434858563462,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "32_j",
+      "box": [
+        1894,
+        2110,
+        2013,
+        2238
+      ],
+      "ncc": 0.9780862331390381,
+      "delta": [
+        0,
+        -1
+      ],
+      "changed": 0.00860031512605042,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "33_e",
+      "box": [
+        1378,
+        1172,
+        1442,
+        1305
+      ],
+      "ncc": 0.9961325526237488,
+      "delta": [
+        0,
+        -1
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "34_k",
+      "box": [
+        2322,
+        1998,
+        2478,
+        2169
+      ],
+      "ncc": 0.6808648705482483,
+      "delta": [
+        25,
+        -5
+      ],
+      "changed": 0.37025790973159395,
+      "status": "REVIEW REQUIRED",
+      "truth": "normal",
+      "decision": "FP"
+    },
+    {
+      "id": "35_k",
+      "box": [
+        2463,
+        1993,
+        2610,
+        2151
+      ],
+      "ncc": 0.9058660268783569,
+      "delta": [
+        4,
+        0
+      ],
+      "changed": 0.16158615344872126,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "36_i",
+      "box": [
+        2631,
+        1969,
+        2828,
+        2193
+      ],
+      "ncc": 0.35554054379463196,
+      "delta": [
+        1,
+        -1
+      ],
+      "changed": 0.17102519941986946,
+      "status": "REVIEW REQUIRED",
+      "truth": "normal",
+      "decision": "FP"
+    },
+    {
+      "id": "37_i",
+      "box": [
+        2813,
+        1963,
+        3022,
+        2184
+      ],
+      "ncc": 0.9274188876152039,
+      "delta": [
+        1,
+        -2
+      ],
+      "changed": 0.04905929983329364,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "38_l",
+      "box": [
+        2254,
+        2247,
+        2640,
+        2384
+      ],
+      "ncc": 0.6000023484230042,
+      "delta": [
+        -1,
+        -22
+      ],
+      "changed": 0.05491471578230778,
+      "status": "REVIEW REQUIRED",
+      "truth": "normal",
+      "decision": "FP"
+    },
+    {
+      "id": "39_l",
+      "box": [
+        2690,
+        2274,
+        3086,
+        2402
+      ],
+      "ncc": 0.7674033045768738,
+      "delta": [
+        1,
+        -20
+      ],
+      "changed": 0.016749526515151516,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "40_l",
+      "box": [
+        2613,
+        1673,
+        3001,
+        1782
+      ],
+      "ncc": 0.8964165449142456,
+      "delta": [
+        -8,
+        7
+      ],
+      "changed": 0.014730918376998013,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "41_y",
+      "box": [
+        2417,
+        1148,
+        2546,
+        1516
+      ],
+      "ncc": 0.5534970760345459,
+      "delta": [
+        -21,
+        44
+      ],
+      "changed": 0.30295753286147625,
+      "status": "REVIEW REQUIRED",
+      "truth": "normal",
+      "decision": "FP"
+    },
+    {
+      "id": "42_z",
+      "box": [
+        3093,
+        1741,
+        3174,
+        1882
+      ],
+      "ncc": 0.9654045104980469,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.03659924700113825,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "43_m",
+      "box": [
+        3031,
+        1891,
+        3158,
+        2057
+      ],
+      "ncc": 0.9966972470283508,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0001897353192296746,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "44_m",
+      "box": [
+        3025,
+        2072,
+        3163,
+        2220
+      ],
+      "ncc": 0.9976441264152527,
+      "delta": [
+        0,
+        1
+      ],
+      "changed": 0.00626713670191931,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "45_i",
+      "box": [
+        1149,
+        1801,
+        1278,
+        1934
+      ],
+      "ncc": 0.8216317892074585,
+      "delta": [
+        3,
+        -1
+      ],
+      "changed": 0.09652037069417731,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "47_n",
+      "box": [
+        1394,
+        1934,
+        1497,
+        2007
+      ],
+      "ncc": 0.980983316898346,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "rotated",
+      "decision": "FN"
+    },
+    {
+      "id": "48_n",
+      "box": [
+        1419,
+        2054,
+        1501,
+        2136
+      ],
+      "ncc": 0.9870077967643738,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "rotated",
+      "decision": "FN"
+    },
+    {
+      "id": "49_aa",
+      "box": [
+        1287,
+        1710,
+        1378,
+        1787
+      ],
+      "ncc": 0.9978828430175781,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "46_n",
+      "box": [
+        2263,
+        1663,
+        2376,
+        1743
+      ],
+      "ncc": 0.8826996088027954,
+      "delta": [
+        -2,
+        0
+      ],
+      "changed": 0.019469026548672566,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "50_n",
+      "box": [
+        2234,
+        1745,
+        2338,
+        1810
+      ],
+      "ncc": 0.9819267988204956,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0008875739644970414,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "51_n",
+      "box": [
+        2240,
+        1817,
+        2340,
+        1891
+      ],
+      "ncc": 0.9864213466644287,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.00013513513513513514,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "52_ab",
+      "box": [
+        2253,
+        1269,
+        2317,
+        1370
+      ],
+      "ncc": 0.9555131793022156,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0012376237623762376,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "53_ac",
+      "box": [
+        2802,
+        1913,
+        3028,
+        1972
+      ],
+      "ncc": 0.39179426431655884,
+      "delta": [
+        0,
+        -1
+      ],
+      "changed": 0.25948702564871756,
+      "status": "REVIEW REQUIRED",
+      "truth": "missing",
+      "decision": "TP"
+    },
+    {
+      "id": "54_ad",
+      "box": [
+        2019,
+        2119,
+        2066,
+        2307
+      ],
+      "ncc": 0.9756395220756531,
+      "delta": [
+        -1,
+        0
+      ],
+      "changed": 0.0021502942507922135,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "55_l",
+      "box": [
+        1619,
+        1752,
+        1987,
+        1890
+      ],
+      "ncc": 0.7432300448417664,
+      "delta": [
+        0,
+        22
+      ],
+      "changed": 0.14792060491493383,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "56_ae",
+      "box": [
+        1990,
+        1734,
+        2167,
+        1895
+      ],
+      "ncc": 0.913065493106842,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0216864933150858,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "57_af",
+      "box": [
+        2552,
+        1095,
+        2766,
+        1610
+      ],
+      "ncc": 0.9285044074058533,
+      "delta": [
+        0,
+        1
+      ],
+      "changed": 0.012639506396878686,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "58_i",
+      "box": [
+        2757,
+        1495,
+        2884,
+        1622
+      ],
+      "ncc": 0.864284873008728,
+      "delta": [
+        -1,
+        -2
+      ],
+      "changed": 0.10924421848843698,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "59_o",
+      "box": [
+        1675,
+        613,
+        1781,
+        695
+      ],
+      "ncc": 0.9954721927642822,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    },
+    {
+      "id": "60_o",
+      "box": [
+        1443,
+        613,
+        1547,
+        698
+      ],
+      "ncc": 0.9945452809333801,
+      "delta": [
+        0,
+        0
+      ],
+      "changed": 0.0,
+      "status": "NO SIGNAL",
+      "truth": "normal",
+      "decision": "TN"
+    }
+  ],
+  "ms": 515.8422980000523
+}

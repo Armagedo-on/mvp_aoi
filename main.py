@@ -419,6 +419,59 @@ class Window(QWidget):
 if __name__ == "__main__":
     app = QApplication([])
     win = Window()
+    if "--legacy" not in sys.argv and "--roi" not in sys.argv:
+        from PySide6.QtWidgets import QTabWidget
+
+        from board import ROOT as V3
+        from board_ui import Boards
+
+        class Tabs(QTabWidget):
+            def closeEvent(self, event):
+                if boards.worker.isRunning() or win.worker.isRunning():
+                    event.ignore()
+                else:
+                    event.accept()
+
+        tabs = Tabs()
+        tabs.setWindowTitle("SMT-AOI-MVP V3")
+        tabs.resize(1220, 900)
+        tabs.setStyleSheet(
+            win.styleSheet()
+            + "QTabBar::tab {padding:10px;background:#20364a;color:white} QTabBar::tab:selected {color:#58e6bf}"
+        )
+        boards = Boards(View)
+        tabs.addTab(boards, "Инспекция платы")
+        tabs.addTab(win, "Экспериментальный baseline V2")
+        tabs.currentChanged.connect(
+            lambda i: (
+                setattr(win.worker, "model", None)
+                if i == 0 and not win.worker.isRunning()
+                else None
+            )
+        )
+        boards.worker.started.connect(lambda: tabs.setTabEnabled(1, False))
+        boards.worker.finished.connect(lambda: tabs.setTabEnabled(1, True))
+        win.worker.started.connect(lambda: tabs.setTabEnabled(0, False))
+        win.worker.finished.connect(lambda: tabs.setTabEnabled(0, True))
+        tabs.show()
+        if "--screenshot" in sys.argv:
+            mode = 2 if "--reference" in sys.argv else 1 if "--types" in sys.argv else 0
+            boards.mode.setCurrentIndex(mode)
+            boards.demo()
+
+            def snap():
+                path = V3 / "screens" / f"mode{mode}.png"
+                path.parent.mkdir(parents=True, exist_ok=True)
+                print(boards.status.text())
+                app.exit(
+                    0
+                    if boards.export.isEnabled() and tabs.grab().save(str(path))
+                    else 1
+                )
+
+            boards.worker.finished.connect(lambda: QTimer.singleShot(300, snap))
+            boards.start()
+        sys.exit(app.exec())
     win.show()
     if "--screenshot" in sys.argv:
 

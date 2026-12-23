@@ -9,7 +9,7 @@ import numpy as np
 from aoi import OUT, draw, png, read
 
 
-def compare(ref, im):
+def register(ref, im):
     def gray(a):
         return cv.cvtColor(a, cv.COLOR_BGR2GRAY)
 
@@ -40,7 +40,28 @@ def compare(ref, im):
     valid = cv.warpPerspective(np.full(im.shape[:2], 255, np.uint8), H, (w, h))
     if cv.countNonZero(valid) < 0.85 * w * h:
         return None, result
-    aligned = cv.warpPerspective(im, H, (w, h))
+    errors = np.linalg.norm(
+        cv.perspectiveTransform(src[inside, None, :], H)[:, 0] - dst[inside], axis=1
+    )
+    result["median_error_px"] = float(np.median(errors))
+    result["coverage"] = float(cv.countNonZero(valid) / (w * h))
+    if result["median_error_px"] > 2.0:
+        return None, result
+    result["homography"] = H.tolist()
+    return cv.warpPerspective(im, H, (w, h)), result
+
+
+def compare(ref, im):
+    def gray(a):
+        return cv.cvtColor(a, cv.COLOR_BGR2GRAY)
+
+    aligned, result = register(ref, im)
+    if aligned is None:
+        return None, result
+    h, w = ref.shape[:2]
+    valid = cv.warpPerspective(
+        np.full(im.shape[:2], 255, np.uint8), np.array(result["homography"]), (w, h)
+    )
 
     def blur(a):
         return cv.GaussianBlur(gray(a), (7, 7), 0)

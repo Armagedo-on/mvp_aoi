@@ -104,6 +104,14 @@ def main():
         if actual.split("+")[0] != expected:
             errors.append(f"{name} требуется {expected}, найдено {actual}")
     for fn, digest in [
+        (
+            "any_best.pt",
+            "1065cdb4a32d65799b6308dc267ec9c66a1a0d261293738417bff316697725ec",
+        ),
+        (
+            "fine_best.pt",
+            "79a0f399c2fb33a89c8036f1ebc52a6fa2f1785c520cae53f6dccd8548661208",
+        ),
         ("best.pt", "78ab4614411aff641756a077a862749488f30509aa5a06cfacd64f64f44246c6"),
         (
             "assembly.onnx",

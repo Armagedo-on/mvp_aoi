@@ -1,0 +1,7 @@
+pair,reference,image,old_regions,alignment,status,regions,ms,peak,TP,FP,FN,TN,NA
+nano,nano/1,nano/1.1,43,True,REVIEW REQUIRED,10,515.8422980000523,271.546875,1,9,2,47,1
+control,nano/1,nano/1,0,True,REVIEW REQUIRED,0,548.0651949999356,333.15625,0,0,0,59,1
+normal,visa/normal,visa/false-alarm,33,True,REVIEW REQUIRED,17,230.94353000010415,333.15625,,,,,
+anomaly,visa/normal,visa/anomaly,0,False,NOT INSPECTED,0,227.32280400009586,333.15625,,,,,
+roland,golden,inspect,1,True,NO SIGNAL,0,266.68260500014185,333.15625,,,,,
+reject,visa/normal,nano/1,0,False,NOT INSPECTED,0,359.5028120000734,333.15625,,,,,

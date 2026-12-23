@@ -39,3 +39,19 @@
 Повторно проверены leiruoshan (в дереве только описание и иллюстрации), UniPCB (нет подходящих весов), ParsaVictor (best.pt). Репозитории lyh111222 и furkanulger использованы дополнительно для отдельных тестов. Для остальных кандидатов затраты ОЗУ без запуска неизвестны. Лицензии на сторонние фото необходимо проверить до распространения. Код сторонних проектов не копировался.
 
 При обращениях к Hugging Face, Roboflow Universe, Kaggle, Zenodo, Mendeley Data, Papers with Code и OpenAlex запросы отклонил сетевой прокси (403). По этим площадкам нельзя утверждать отсутствие готовых моделей. Новые загрузки V2 ограничены параметром download_limit_mb (2000 МБ на запуск). Весь архив VisA не запрашивался для скачивания.
+
+## Этап 3
+
+Фиксированные версии GitHub и пути перечислены в scripts/download_v3.py, перечни фотографий в scripts/native.txt и scripts/boards.txt. Условия публикации фотографий нужно проверить отдельно.
+
+|Проект|Вход|Реальные данные|Веса|Родной test|Классы|Лицензия|CPU|Статус запуска|
+|---|---|---|---|---|---|---|---|---|
+|[ParsaVictor components](https://github.com/ParsaVictor/pcb-component-detection-yolo26)|Плата|6 samples|any_best.pt, fine_best.pt|[HF](https://huggingface.co/datasets/ParsaVictor/pcb-component-detection) 403|компонент, 13 типов|MIT код, Roboflow CC BY 4.0, Ultralytics AGPL|да|VERIFIED для локализации any на внешней разметке, fine EXPERIMENTAL|
+|[ParsaVictor solder](https://github.com/ParsaVictor/pcb-solder-defect-detection-yolo26)|Пайка|чужие samples|best.pt|[HF](https://huggingface.co/ParsaVictor/pcb-solder-defect-detection-yolo26) 403|9, см. отчёт|MIT по автору, Ultralytics AGPL|да|запуск успешен, оценка BLOCKED|
+|[Duybatne](https://github.com/Duybatne/aoi-inspection-system)|RGB 640|SMT v4|assembly.onnx|нет подтверждения|missing, bridge, misaligned, tombstone|конфликт MIT и AGPL|да|REJECTED как основной|
+|[PCBInspect](https://huggingface.co/JcProg/PCBInspect-BodyDefect)|ROI предположительно|не проверены|не получены|не получен|не установлены|не установлена|не проверен|BLOCKED, 403|
+|[NanoNets](https://github.com/LalitPradhan/NanoNetsPCBChecker)|Пара плат|JPEG, происхождение изменений не подтверждено|не нужны|XML 1 и 1.1|позиции, rotated|MIT код, фото неясно|да|EXPERIMENTAL, наш алгоритм|
+|[namdayroi](https://github.com/namdayroi/detect-missing-component-pcb)|Плата|10 видов|использованы только данные|DATASET test|9 категорий YOLO|не установлена|да|оценка рамок|
+|[VisA, примеры WorldOfQuiet](https://github.com/WorldOfQuiet/pcb-anomaly-inspector)|PCB1|3 кадра|не нужны|демо|normal, anomaly|VisA CC BY 4.0|да|EXPERIMENTAL, наш алгоритм|
+
+VisA — Zou et al., SPot-the-Difference, ECCV 2022. [PCB-SAID, Mineo et al.](https://openaccess.thecvf.com/content/ICCV2025W/VISION%2725/papers/Mineo_PCB-SAID_A_Low-Cost_Camera-Based_Dataset_for_Few-Shot_SMD_Assembly_Inspection_ICCVW_2025_paper.pdf) — PDF вернул HTTP 403, получение изображений, прав и меток не подтверждено. UniPCB и RolandWa описаны выше.

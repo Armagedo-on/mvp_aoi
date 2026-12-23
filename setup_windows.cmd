@@ -10,6 +10,7 @@ set "PY=.venv\Scripts\python.exe"
 "%PY%" -m pip install -r requirements.txt || goto failed
 "%PY%" -m scripts.download_assets || goto failed
 "%PY%" -m scripts.download_v2 || goto failed
+"%PY%" -m scripts.download_v3 || goto failed
 "%PY%" check_pc.py || goto failed
 echo Ready. Double-click run_windows.cmd
 pause

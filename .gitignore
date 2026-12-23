@@ -9,3 +9,4 @@ runs/
 profiles/
 pc_check.json
 !outputs/experiments_v2/datasets/
+models/
