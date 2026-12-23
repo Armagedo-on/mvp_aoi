@@ -1,0 +1,19 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "threads": 5,
+  "ram_gib": 33.29,
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "packages": {
+    "torch": "2.16.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "ultralytics": "8.4.254",
+    "opencv-python": "5.1.0.95",
+    "numpy": "2.3.5",
+    "PySide6-Essentials": "6.12.1",
+    "albumentations": "2.0.8",
+    "matplotlib": "3.10.8",
+    "psutil": "7.2.2",
+    "onnxruntime": "1.32.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "YOLO26m",
+  "settings": {
+    "size": 640,
+    "conf": 0.25,
+    "iou": 0.5,
+    "review": 0.1
+  },
+  "status": "REVIEW REQUIRED",
+  "boxes": [
+    {
+      "name": "burn",
+      "score": 0.11380951851606369,
+      "box": [
+        1033.0108642578125,
+        1297.8209228515625,
+        1087.3515625,
+        1353.2159423828125
+      ]
+    }
+  ],
+  "ms": 179.15577599998755,
+  "stages_ms": {
+    "preprocess": 1.2395299999923282,
+    "inference": 176.27828600001294,
+    "postprocess": 0.7944379999855755
+  },
+  "file": "datasets/missing.PNG"
+}

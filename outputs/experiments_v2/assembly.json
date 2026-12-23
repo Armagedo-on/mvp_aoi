@@ -1,0 +1,15 @@
+{
+  "source": "Duybatne/aoi-inspection-system/6623416e12485517805172994517e1333d5c161c/ml/models/pcb_defect_best.onnx",
+  "sha256": "dc451f9958d6219349db315a8bc405fb9e83b9dfa4a25ff109a6440b33a7dd90",
+  "version": "1.32.0",
+  "size": 640,
+  "nms": 0.5,
+  "threshold": 0.25,
+  "classes": [
+    "missing",
+    "bridge",
+    "misaligned",
+    "tombstone"
+  ],
+  "bytes": 12267681
+}

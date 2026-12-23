@@ -1,0 +1,2 @@
+images,objects,tp,fp,fn,precision,recall,f1,map50,map5095
+80,80,0,0,80,0.0,0.0,0.0,0.0,0.0

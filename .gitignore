@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pt
+*.onnx
+datasets/
+.ruff_cache/
+.pytest_cache/
+runs/
+profiles/
+pc_check.json
+!outputs/experiments_v2/datasets/

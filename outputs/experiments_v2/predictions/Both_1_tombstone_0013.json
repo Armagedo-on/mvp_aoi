@@ -1,0 +1,444 @@
+{
+  "model": "Both",
+  "settings": {
+    "size": 640,
+    "conf": 0.25,
+    "iou": 0.5,
+    "review": 0.1,
+    "low_memory": true,
+    "threads": 1,
+    "download_limit_mb": 2000,
+    "tomb": true,
+    "mode": "raw",
+    "tile": 0
+  },
+  "boxes": [
+    {
+      "name": "burn",
+      "score": 0.5942326188087463,
+      "box": [
+        84.19952392578125,
+        67.18543243408203,
+        786.557861328125,
+        837.0
+      ],
+      "original": "burn",
+      "method": "YOLO26m",
+      "ms": 858.5176599999613,
+      "status": "FAIL"
+    },
+    {
+      "name": "misaligned",
+      "original": "misaligned",
+      "score": 0.49194809794425964,
+      "box": [
+        486.5991634368896,
+        785.5618761062622,
+        526.1992853164672,
+        815.4268409729003
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "FAIL"
+    },
+    {
+      "name": "misaligned",
+      "original": "misaligned",
+      "score": 0.16105753183364868,
+      "box": [
+        553.8304563045501,
+        744.6824383735657,
+        576.89470038414,
+        766.0866929054259
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "misaligned",
+      "original": "misaligned",
+      "score": 0.15836191177368164,
+      "box": [
+        755.3694791793823,
+        158.71460916996003,
+        797.6012703895568,
+        196.39452002048492
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "misaligned",
+      "original": "misaligned",
+      "score": 0.1179434061050415,
+      "box": [
+        161.82161175012587,
+        770.0510793685912,
+        196.1998927116394,
+        805.7481184959411
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "misaligned",
+      "original": "misaligned",
+      "score": 0.10703763365745544,
+      "box": [
+        6.113947606086731,
+        603.1626620292664,
+        54.29186950922012,
+        643.7528627872467
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.5525472164154053,
+      "box": [
+        95.7740971326828,
+        451.86071319580077,
+        115.52146521806716,
+        487.85098042488096
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.42601561546325684,
+      "box": [
+        691.9574953079224,
+        144.9727397918701,
+        726.8340385437011,
+        184.6875666618347
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.40575477480888367,
+      "box": [
+        93.42499959468842,
+        224.57381243705748,
+        120.19079446792603,
+        271.14475693702695
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.3591259717941284,
+      "box": [
+        104.3445235490799,
+        411.8349775314331,
+        127.71797021627425,
+        455.49080286026
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.2746233344078064,
+      "box": [
+        685.7192041397094,
+        146.05559241771698,
+        713.5552396774292,
+        183.42060334682463
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.2532311975955963,
+      "box": [
+        765.6625957489014,
+        533.4666486740113,
+        788.3362681388854,
+        573.327231502533
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.24957779049873352,
+      "box": [
+        671.9929201126098,
+        639.9130393981933,
+        692.5037209510803,
+        671.5091156959534
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.2416934072971344,
+      "box": [
+        796.5827347755431,
+        753.5219066619873,
+        810.0350678443908,
+        774.8582322120666
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.22251439094543457,
+      "box": [
+        671.8632883071899,
+        566.4779786109924,
+        692.0614242553711,
+        599.2676413536071
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.21444663405418396,
+      "box": [
+        754.0096223831176,
+        620.910206079483,
+        790.2949536323547,
+        663.2411368846894
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.21159964799880981,
+      "box": [
+        733.0317798614501,
+        807.8055444717406,
+        748.4361731529235,
+        834.0479229927063
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.20508772134780884,
+      "box": [
+        129.8394637584686,
+        123.02746803760527,
+        156.6998383641243,
+        165.85110347270964
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.2034485936164856,
+      "box": [
+        747.6904709815979,
+        358.92444705963135,
+        776.5504700660705,
+        401.3564731121063
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.17631369829177856,
+      "box": [
+        400.55090403556824,
+        0.0,
+        419.7032848834991,
+        39.29095670878887
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.17129716277122498,
+      "box": [
+        312.15777769088743,
+        806.70048122406,
+        344.4115518093109,
+        837.0
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.1602790653705597,
+      "box": [
+        23.126715195178985,
+        0.2963810920715332,
+        56.66416547298431,
+        35.28885160088539
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.1520482301712036,
+      "box": [
+        699.8425254821777,
+        312.705579829216,
+        729.1710030555724,
+        357.6420181274414
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.15053331851959229,
+      "box": [
+        761.3444357872008,
+        159.16921849250792,
+        798.3220679283141,
+        196.12845153808593
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.14289191365242004,
+      "box": [
+        344.0563814163208,
+        785.6199869155884,
+        373.8107521533966,
+        829.7917851448059
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.14280599355697632,
+      "box": [
+        304.06219561100005,
+        14.680377906560897,
+        328.63855798244475,
+        60.241292881965634
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.13205832242965698,
+      "box": [
+        734.8316184997558,
+        807.773775100708,
+        761.1451189041137,
+        835.947859096527
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.11552026867866516,
+      "box": [
+        645.2887681961059,
+        427.8504921913147,
+        667.7807644844055,
+        465.2699820041656
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.11211803555488586,
+      "box": [
+        647.2108949661255,
+        47.42594368457794,
+        684.1403142929076,
+        83.42824416160583
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    },
+    {
+      "name": "tombstone",
+      "original": "tombstone",
+      "score": 0.10079765319824219,
+      "box": [
+        753.4635563850402,
+        535.165032863617,
+        784.7495221138,
+        578.8732217788696
+      ],
+      "method": "Assembly",
+      "ms": 104.65079000005062,
+      "status": "REVIEW REQUIRED"
+    }
+  ],
+  "status": "FAIL",
+  "ms": 965.3193300000567,
+  "methods_ms": {
+    "YOLO26m": 858.5176599999613,
+    "Assembly": 104.65079000005062
+  },
+  "file": "datasets/dataset_v4/test/tombstone/tombstone_0013.jpg"
+}

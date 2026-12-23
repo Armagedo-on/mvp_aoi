@@ -1,0 +1,315 @@
+{"file": "datasets/dataset_v4/test/bridge/bridge_0006.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [], "ms": 642.8890680001587, "peak": 545.734375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0013.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [], "ms": 609.4050960000459, "peak": 545.734375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0020.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [{"name": "oxidation", "score": 0.28783321380615234, "box": [1.2923978567123413, 1345.65185546875, 294.3047180175781, 1488.0]}], "ms": 634.6399750000273, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0027.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [], "ms": 618.2597119998263, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0034.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [], "ms": 593.250019999914, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0041.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [{"name": "burn", "score": 0.46416300535202026, "box": [0.0, 0.0, 382.7083435058594, 361.1250915527344]}], "ms": 679.7767119999207, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0048.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [{"name": "oxidation", "score": 0.6802048087120056, "box": [106.6473159790039, 215.89007568359375, 330.51312255859375, 447.0338439941406]}, {"name": "oxidation", "score": 0.36321842670440674, "box": [33.669532775878906, 2.479989767074585, 387.1076965332031, 480.1409606933594]}, {"name": "oxidation", "score": 0.284182608127594, "box": [58.315765380859375, 0.0, 532.0831909179688, 622.0]}], "ms": 609.5646040000702, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0055.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [], "ms": 568.98358799981, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0062.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [], "ms": 647.2686520000934, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0069.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [{"name": "oxidation", "score": 0.378502756357193, "box": [20.945049285888672, 0.0, 378.4662780761719, 232.3467559814453]}, {"name": "oxidation", "score": 0.3511263430118561, "box": [1.0305118560791016, 183.73931884765625, 387.4610595703125, 398.0]}], "ms": 635.692668000047, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0076.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [], "ms": 697.9331170000478, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/bridge/bridge_0083.jpg", "source": "dataset_v4", "gt": "solder_bridge", "boxes": [{"name": "physical_damage", "score": 0.598234236240387, "box": [128.55055236816406, 342.41363525390625, 333.8446350097656, 462.2006530761719]}], "ms": 597.4161530000401, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0006.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 617.0569270000215, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0013.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [{"name": "excess_solder", "score": 0.8011623620986938, "box": [461.505859375, 304.0394287109375, 532.8973999023438, 372.3386535644531]}, {"name": "solder_bridge", "score": 0.7066263556480408, "box": [180.91748046875, 80.894287109375, 351.8978271484375, 232.4808807373047]}, {"name": "burn", "score": 0.31798940896987915, "box": [0.0, 389.25054931640625, 64.7464599609375, 520.5335693359375]}, {"name": "solder_bridge", "score": 0.2604513466358185, "box": [178.71580505371094, 292.29595947265625, 371.7506408691406, 446.9017028808594]}], "ms": 567.7380320000793, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0020.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 579.528567999887, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0027.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 665.8609080000133, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0034.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 776.5667539999868, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0041.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [{"name": "oxidation", "score": 0.5211239457130432, "box": [131.2251739501953, 0.0, 569.0943603515625, 221.96482849121094]}], "ms": 576.9785269999375, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0048.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 557.1974829999817, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0055.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [{"name": "oxidation", "score": 0.46199339628219604, "box": [30.082807540893555, 245.43179321289062, 309.6468811035156, 610.9157104492188]}], "ms": 572.3388970000087, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0062.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 556.243208999831, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0069.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 744.667402999994, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0076.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 632.5195279998752, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0083.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [{"name": "oxidation", "score": 0.8000889420509338, "box": [151.52865600585938, 54.70402526855469, 252.85755920410156, 162.30303955078125]}, {"name": "oxidation", "score": 0.6949023604393005, "box": [346.8555603027344, 225.1215057373047, 427.0, 321.29620361328125]}, {"name": "oxidation", "score": 0.4503905177116394, "box": [340.0010681152344, 47.08327865600586, 427.0, 163.02357482910156]}, {"name": "oxidation", "score": 0.378705769777298, "box": [88.43634796142578, 0.0, 427.0, 427.0]}, {"name": "oxidation", "score": 0.29411762952804565, "box": [151.01856994628906, 226.61245727539062, 258.7165832519531, 347.6116943359375]}], "ms": 599.2710489999808, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0090.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 700.9408270000677, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0097.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [{"name": "oxidation", "score": 0.5557757019996643, "box": [159.0128936767578, 336.25726318359375, 734.3522338867188, 847.878662109375]}, {"name": "oxidation", "score": 0.4083538353443146, "box": [44.033382415771484, 0.08287811279296875, 751.5082397460938, 369.3852233886719]}, {"name": "oxidation", "score": 0.32586026191711426, "box": [0.0, 614.0416259765625, 119.32061004638672, 852.0]}, {"name": "oxidation", "score": 0.32365572452545166, "box": [0.0, 0.0, 786.5613403320312, 852.0]}], "ms": 849.1174390001106, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0104.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 866.6433309999775, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/missing/missing_0111.jpg", "source": "dataset_v4", "gt": "missing_component", "boxes": [], "ms": 839.5543660001294, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0006.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 790.6197800000427, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0013.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 947.8556379999645, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0020.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 568.9046850000068, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0027.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.3083612620830536, "box": [6.258650302886963, 65.69937133789062, 30.486696243286133, 131.97067260742188]}], "ms": 583.1837959999575, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0034.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 621.1460679999163, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0041.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.4173406958580017, "box": [1.317488431930542, 18.139915466308594, 150.9786834716797, 164.0]}, {"name": "oxidation", "score": 0.25659024715423584, "box": [39.42740249633789, 51.62517166137695, 145.42396545410156, 96.55767059326172]}], "ms": 611.2749229998826, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0048.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.46057677268981934, "box": [0.004401803016662598, 37.07489013671875, 24.056352615356445, 106.45052337646484]}, {"name": "oxidation", "score": 0.4510846734046936, "box": [52.476016998291016, 11.288208961486816, 132.20724487304688, 164.86502075195312]}, {"name": "oxidation", "score": 0.41397690773010254, "box": [155.22705078125, 32.364349365234375, 174.9969940185547, 110.82098388671875]}, {"name": "oxidation", "score": 0.3416287302970886, "box": [123.3406982421875, 0.0, 174.56825256347656, 175.0]}, {"name": "oxidation", "score": 0.2859046459197998, "box": [138.0578155517578, 0.3350377082824707, 175.0, 140.9952850341797]}], "ms": 552.9734939998434, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0055.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.45823562145233154, "box": [81.08895111083984, 194.23492431640625, 160.45187377929688, 227.97569274902344]}, {"name": "oxidation", "score": 0.3225725591182709, "box": [26.068504333496094, 63.041500091552734, 80.94145965576172, 174.34767150878906]}], "ms": 584.6731869999076, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0062.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.3406171202659607, "box": [61.90393829345703, 8.961384773254395, 71.51589965820312, 32.770263671875]}, {"name": "oxidation", "score": 0.2619854509830475, "box": [23.206159591674805, 47.243499755859375, 146.69833374023438, 117.55255889892578]}], "ms": 586.8346160000328, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0069.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.5634579658508301, "box": [71.00521087646484, 159.21702575683594, 166.52975463867188, 225.5231475830078]}, {"name": "oxidation", "score": 0.36728721857070923, "box": [75.5322265625, 1.7201706171035767, 224.45761108398438, 233.8073272705078]}], "ms": 644.2339019999963, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0076.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 594.584907999888, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0083.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 665.4588379999495, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0090.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.49826565384864807, "box": [70.17638397216797, 0.8273391723632812, 101.33170318603516, 63.786739349365234]}, {"name": "solder_bridge", "score": 0.2946116030216217, "box": [85.98528289794922, 0.0, 249.99615478515625, 82.82530975341797]}], "ms": 653.6395440000433, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0097.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 650.8393459998842, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0104.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 683.2883209999636, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0111.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.46148568391799927, "box": [129.12669372558594, 45.93108367919922, 272.50238037109375, 147.68516540527344]}], "ms": 739.4967579998593, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0118.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.29167440533638, "box": [62.432796478271484, 167.8775634765625, 148.08502197265625, 196.0]}, {"name": "oxidation", "score": 0.27118241786956787, "box": [77.30586242675781, 62.88111877441406, 125.43103790283203, 126.4649429321289]}], "ms": 726.0995470001035, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0125.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "solder_bridge", "score": 0.6281533241271973, "box": [0.3446924686431885, 217.35726928710938, 49.67765426635742, 304.00115966796875]}, {"name": "oxidation", "score": 0.2922578752040863, "box": [14.434901237487793, 258.5349426269531, 91.75658416748047, 338.4346618652344]}], "ms": 809.4788870000684, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0132.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 953.5146270000041, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0139.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 669.6820760000719, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0146.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.43993309140205383, "box": [137.166015625, 114.54446411132812, 210.21388244628906, 188.079833984375]}], "ms": 772.535636000157, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0153.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 867.3633620001056, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0160.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 887.8845790000014, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0167.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 963.4271520001221, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0174.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1086.1100729998725, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0181.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.7874509692192078, "box": [199.14236450195312, 0.822046160697937, 237.0, 39.911293029785156]}, {"name": "oxidation", "score": 0.5221089124679565, "box": [68.33700561523438, 26.489547729492188, 167.16815185546875, 224.2147674560547]}, {"name": "oxidation", "score": 0.3525893986225128, "box": [0.0, 19.29343605041504, 13.49887752532959, 46.867210388183594]}, {"name": "oxidation", "score": 0.28652822971343994, "box": [5.872845649719238, 3.040024995803833, 176.5252227783203, 237.0]}, {"name": "oxidation", "score": 0.25549647212028503, "box": [0.0, 121.99742889404297, 15.56400203704834, 170.12130737304688]}], "ms": 942.4192559999938, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0188.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.39592400193214417, "box": [46.75721740722656, 219.46453857421875, 133.5825958251953, 291.0]}], "ms": 905.6676620000417, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0195.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 811.5581639999618, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0202.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 835.6222869999783, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0209.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "physical_damage", "score": 0.34135305881500244, "box": [0.0, 0.0, 363.2348937988281, 296.39654541015625]}, {"name": "oxidation", "score": 0.2935734689235687, "box": [65.3040542602539, 300.96368408203125, 107.73468780517578, 367.3971862792969]}], "ms": 867.6715440001317, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0216.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "solder_bridge", "score": 0.44510844349861145, "box": [0.0, 36.36004638671875, 145.0, 145.0]}], "ms": 642.4286760000086, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0223.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 718.980714999816, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0230.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "solder_bridge", "score": 0.5518508553504944, "box": [89.2073745727539, 0.5164670944213867, 350.0, 294.7471923828125]}], "ms": 819.5682600000964, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0237.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 896.103814000071, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0244.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1177.5826489999872, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0251.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1133.0644839999877, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0258.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1158.4958280000137, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0265.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "oxidation", "score": 0.31156647205352783, "box": [96.38377380371094, 97.506591796875, 172.55224609375, 164.7003631591797]}], "ms": 997.907954999846, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0272.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "solder_bridge", "score": 0.44994843006134033, "box": [143.05804443359375, 367.4317626953125, 197.2277374267578, 421.9317626953125]}], "ms": 814.4204189998163, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0279.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1285.394406000023, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0286.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1858.542438000086, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0293.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1523.1762999999319, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0300.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1515.968703999988, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0307.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1495.3518140000597, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0314.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [{"name": "insufficient_solder", "score": 0.7417401671409607, "box": [0.0, 155.7086181640625, 102.34066009521484, 281.6695251464844]}], "ms": 1474.471474000211, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0321.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1626.738626000133, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0328.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1535.5841450000298, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0335.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1457.0433100000173, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/ok/ok_0342.jpg", "source": "dataset_v4", "gt": "ok", "boxes": [], "ms": 1416.7629329999727, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0006.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [{"name": "burn", "score": 0.45643332600593567, "box": [115.79695892333984, 0.0, 837.0, 837.0]}], "ms": 1460.7117369998832, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0013.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 1310.4894819998663, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0020.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 1220.3675219998331, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0027.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 2045.1159100000496, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0034.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 1611.0949959997924, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0041.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 1222.2231429998374, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0048.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [{"name": "burn", "score": 0.329232782125473, "box": [125.02901458740234, 0.0, 1128.451416015625, 1205.3892822265625]}], "ms": 1457.3806540001897, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0055.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 1462.076555000067, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0062.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 811.3105740001174, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0069.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 753.6728830000357, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0076.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 615.7165409999834, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0083.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 574.9511179999445, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0090.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 583.7357630000497, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0097.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 577.0672549999745, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0104.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 553.9293760000419, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0111.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [{"name": "oxidation", "score": 0.2510022521018982, "box": [0.01881771720945835, 89.55188751220703, 43.13285827636719, 399.7618408203125]}], "ms": 652.3081949999323, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0118.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [{"name": "oxidation", "score": 0.43176573514938354, "box": [264.06634521484375, 41.42784118652344, 598.536865234375, 234.21315002441406]}], "ms": 567.577693999965, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/rotate/rotate_0125.jpg", "source": "dataset_v4", "gt": "rotate", "boxes": [], "ms": 621.0389880000093, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0006.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [], "ms": 628.7867110002026, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0013.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [], "ms": 560.5088239999532, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0020.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [], "ms": 633.9564470001733, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0027.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [{"name": "oxidation", "score": 0.6362988948822021, "box": [182.4587860107422, 464.1199035644531, 663.7249755859375, 755.948974609375]}, {"name": "oxidation", "score": 0.5565649271011353, "box": [24.65167236328125, 0.0, 647.8054809570312, 550.4401245117188]}, {"name": "oxidation", "score": 0.3498440384864807, "box": [675.0250244140625, 0.0, 756.0, 95.80519104003906]}], "ms": 660.042009000108, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0034.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [], "ms": 768.9878529999987, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0041.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [{"name": "oxidation", "score": 0.7370992302894592, "box": [3.6082468032836914, 36.0624885559082, 270.497314453125, 252.17489624023438]}, {"name": "oxidation", "score": 0.7124655246734619, "box": [64.99414825439453, 259.26776123046875, 409.3314514160156, 470.679443359375]}, {"name": "oxidation", "score": 0.2711259722709656, "box": [455.1586608886719, 71.98658752441406, 568.4368896484375, 219.0465850830078]}], "ms": 837.1520050000072, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0048.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [{"name": "oxidation", "score": 0.48169130086898804, "box": [42.49893569946289, 0.0, 406.0634460449219, 412.0]}], "ms": 1169.0853610000431, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0055.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [{"name": "oxidation", "score": 0.28018197417259216, "box": [0.0, 0.0, 661.9100341796875, 540.6099853515625]}], "ms": 811.3155660000757, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0062.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [], "ms": 800.7687289998557, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0069.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [{"name": "oxidation", "score": 0.257481187582016, "box": [96.52670288085938, 923.7644653320312, 613.0909423828125, 993.9910278320312]}], "ms": 699.661949000074, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0076.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [], "ms": 1131.0902559998794, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0083.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [], "ms": 832.9893610000454, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0090.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [{"name": "oxidation", "score": 0.26352572441101074, "box": [277.7889404296875, 226.70733642578125, 438.5244140625, 405.9476318359375]}], "ms": 656.4593149998927, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0097.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [{"name": "oxidation", "score": 0.5776412487030029, "box": [324.4703063964844, 330.7638854980469, 494.68896484375, 449.1092224121094]}, {"name": "solder_bridge", "score": 0.3574370741844177, "box": [321.6052551269531, 325.6936950683594, 494.7257080078125, 450.1057434082031]}], "ms": 807.4189219998971, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/shift/shift_0104.jpg", "source": "dataset_v4", "gt": "shifted_component", "boxes": [], "ms": 697.1013770000809, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0006.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [{"name": "solder_bridge", "score": 0.2514581084251404, "box": [184.4792938232422, 72.98126220703125, 299.0287170410156, 408.33306884765625]}], "ms": 595.1144739999563, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0013.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [], "ms": 721.0050950000095, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0020.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [], "ms": 778.1004609998945, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0027.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [], "ms": 723.8668429999962, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0034.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [], "ms": 646.3476470000842, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0041.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [], "ms": 672.470536999981, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0048.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [], "ms": 599.7154440001395, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0055.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [], "ms": 968.3645910001815, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0062.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [{"name": "oxidation", "score": 0.3917434513568878, "box": [11.17264175415039, 17.42632484436035, 365.23773193359375, 348.4933166503906]}], "ms": 1015.7871920000616, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0069.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [], "ms": 659.6792039999855, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0076.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [{"name": "solder_bridge", "score": 0.36682960391044617, "box": [55.198638916015625, 17.891639709472656, 267.3719787597656, 309.9778137207031]}], "ms": 756.068957000025, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0083.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [{"name": "solder_bridge", "score": 0.34834471344947815, "box": [38.19163513183594, 178.64999389648438, 258.17230224609375, 461.91229248046875]}], "ms": 627.2447979999924, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tilt/tilt_0090.jpg", "source": "dataset_v4", "gt": "tilt", "boxes": [], "ms": 622.9980170000999, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0006.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [], "ms": 618.7576360000548, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0013.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [{"name": "burn", "score": 0.5942326188087463, "box": [84.19952392578125, 67.18543243408203, 786.557861328125, 837.0]}], "ms": 560.9718440000506, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0020.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [], "ms": 593.4055230000013, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0027.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [], "ms": 627.6077830000304, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0034.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [], "ms": 585.6608239998877, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0041.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [], "ms": 601.3394730000527, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0048.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [{"name": "oxidation", "score": 0.6841586828231812, "box": [196.1573486328125, 552.0877075195312, 584.0618896484375, 823.3064575195312]}, {"name": "oxidation", "score": 0.39613160490989685, "box": [0.0, 0.0, 711.4243774414062, 759.8438720703125]}, {"name": "oxidation", "score": 0.26954513788223267, "box": [35.678863525390625, 501.16448974609375, 658.54150390625, 845.5941162109375]}], "ms": 598.7726959999691, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0055.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [], "ms": 727.4698129999706, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0062.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [{"name": "burn", "score": 0.3790573477745056, "box": [258.8594970703125, 114.60718536376953, 579.1828002929688, 308.1822509765625]}], "ms": 688.7866030001533, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0069.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [], "ms": 685.7583050000358, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0076.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [{"name": "burn", "score": 0.45697271823883057, "box": [158.41481018066406, 484.21087646484375, 511.9883728027344, 702.2925415039062]}], "ms": 654.497314000082, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0083.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [], "ms": 704.344079999828, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0090.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [], "ms": 1124.2544880001333, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0097.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [{"name": "oxidation", "score": 0.6091602444648743, "box": [242.75843811035156, 346.9322509765625, 385.5733642578125, 500.27264404296875]}, {"name": "oxidation", "score": 0.41665881872177124, "box": [193.171875, 38.535255432128906, 434.2825622558594, 247.59902954101562]}], "ms": 804.7022979999383, "peak": 551.984375}
+{"file": "datasets/dataset_v4/test/tombstone/tombstone_0104.jpg", "source": "dataset_v4", "gt": "tombstone", "boxes": [], "ms": 926.6837950001445, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (1).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 954.1325840000354, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (10).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 626.7665880000095, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (100).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 648.610084999973, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (101).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 818.5845870000321, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (102).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 764.444592000018, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (103).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 654.4846350000171, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (104).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 676.5958030000547, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (105).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 617.2340839998469, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (106).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 605.697217999932, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (107).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 589.7042859999146, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (109).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 626.1081899999681, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (11).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 943.1182519999766, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (110).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 1771.28099499987, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (111).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 783.5455369997817, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (112).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 615.4143820001536, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (113).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 655.1102770001762, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (114).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 826.3703449999866, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (12).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 897.211286999891, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (13).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 849.8135350000666, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (14).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 855.991344000131, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (15).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 876.8013839999185, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (16).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 858.6847020001187, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (17).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 651.5163860001394, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (18).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 812.0015729998613, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (19).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 790.0040949998584, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (2).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [{"name": "oxidation", "score": 0.5411249399185181, "box": [10.35100269317627, 44.04986572265625, 19.086393356323242, 54.047119140625]}], "ms": 889.5666060000167, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (20).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 1244.1132609999386, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (21).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 661.3746119999178, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (22).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 624.7547189998386, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (23).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 610.7598359999429, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (24).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 576.1321329998736, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (25).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 581.2646219999351, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (26).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 553.1364060000215, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (27).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 581.3039839999874, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (28).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 611.5460089999942, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (29).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 572.1239449999302, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (3).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 589.4221759999709, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (30).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 557.1909269999651, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (31).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 597.8586979999818, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (32).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 589.8158489999332, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (33).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 649.3639020000046, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (34).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 711.0160310000992, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (35).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 729.5094979999703, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (36).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 806.7716850000579, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (37).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 648.1085279999661, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (38).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 574.5345479999742, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (39).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 613.5825850001311, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (40).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 769.3274240000392, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (41).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 677.8100530000302, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (42).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 585.7155209998837, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (43).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 613.6943720000545, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (44).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 567.5388560000556, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (45).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 624.8644559998411, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (46).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 743.1533960000252, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (47).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 784.2690449999736, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (48).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 846.7499129999396, "peak": 551.984375}
+{"file": "datasets/shifted_component/shifted (49).png", "source": "shifted_component", "gt": "shifted_component", "boxes": [], "ms": 839.1265559998828, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB1.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 851.4022239999122, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB10.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 762.4314429999686, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB100.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 603.0756440000005, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB101.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 635.1286700000855, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB102.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 704.6081089999916, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB103.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 609.0849999998227, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB104.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 674.6186829998351, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB105.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 603.286462999904, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB106.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1069.6204840000973, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB107.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1208.945182999969, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB108.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1322.8305919999457, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB109.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1410.1188219999585, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB11.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1160.8030689999396, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB110.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 945.64298399996, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB111.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 900.4874750000909, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB112.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1292.3793459999615, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB113.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1210.1219720000245, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB114.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1140.353745000084, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB115.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1285.1815430001352, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB116.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1091.8016409998472, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB117.jpg", "source": "416x416", "gt": "spot", "boxes": [{"name": "missing_component", "score": 0.26000311970710754, "box": [0.39696159958839417, 392.0385437011719, 79.07329559326172, 416.0]}], "ms": 1135.547319999887, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB118.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1196.1406390000775, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB119.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1175.4405589999806, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB12.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1209.5005569999557, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB120.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1073.4078339999087, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB121.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1168.6744220000946, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB122.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1120.9121259998938, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB123.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1057.4572800001079, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB124.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1484.532081999987, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB125.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1262.1614919999047, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB126.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1612.8820060000635, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB127.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1155.2216190000308, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB128.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1152.5923859999239, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB129.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1209.803576000013, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB13.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1074.3515479998678, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB130.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1194.4874159999017, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB131.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1676.2639659998513, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB132.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1927.863145999936, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB133.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1097.3006990000158, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB134.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1059.5906769999601, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB135.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1070.4825220000203, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB14.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1967.8093590000572, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB16.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1338.8155479999568, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB17.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1249.784969999837, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB18.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1148.235601000124, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB19.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1114.6832669999185, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB2.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1223.9651400000184, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB21.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1115.6658200000038, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB22.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1135.787104999963, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB23.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1420.7534969998505, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB24.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1420.5243129999872, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB25.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1203.9258479999262, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB26.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1506.1716059999526, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB28.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1831.3598869999623, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB29.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1169.6509659998355, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB3.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1194.155328000079, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB30.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1143.1993720000264, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB31.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1110.4177769998387, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB32.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1177.7537779998966, "peak": 551.984375}
+{"file": "datasets/416x416/JPEGImages/20180118080614279PCB33.jpg", "source": "416x416", "gt": "spot", "boxes": [], "ms": 1194.2527829999108, "peak": 551.984375}
+{"file": "datasets/image/1.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1274.5081790001223, "peak": 551.984375}
+{"file": "datasets/image/10.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1298.7840020000476, "peak": 551.984375}
+{"file": "datasets/image/100.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1279.665211000065, "peak": 551.984375}
+{"file": "datasets/image/101.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1139.0485970000555, "peak": 551.984375}
+{"file": "datasets/image/102.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1152.9042199999822, "peak": 551.984375}
+{"file": "datasets/image/103.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1218.9752489998682, "peak": 551.984375}
+{"file": "datasets/image/104.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1262.533541000039, "peak": 551.984375}
+{"file": "datasets/image/105.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1251.3250150000204, "peak": 551.984375}
+{"file": "datasets/image/106.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1254.9130010002045, "peak": 551.984375}
+{"file": "datasets/image/107.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1844.9762319999081, "peak": 551.984375}
+{"file": "datasets/image/108.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1153.9594410000973, "peak": 551.984375}
+{"file": "datasets/image/109.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1259.350799999993, "peak": 551.984375}
+{"file": "datasets/image/11.jpg", "source": "image", "gt": "resistor", "boxes": [{"name": "solder_bridge", "score": 0.31737491488456726, "box": [22.615156173706055, 46.23365783691406, 44.97633743286133, 58.169410705566406]}], "ms": 1090.814933000047, "peak": 551.984375}
+{"file": "datasets/image/110.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1224.307725000017, "peak": 551.984375}
+{"file": "datasets/image/111.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1384.5218279998335, "peak": 551.984375}
+{"file": "datasets/image/112.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1466.1380000000008, "peak": 551.984375}
+{"file": "datasets/image/113.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1067.9231730000538, "peak": 551.984375}
+{"file": "datasets/image/114.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1271.071867000046, "peak": 551.984375}
+{"file": "datasets/image/115.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1201.1702330000844, "peak": 551.984375}
+{"file": "datasets/image/116.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1056.47821499997, "peak": 551.984375}
+{"file": "datasets/image/117.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1043.9258880001034, "peak": 551.984375}
+{"file": "datasets/image/118.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1152.5640219999786, "peak": 551.984375}
+{"file": "datasets/image/119.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1105.576291000034, "peak": 551.984375}
+{"file": "datasets/image/12.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1113.208472999986, "peak": 551.984375}
+{"file": "datasets/image/120.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1179.7777110000425, "peak": 551.984375}
+{"file": "datasets/image/121.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1250.2896250000504, "peak": 551.984375}
+{"file": "datasets/image/122.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1349.5486340000298, "peak": 551.984375}
+{"file": "datasets/image/123.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1377.7505190000738, "peak": 551.984375}
+{"file": "datasets/image/124.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1303.911110999934, "peak": 551.984375}
+{"file": "datasets/image/125.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1116.9893700000557, "peak": 551.984375}
+{"file": "datasets/image/126.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1073.1446400000095, "peak": 551.984375}
+{"file": "datasets/image/127.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1315.76934099985, "peak": 551.984375}
+{"file": "datasets/image/128.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1255.9556939997947, "peak": 551.984375}
+{"file": "datasets/image/129.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1138.7730200001442, "peak": 551.984375}
+{"file": "datasets/image/13.jpg", "source": "image", "gt": "resistor", "boxes": [{"name": "solder_bridge", "score": 0.2892422676086426, "box": [20.964733123779297, 73.29361724853516, 44.709754943847656, 86.06937408447266]}], "ms": 1099.779240000089, "peak": 551.984375}
+{"file": "datasets/image/130.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1223.6257980000573, "peak": 551.984375}
+{"file": "datasets/image/131.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1128.1185749999167, "peak": 551.984375}
+{"file": "datasets/image/132.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1220.7240860000184, "peak": 551.984375}
+{"file": "datasets/image/133.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1165.7022249999045, "peak": 551.984375}
+{"file": "datasets/image/134.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1094.905610999831, "peak": 551.984375}
+{"file": "datasets/image/135.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1292.1418930000073, "peak": 551.984375}
+{"file": "datasets/image/136.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1185.9290550000878, "peak": 551.984375}
+{"file": "datasets/image/137.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1316.8396959999882, "peak": 551.984375}
+{"file": "datasets/image/138.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1279.4227130000309, "peak": 551.984375}
+{"file": "datasets/image/139.jpg", "source": "image", "gt": "resistor", "boxes": [{"name": "solder_bridge", "score": 0.39408981800079346, "box": [25.557031631469727, 68.48002624511719, 51.4979248046875, 79.9840087890625]}], "ms": 1212.9573089998757, "peak": 551.984375}
+{"file": "datasets/image/14.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1158.1140200000846, "peak": 551.984375}
+{"file": "datasets/image/140.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1652.3266320000403, "peak": 551.984375}
+{"file": "datasets/image/141.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 2027.0427440000276, "peak": 551.984375}
+{"file": "datasets/image/142.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 2040.8909440000116, "peak": 551.984375}
+{"file": "datasets/image/143.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1123.6243030000423, "peak": 551.984375}
+{"file": "datasets/image/144.jpg", "source": "image", "gt": "resistor", "boxes": [{"name": "solder_bridge", "score": 0.48852822184562683, "box": [11.895188331604004, 67.61837768554688, 37.959007263183594, 81.60944366455078]}], "ms": 1081.7274470000484, "peak": 551.984375}
+{"file": "datasets/image/145.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1444.4532320001144, "peak": 551.984375}
+{"file": "datasets/image/146.jpg", "source": "image", "gt": "resistor", "boxes": [{"name": "solder_bridge", "score": 0.4978668987751007, "box": [16.2182674407959, 70.63967895507812, 42.78343963623047, 84.6985092163086]}], "ms": 1096.9437920000473, "peak": 551.984375}
+{"file": "datasets/image/147.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1063.4772010000688, "peak": 551.984375}
+{"file": "datasets/image/148.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1047.1248609999293, "peak": 551.984375}
+{"file": "datasets/image/149.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1048.3420939999633, "peak": 551.984375}
+{"file": "datasets/image/15.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1072.6909170000454, "peak": 551.984375}
+{"file": "datasets/image/150.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1214.6204870000474, "peak": 551.984375}
+{"file": "datasets/image/151.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1246.1905470001966, "peak": 551.984375}
+{"file": "datasets/image/152.jpg", "source": "image", "gt": "resistor", "boxes": [], "ms": 1167.939264000097, "peak": 551.984375}

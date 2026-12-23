@@ -1,0 +1,17 @@
+{
+  "status": "REVIEW REQUIRED",
+  "boxes": [
+    {
+      "name": "visual_anomaly",
+      "box": [
+        0,
+        178,
+        64,
+        266
+      ]
+    }
+  ],
+  "reason": "visual differences",
+  "inliers": 2885,
+  "ratio": 0.9677960415967796
+}

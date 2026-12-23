@@ -1,0 +1,13 @@
+name,images,objects,tp,fp,fn,precision,recall,f1,ap50,ap5095
+excess_solder,40,40,0,0,40,0.0,0.0,0.0,0.0,0.0
+insufficient_solder,40,40,0,0,40,0.0,0.0,0.0,0.0,0.0
+solder_bridge,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+solder_void,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+missing_component,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+shifted_component,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+burn,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+physical_damage,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+oxidation,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+tombstone,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+skewed_component,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+flipped_component,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A

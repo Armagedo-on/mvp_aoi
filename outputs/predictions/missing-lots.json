@@ -1,0 +1,18 @@
+{
+  "model": "YOLO26m",
+  "settings": {
+    "size": 640,
+    "conf": 0.25,
+    "iou": 0.5,
+    "review": 0.1
+  },
+  "status": "NO DEFECTS DETECTED",
+  "boxes": [],
+  "ms": 401.26507200000106,
+  "stages_ms": {
+    "preprocess": 1.4965469999879133,
+    "inference": 157.94892799999616,
+    "postprocess": 0.3082350000056522
+  },
+  "file": "datasets/missing-lots.png"
+}

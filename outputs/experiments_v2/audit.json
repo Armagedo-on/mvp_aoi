@@ -1,0 +1,39 @@
+{
+  "tensor": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "range": [
+    0.0,
+    1.0
+  ],
+  "rgb": true,
+  "end2end": false,
+  "exif": {
+    "None": 80
+  },
+  "min_wh": [
+    336,
+    378
+  ],
+  "max_wh": [
+    1898,
+    1006
+  ],
+  "mean_box_area": 0.45271737553932495,
+  "max_roundtrip_error": 1.0688084515682874,
+  "same_class_iou": [
+    0.0
+  ],
+  "candidates": {
+    "solder_bridge": 489,
+    "oxidation": 164,
+    "physical_damage": 31,
+    "shifted_component": 2,
+    "excess_solder": 1,
+    "burn": 13,
+    "missing_component": 4
+  }
+}

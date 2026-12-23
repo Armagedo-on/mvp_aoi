@@ -1,0 +1,3584 @@
+[
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB1.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          231.0,
+          340.0,
+          253.0,
+          359.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          359.0,
+          195.0,
+          416.0,
+          265.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB1.jpg",
+    "sha256": "594f6f0dd0a35ba61a652c4a87d88101be3ee1096f61c0b9f825407d60d3e146",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB10.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          27.0,
+          188.0,
+          91.0,
+          254.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          200.0,
+          186.0,
+          259.0,
+          256.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          369.0,
+          192.0,
+          416.0,
+          255.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB10.jpg",
+    "sha256": "3ec2106827f42cc3d8009d24d6ad1a498ee256889499cc45fb4010c517dac659",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB100.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          251.0,
+          75.0,
+          319.0,
+          144.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          163.0,
+          337.0,
+          220.0,
+          396.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          253.0,
+          339.0,
+          315.0,
+          399.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB100.jpg",
+    "sha256": "e8705d3fa1f004126831bcc0fdca4b739a5fc2fcf27e762ec14e25e24b8f9166",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB101.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          262.0,
+          72.0,
+          330.0,
+          142.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          174.0,
+          340.0,
+          229.0,
+          395.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          264.0,
+          339.0,
+          324.0,
+          398.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB101.jpg",
+    "sha256": "db1db4e7b30f89b358d7446dc92ee60153a1157c10b55508a09d62564c9b3a9d",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB102.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          180.0,
+          336.0,
+          239.0,
+          397.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB102.jpg",
+    "sha256": "01e9bd3d222f190d31d70141356b5ed89b7388f8723db24a7b253dbbbd74e732",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB103.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          266.0,
+          282.0,
+          326.0,
+          320.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          263.0,
+          350.0,
+          327.0,
+          388.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB103.jpg",
+    "sha256": "c3c065ad254f2b813c12dbf8cb9b947f52218cabbe4e5ba78f077e31d3fad76a",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB104.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          129.0,
+          72.0,
+          198.0,
+          139.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          152.0,
+          283.0,
+          211.0,
+          319.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          153.0,
+          351.0,
+          210.0,
+          387.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB104.jpg",
+    "sha256": "2e3de45e6262e95266c03308051adb944cf320dee886741793bcd50377d52f2b",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB105.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          105.0,
+          26.0,
+          165.0,
+          81.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          277.0,
+          25.0,
+          333.0,
+          84.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          102.0,
+          176.0,
+          165.0,
+          234.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          269.0,
+          174.0,
+          335.0,
+          235.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          148.0,
+          378.0,
+          194.0,
+          416.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          252.0,
+          379.0,
+          299.0,
+          416.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB105.jpg",
+    "sha256": "b37d42a09357792651a532f587054547aa8f60dcb3be22dfd39fe8444a822739",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB106.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          56.0,
+          63.0,
+          114.0,
+          119.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          179.0,
+          95.0,
+          247.0,
+          167.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          311.0,
+          58.0,
+          371.0,
+          119.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          253.0,
+          149.0,
+          295.0,
+          197.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          208.0,
+          243.0,
+          242.0,
+          299.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          250.0,
+          241.0,
+          286.0,
+          299.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB106.jpg",
+    "sha256": "943515ee58123581b09de45ddaefc44857903d35622b136d237edc751da70a1f",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB107.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          62.0,
+          62.0,
+          121.0,
+          117.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          187.0,
+          102.0,
+          254.0,
+          167.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          318.0,
+          59.0,
+          380.0,
+          118.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB107.jpg",
+    "sha256": "4de554cacb88b2d526066c716232e9e2a59ec339165923b2d4c7084a7850ff98",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB108.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          69.0,
+          60.0,
+          131.0,
+          117.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          194.0,
+          105.0,
+          263.0,
+          166.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          326.0,
+          58.0,
+          387.0,
+          117.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          358.0,
+          287.0,
+          410.0,
+          335.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB108.jpg",
+    "sha256": "6d152fb926bedb71a666f18459c3a36150238571ad1d1a3ffce3954fd839710e",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB109.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          1.0,
+          60.0,
+          45.0,
+          117.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          78.0,
+          59.0,
+          137.0,
+          117.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          202.0,
+          98.0,
+          271.0,
+          165.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          335.0,
+          58.0,
+          396.0,
+          117.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          19.0,
+          288.0,
+          70.0,
+          335.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB109.jpg",
+    "sha256": "1e833d1aba9e987ff441f86a6bfc13a808c7f580885589d53b1ead535b0e2f4d",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB11.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          28.0,
+          191.0,
+          89.0,
+          254.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          234.0,
+          219.0,
+          298.0,
+          278.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB11.jpg",
+    "sha256": "4310057617eba4f12da73fff07fc9131a5a1dff6b2fe6d737649b035c6eb5508",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB110.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          1.0,
+          54.0,
+          55.0,
+          119.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          229.0,
+          197.0,
+          278.0,
+          257.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          310.0,
+          196.0,
+          354.0,
+          259.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          88.0,
+          278.0,
+          144.0,
+          354.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          159.0,
+          280.0,
+          212.0,
+          350.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB110.jpg",
+    "sha256": "22f73c87d939b1eac5e20612e6b7c06910de0a668b6dcce87c0ae622d4f4274c",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB111.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          80.0,
+          3.0,
+          138.0,
+          37.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          82.0,
+          72.0,
+          140.0,
+          108.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          83.0,
+          208.0,
+          142.0,
+          245.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          83.0,
+          278.0,
+          141.0,
+          315.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          309.0,
+          3.0,
+          369.0,
+          38.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          309.0,
+          71.0,
+          364.0,
+          109.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          310.0,
+          141.0,
+          369.0,
+          175.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          303.0,
+          206.0,
+          367.0,
+          248.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          306.0,
+          278.0,
+          368.0,
+          313.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          68.0,
+          372.0,
+          107.0,
+          411.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          281.0,
+          371.0,
+          320.0,
+          412.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB111.jpg",
+    "sha256": "069818a21cb6ca8e9916f9e3b088bff254a8484b1537bbc78f55fc8d6c3e29cb",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB112.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          293.0,
+          98.0,
+          341.0,
+          160.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          339.0,
+          272.0,
+          376.0,
+          311.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          97.0,
+          326.0,
+          137.0,
+          379.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          154.0,
+          330.0,
+          190.0,
+          376.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          206.0,
+          328.0,
+          243.0,
+          376.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          259.0,
+          327.0,
+          300.0,
+          378.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB112.jpg",
+    "sha256": "8b238057474ff11764a0d89e8ab508e30651652233e8740fbb502a1cd7e832cd",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB113.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          61.0,
+          98.0,
+          110.0,
+          159.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          242.0,
+          58.0,
+          295.0,
+          112.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          363.0,
+          93.0,
+          416.0,
+          159.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          111.0,
+          272.0,
+          150.0,
+          310.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          1.0,
+          272.0,
+          34.0,
+          313.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB113.jpg",
+    "sha256": "6606cebff08ea7db0890af3f4e04a62599eb645b7a1baa59bae24016e3f1c387",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB114.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          23.0,
+          93.0,
+          90.0,
+          160.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          154.0,
+          52.0,
+          214.0,
+          113.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          246.0,
+          54.0,
+          305.0,
+          114.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          98.0,
+          147.0,
+          137.0,
+          187.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          146.0,
+          365.0,
+          221.0,
+          416.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          307.0,
+          362.0,
+          381.0,
+          416.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB114.jpg",
+    "sha256": "b16f03f38131aa96aef43a7c2bd296403e570d665a2859df510d363fff9ce380",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB115.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          32.0,
+          96.0,
+          96.0,
+          158.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          164.0,
+          52.0,
+          224.0,
+          113.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          253.0,
+          54.0,
+          316.0,
+          113.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB115.jpg",
+    "sha256": "ff9d034b2bec686d20524314ed78884b620f72c32f952bd06e571f101801e73b",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB116.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          37.0,
+          94.0,
+          110.0,
+          157.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          173.0,
+          53.0,
+          230.0,
+          112.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          265.0,
+          54.0,
+          323.0,
+          112.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          203.0,
+          285.0,
+          256.0,
+          326.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB116.jpg",
+    "sha256": "70a76baca9b4fb49f29cee7f1d863b2398ae12b4d6b425d4fe80d3569e43c115",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB117.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          47.0,
+          94.0,
+          115.0,
+          159.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          181.0,
+          53.0,
+          240.0,
+          111.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          273.0,
+          274.0,
+          328.0,
+          349.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          344.0,
+          275.0,
+          400.0,
+          346.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB117.jpg",
+    "sha256": "ebda44533ee8545cb8f9b0a33a3bbd026f2cc2b241696e50eb79c4673b3e4479",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB118.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          74.0,
+          190.0,
+          121.0,
+          252.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          153.0,
+          190.0,
+          200.0,
+          254.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          266.0,
+          1.0,
+          328.0,
+          34.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          267.0,
+          66.0,
+          325.0,
+          104.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          265.0,
+          200.0,
+          327.0,
+          240.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          268.0,
+          271.0,
+          328.0,
+          308.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          251.0,
+          364.0,
+          293.0,
+          405.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          1.0,
+          275.0,
+          58.0,
+          347.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB118.jpg",
+    "sha256": "847fc9972d42f5641b4805da3564e519a38328b611e3261aa220c2429af47c39",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB119.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          151.0,
+          1.0,
+          212.0,
+          31.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          152.0,
+          66.0,
+          210.0,
+          100.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          155.0,
+          134.0,
+          211.0,
+          170.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          147.0,
+          200.0,
+          212.0,
+          241.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          151.0,
+          271.0,
+          214.0,
+          310.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          285.0,
+          322.0,
+          319.0,
+          373.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          338.0,
+          323.0,
+          373.0,
+          369.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          393.0,
+          322.0,
+          416.0,
+          371.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          123.0,
+          365.0,
+          163.0,
+          406.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB119.jpg",
+    "sha256": "6c932ad9389b60a33f74cb0363b915efa43ffd3bc45d1c16e2a34a7282626143",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB12.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          63.0,
+          217.0,
+          129.0,
+          283.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          255.0,
+          235.0,
+          310.0,
+          308.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          375.0,
+          237.0,
+          416.0,
+          307.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB12.jpg",
+    "sha256": "1945ff126e6db608d68759bee2e07664066bc96e2e2f0982dfd9bf6064b4bf6b",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB120.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          145.0,
+          92.0,
+          195.0,
+          154.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          255.0,
+          92.0,
+          301.0,
+          154.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          4.0,
+          324.0,
+          41.0,
+          370.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          59.0,
+          323.0,
+          95.0,
+          369.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          111.0,
+          322.0,
+          152.0,
+          370.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          189.0,
+          267.0,
+          228.0,
+          304.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          305.0,
+          267.0,
+          342.0,
+          306.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB120.jpg",
+    "sha256": "d41040e8771442fd143fefb0a1f20db7cfd556d518acbe1dd80457d3052bb26f",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB121.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          346.0,
+          264.0,
+          405.0,
+          346.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB121.jpg",
+    "sha256": "16167fdc7256ad38152c3f32eba8506989b9b06011c1ef83f002133285990bb7",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB122.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          7.0,
+          264.0,
+          67.0,
+          347.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          93.0,
+          267.0,
+          153.0,
+          347.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          324.0,
+          232.0,
+          364.0,
+          289.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          379.0,
+          235.0,
+          416.0,
+          289.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB122.jpg",
+    "sha256": "f7f77c91a61701e58bf91060abefcbe5ba2567c5b3c5d7becb900e5802e9a261",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB123.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          1.0,
+          233.0,
+          23.0,
+          289.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          38.0,
+          233.0,
+          78.0,
+          286.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          92.0,
+          232.0,
+          132.0,
+          289.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          146.0,
+          234.0,
+          189.0,
+          290.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          201.0,
+          234.0,
+          241.0,
+          289.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          256.0,
+          233.0,
+          296.0,
+          288.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          360.0,
+          10.0,
+          409.0,
+          55.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB123.jpg",
+    "sha256": "d62cea7b9df79f91b147ef3fd9c5c08f42fb4b48d192e094edacf70da20c35e7",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB124.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          17.0,
+          11.0,
+          70.0,
+          54.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          45.0,
+          299.0,
+          82.0,
+          349.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB124.jpg",
+    "sha256": "2dbb3c697c8d35badb3f95eb1322a99193a9f617237a96caa49a9b4e0adffd11",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB125.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          90.0,
+          1.0,
+          142.0,
+          72.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          158.0,
+          2.0,
+          214.0,
+          74.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          69.0,
+          177.0,
+          114.0,
+          234.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          143.0,
+          175.0,
+          187.0,
+          235.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB125.jpg",
+    "sha256": "824321cbd87e8cde710d681059e1b7ae97c29047b4a8a8b29a6633d0eb6e1a94",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB126.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          82.0,
+          1.0,
+          142.0,
+          35.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          69.0,
+          93.0,
+          107.0,
+          131.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          110.0,
+          193.0,
+          160.0,
+          231.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          112.0,
+          248.0,
+          164.0,
+          285.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          306.0,
+          1.0,
+          367.0,
+          36.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          279.0,
+          91.0,
+          319.0,
+          133.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          278.0,
+          192.0,
+          322.0,
+          226.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          279.0,
+          248.0,
+          323.0,
+          281.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB126.jpg",
+    "sha256": "70249e552f76822130b951134a9d8d337c8accac4c92143f4e7199d442ff2593",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB127.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          99.0,
+          47.0,
+          138.0,
+          99.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          154.0,
+          51.0,
+          188.0,
+          94.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          208.0,
+          50.0,
+          242.0,
+          95.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          258.0,
+          49.0,
+          297.0,
+          98.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          339.0,
+          1.0,
+          378.0,
+          33.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          99.0,
+          212.0,
+          135.0,
+          261.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          155.0,
+          216.0,
+          187.0,
+          262.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          209.0,
+          213.0,
+          244.0,
+          262.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          262.0,
+          213.0,
+          299.0,
+          262.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          88.0,
+          279.0,
+          144.0,
+          312.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          88.0,
+          325.0,
+          144.0,
+          355.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB127.jpg",
+    "sha256": "5370928d4ec9093ba5aa8ede1468d9f54630e333ce3cf2188c8cf95f51467a26",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB128.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          1.0,
+          1.0,
+          35.0,
+          32.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          105.0,
+          1.0,
+          152.0,
+          32.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB128.jpg",
+    "sha256": "a47cb444fd952daea1911a715a25e01bb168a3ac47e77a3132b89517744d74e2",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB129.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          191.0,
+          259.0,
+          250.0,
+          341.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          280.0,
+          264.0,
+          336.0,
+          338.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB129.jpg",
+    "sha256": "454210824cde2dc74654b80521e08899f83d6d414f2f896e5d27ac3c503a7588",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB13.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          33.0,
+          238.0,
+          90.0,
+          308.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          241.0,
+          239.0,
+          291.0,
+          309.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          354.0,
+          237.0,
+          409.0,
+          307.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB13.jpg",
+    "sha256": "2b89da08991877e07e51398443cf7644280a5f80cf879be000f48a566182ebc8",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB130.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          172.0,
+          228.0,
+          208.0,
+          282.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          225.0,
+          228.0,
+          264.0,
+          284.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          278.0,
+          227.0,
+          319.0,
+          283.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          332.0,
+          226.0,
+          373.0,
+          282.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          387.0,
+          225.0,
+          416.0,
+          282.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB130.jpg",
+    "sha256": "9b3475890fb3f258874aeffbadecf9775a258446980e200ec8b964a032ca7f05",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB131.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          201.0,
+          10.0,
+          251.0,
+          44.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          1.0,
+          228.0,
+          32.0,
+          284.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          45.0,
+          226.0,
+          87.0,
+          284.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          101.0,
+          226.0,
+          141.0,
+          282.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          232.0,
+          291.0,
+          264.0,
+          342.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB131.jpg",
+    "sha256": "f6f41e615d8d4e3b633730e758632d797b2b30961e68097b11ab9b11198f62d9",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB132.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          273.0,
+          1.0,
+          327.0,
+          67.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          344.0,
+          1.0,
+          397.0,
+          68.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          250.0,
+          168.0,
+          297.0,
+          231.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          330.0,
+          167.0,
+          374.0,
+          231.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB132.jpg",
+    "sha256": "2754d19932a478c3db3b26bd72e5aa51f9c1adbd70787581be76ac6c16979f74",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB133.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          1.0,
+          168.0,
+          35.0,
+          232.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          1.0,
+          3.0,
+          56.0,
+          68.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          269.0,
+          1.0,
+          327.0,
+          30.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          253.0,
+          85.0,
+          291.0,
+          127.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          292.0,
+          187.0,
+          350.0,
+          222.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          296.0,
+          240.0,
+          349.0,
+          280.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB133.jpg",
+    "sha256": "ac927650a6ec2158c7a1332a6ceba849a75329ac5ef4d391f13251333d97acad",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB134.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          125.0,
+          85.0,
+          167.0,
+          125.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          150.0,
+          1.0,
+          210.0,
+          30.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          120.0,
+          186.0,
+          168.0,
+          222.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          123.0,
+          241.0,
+          167.0,
+          275.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          283.0,
+          42.0,
+          321.0,
+          94.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          335.0,
+          45.0,
+          374.0,
+          91.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          390.0,
+          41.0,
+          416.0,
+          91.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          287.0,
+          206.0,
+          320.0,
+          257.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          338.0,
+          208.0,
+          375.0,
+          254.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          272.0,
+          271.0,
+          328.0,
+          306.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          273.0,
+          319.0,
+          332.0,
+          349.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB134.jpg",
+    "sha256": "b703707b1bebb8a2758c63ebb574dc4eb68c53cb0fea57e89017c637944d653f",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB135.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          5.0,
+          44.0,
+          40.0,
+          90.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          59.0,
+          44.0,
+          96.0,
+          91.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          112.0,
+          43.0,
+          152.0,
+          91.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          5.0,
+          208.0,
+          42.0,
+          256.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          60.0,
+          207.0,
+          99.0,
+          255.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          113.0,
+          205.0,
+          153.0,
+          255.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB135.jpg",
+    "sha256": "60d1c3f652c1c49f9ae36d386fdbfab33bfdc95301450ddf90ac1bc82b4e9d9f",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB14.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          124.0,
+          112.0,
+          196.0,
+          182.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          15.0,
+          239.0,
+          72.0,
+          307.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB14.jpg",
+    "sha256": "4bebfe4a5e27a1c606e828b7db9bb7eec36e9f78f45865ba7715094a773f4d5e",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB16.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          51.0,
+          163.0,
+          113.0,
+          226.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB16.jpg",
+    "sha256": "e392259afe86c260abdf0f5f0f85906967fad807a3d14fe664fbd6a844dd5280",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB17.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          53.0,
+          158.0,
+          126.0,
+          230.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB17.jpg",
+    "sha256": "c673fbf061e45f70a29a77caa75c9efc594c011d1bd42dd7137a43ef49acc8f3",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB18.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          64.0,
+          159.0,
+          132.0,
+          228.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB18.jpg",
+    "sha256": "c0071533dab35b820a2e2a2ddf60435cd4112854d2c7f2bb32881c3d3528062a",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB19.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          73.0,
+          154.0,
+          143.0,
+          226.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB19.jpg",
+    "sha256": "1ab743315b423717d0c1e1e2c65287dfc8488b4b8566cee9415df55990c8df64",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB2.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          15.0,
+          194.0,
+          79.0,
+          260.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          186.0,
+          198.0,
+          247.0,
+          259.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          355.0,
+          198.0,
+          416.0,
+          259.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB2.jpg",
+    "sha256": "ad8f6ef3f3c8905ce9c70974f26f3690e5d1f0ee62a81b635fe1a8c46806d012",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB21.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          283.0,
+          153.0,
+          354.0,
+          222.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          78.0,
+          366.0,
+          137.0,
+          402.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          306.0,
+          366.0,
+          365.0,
+          401.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB21.jpg",
+    "sha256": "19c28217895bb21870f8340dcffb2e78a456ecdf520c5c37ca801a0815c03ea0",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB22.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          127.0,
+          55.0,
+          178.0,
+          113.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          250.0,
+          113.0,
+          307.0,
+          169.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          248.0,
+          262.0,
+          307.0,
+          316.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB22.jpg",
+    "sha256": "95fad956ae7948edbee415278868bf6694f0d598a439b7cf3f8d5e5ce26becc7",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB23.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          80.0,
+          108.0,
+          141.0,
+          168.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          80.0,
+          260.0,
+          139.0,
+          320.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          232.0,
+          156.0,
+          300.0,
+          223.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB23.jpg",
+    "sha256": "1c46c301ffe0674f4678dd3ec0c3e9a65c88c77579644685637dbbc95acb60f7",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB24.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          237.0,
+          154.0,
+          309.0,
+          223.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB24.jpg",
+    "sha256": "ec7b751bb85dd6bc1c2d194f380d14f4d5232c0603730d1a2452dcee6acee0f8",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB25.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          247.0,
+          154.0,
+          318.0,
+          224.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB25.jpg",
+    "sha256": "106355c688a9f5d0ddee9a5b273fceed4444d3c0383fbf456534da29392c51c0",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB26.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          260.0,
+          150.0,
+          326.0,
+          219.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB26.jpg",
+    "sha256": "1ef8d0ea6e18d0220a9465065b21d8a5ea65c7f8c7bbe1738f8d274c22a9a2a7",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB28.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          260.0,
+          361.0,
+          323.0,
+          398.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB28.jpg",
+    "sha256": "fbf397a175283cf39cd056a7faf301f00187f3196f7c26c12f75d9ab7ed1af1e",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB29.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          123.0,
+          147.0,
+          201.0,
+          216.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          310.0,
+          51.0,
+          363.0,
+          109.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          149.0,
+          358.0,
+          208.0,
+          397.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB29.jpg",
+    "sha256": "cf42e7ed685e1fe71f27bd63cd21b2b58f7b5ade24ecfabd80ea8feb6821f4c6",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB3.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          12.0,
+          194.0,
+          81.0,
+          262.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          181.0,
+          194.0,
+          250.0,
+          261.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB3.jpg",
+    "sha256": "401aba55504e7edc10a68be09a8790c58e1a6ea3df5feedfb75561d3ae61ce6f",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB30.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          96.0,
+          105.0,
+          164.0,
+          162.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          276.0,
+          100.0,
+          331.0,
+          164.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          100.0,
+          256.0,
+          164.0,
+          312.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          270.0,
+          253.0,
+          332.0,
+          313.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB30.jpg",
+    "sha256": "5ae5d113703f1c346912f87504a31c8886a7d003949ba04d2c8e6eddc39ab5bb",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB31.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          54.0,
+          142.0,
+          110.0,
+          195.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          250.0,
+          224.0,
+          291.0,
+          274.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          307.0,
+          137.0,
+          370.0,
+          198.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          202.0,
+          322.0,
+          240.0,
+          378.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          247.0,
+          321.0,
+          284.0,
+          378.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB31.jpg",
+    "sha256": "63b3099ad597efe96eb159807a8d1776a8309341a0fe29577d74368db991a799",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB32.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          60.0,
+          139.0,
+          117.0,
+          196.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          181.0,
+          176.0,
+          252.0,
+          241.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          317.0,
+          138.0,
+          375.0,
+          195.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB32.jpg",
+    "sha256": "78e39bfe9365db2a3622a5a3776f6b4c1f8c6bbf693de93b583abaf71981d4fc",
+    "duplicate": null,
+    "near": null
+  },
+  {
+    "dataset_id": "416x416",
+    "version": "fc202b7acf0731bab99358e26251cd56f4904df1",
+    "source_url": "https://github.com/hugh-98/spotsDatasets",
+    "license": "unknown",
+    "category": "C",
+    "image_path": "datasets/416x416/JPEGImages/20180118080614279PCB33.jpg",
+    "image_width": 416,
+    "image_height": 416,
+    "board_id": null,
+    "original_class": "spot",
+    "normalized_class": "spot",
+    "annotation_type": "VOC",
+    "bounding_box": [
+      {
+        "name": "spot",
+        "box": [
+          64.0,
+          136.0,
+          126.0,
+          196.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          193.0,
+          175.0,
+          260.0,
+          242.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          326.0,
+          138.0,
+          383.0,
+          195.0
+        ]
+      },
+      {
+        "name": "spot",
+        "box": [
+          351.0,
+          365.0,
+          411.0,
+          411.0
+        ]
+      }
+    ],
+    "mask_path": null,
+    "image_label": "spot",
+    "viewpoint": "unknown",
+    "split": "external",
+    "annotation_source": "416x416/JPEGImages/20180118080614279PCB33.jpg",
+    "sha256": "0fe7b1fab9f137b48e7804c0cef774006cf47d68916cc16362c710dda53e1e8c",
+    "duplicate": null,
+    "near": null
+  }
+]

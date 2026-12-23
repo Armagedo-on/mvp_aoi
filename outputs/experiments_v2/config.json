@@ -1,0 +1,29 @@
+{
+  "config": {
+    "size": 640,
+    "conf": 0.25,
+    "iou": 0.5,
+    "review": 0.1,
+    "low_memory": true,
+    "threads": 1,
+    "download_limit_mb": 2000
+  },
+  "source": "hshgogogo/pcb-solder-defect-yolov8-experiment/667136e70620f07f6da4e07bbcc5414d35004e26/datasets/pcb_solder/",
+  "classes": [
+    "insufficient_solder",
+    "excess_solder",
+    "solder_bridge",
+    "solder_void",
+    "missing_component",
+    "shifted_component",
+    "burn",
+    "physical_damage",
+    "oxidation"
+  ],
+  "weights": "78ab4614411aff641756a077a862749488f30509aa5a06cfacd64f64f44246c6",
+  "params": 21786766,
+  "torch": "2.16.0+cpu",
+  "ultralytics": "8.4.254",
+  "host": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "floor": 0.001
+}
