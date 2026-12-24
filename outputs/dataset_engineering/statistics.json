@@ -1,0 +1,7106 @@
+{
+  "images": 755,
+  "selected": 755,
+  "objects": 1145,
+  "by_source": {
+    "spots": 60,
+    "namdayroi": 10,
+    "smt_v4": 359,
+    "roland": 2,
+    "resistor": 60,
+    "pcb_solder": 80,
+    "nano": 2,
+    "furkan": 160,
+    "parsa": 6,
+    "visa": 3,
+    "wang": 13
+  },
+  "by_domain": {
+    "board_region": 60,
+    "full_board": 29,
+    "component_roi": 419,
+    "reference_pairs": 7,
+    "solder_macro": 240
+  },
+  "by_split": {
+    "review": 280,
+    "test": 233,
+    "train": 84,
+    "val": 150,
+    "demo": 8
+  },
+  "train_before": {
+    "solder_bridge": 12,
+    "missing_component": 12,
+    "normal": 12,
+    "shifted_component": 12,
+    "tombstone": 12
+  },
+  "train_after": {
+    "solder_bridge": 48,
+    "missing_component": 48,
+    "normal": 48,
+    "shifted_component": 48,
+    "tombstone": 48
+  },
+  "all_targets": {
+    "solder_bridge": 36,
+    "missing_component": 44,
+    "normal": 112,
+    "shifted_component": 42,
+    "tombstone": 42
+  },
+  "width_range": [
+    16,
+    4096
+  ],
+  "height_range": [
+    16,
+    4096
+  ],
+  "object_dimensions": [
+    {
+      "width": 22.0,
+      "height": 19.0,
+      "relative_area": 0.002415403106508876,
+      "domain": "board_region"
+    },
+    {
+      "width": 57.0,
+      "height": 70.0,
+      "relative_area": 0.02305612056213018,
+      "domain": "board_region"
+    },
+    {
+      "width": 64.0,
+      "height": 66.0,
+      "relative_area": 0.02440828402366864,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 70.0,
+      "relative_area": 0.02386510724852071,
+      "domain": "board_region"
+    },
+    {
+      "width": 47.0,
+      "height": 63.0,
+      "relative_area": 0.017110068417159764,
+      "domain": "board_region"
+    },
+    {
+      "width": 68.0,
+      "height": 69.0,
+      "relative_area": 0.027112610946745563,
+      "domain": "board_region"
+    },
+    {
+      "width": 57.0,
+      "height": 59.0,
+      "relative_area": 0.019433015902366863,
+      "domain": "board_region"
+    },
+    {
+      "width": 62.0,
+      "height": 60.0,
+      "relative_area": 0.021495931952662722,
+      "domain": "board_region"
+    },
+    {
+      "width": 68.0,
+      "height": 70.0,
+      "relative_area": 0.027505547337278106,
+      "domain": "board_region"
+    },
+    {
+      "width": 55.0,
+      "height": 55.0,
+      "relative_area": 0.017479890902366863,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 59.0,
+      "relative_area": 0.020455806213017753,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 61.0,
+      "relative_area": 0.020796736316568046,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 38.0,
+      "relative_area": 0.013174926035502958,
+      "domain": "board_region"
+    },
+    {
+      "width": 64.0,
+      "height": 38.0,
+      "relative_area": 0.014053254437869823,
+      "domain": "board_region"
+    },
+    {
+      "width": 69.0,
+      "height": 67.0,
+      "relative_area": 0.026713896079881658,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 36.0,
+      "relative_area": 0.01227348372781065,
+      "domain": "board_region"
+    },
+    {
+      "width": 57.0,
+      "height": 36.0,
+      "relative_area": 0.011857433431952663,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 55.0,
+      "relative_area": 0.019068971893491125,
+      "domain": "board_region"
+    },
+    {
+      "width": 56.0,
+      "height": 59.0,
+      "relative_area": 0.019092085798816567,
+      "domain": "board_region"
+    },
+    {
+      "width": 63.0,
+      "height": 58.0,
+      "relative_area": 0.0211145525147929,
+      "domain": "board_region"
+    },
+    {
+      "width": 66.0,
+      "height": 61.0,
+      "relative_area": 0.02326414571005917,
+      "domain": "board_region"
+    },
+    {
+      "width": 46.0,
+      "height": 38.0,
+      "relative_area": 0.010100776627218935,
+      "domain": "board_region"
+    },
+    {
+      "width": 47.0,
+      "height": 37.0,
+      "relative_area": 0.010048770340236686,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.0,
+      "height": 56.0,
+      "relative_area": 0.018768491124260354,
+      "domain": "board_region"
+    },
+    {
+      "width": 68.0,
+      "height": 72.0,
+      "relative_area": 0.028291420118343194,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 61.0,
+      "relative_area": 0.021149223372781065,
+      "domain": "board_region"
+    },
+    {
+      "width": 42.0,
+      "height": 48.0,
+      "relative_area": 0.01164940828402367,
+      "domain": "board_region"
+    },
+    {
+      "width": 34.0,
+      "height": 56.0,
+      "relative_area": 0.011002218934911243,
+      "domain": "board_region"
+    },
+    {
+      "width": 36.0,
+      "height": 58.0,
+      "relative_area": 0.012065458579881656,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 55.0,
+      "relative_area": 0.018751155695266274,
+      "domain": "board_region"
+    },
+    {
+      "width": 67.0,
+      "height": 65.0,
+      "relative_area": 0.025165264423076924,
+      "domain": "board_region"
+    },
+    {
+      "width": 62.0,
+      "height": 59.0,
+      "relative_area": 0.021137666420118342,
+      "domain": "board_region"
+    },
+    {
+      "width": 62.0,
+      "height": 57.0,
+      "relative_area": 0.020421135355029586,
+      "domain": "board_region"
+    },
+    {
+      "width": 69.0,
+      "height": 61.0,
+      "relative_area": 0.024321606878698224,
+      "domain": "board_region"
+    },
+    {
+      "width": 61.0,
+      "height": 59.0,
+      "relative_area": 0.020796736316568046,
+      "domain": "board_region"
+    },
+    {
+      "width": 52.0,
+      "height": 48.0,
+      "relative_area": 0.014423076923076924,
+      "domain": "board_region"
+    },
+    {
+      "width": 44.0,
+      "height": 57.0,
+      "relative_area": 0.014492418639053255,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 58.0,
+      "relative_area": 0.01977394600591716,
+      "domain": "board_region"
+    },
+    {
+      "width": 69.0,
+      "height": 67.0,
+      "relative_area": 0.026713896079881658,
+      "domain": "board_region"
+    },
+    {
+      "width": 61.0,
+      "height": 59.0,
+      "relative_area": 0.020796736316568046,
+      "domain": "board_region"
+    },
+    {
+      "width": 51.0,
+      "height": 47.0,
+      "relative_area": 0.01385100776627219,
+      "domain": "board_region"
+    },
+    {
+      "width": 61.0,
+      "height": 63.0,
+      "relative_area": 0.022206684541420118,
+      "domain": "board_region"
+    },
+    {
+      "width": 64.0,
+      "height": 59.0,
+      "relative_area": 0.021819526627218935,
+      "domain": "board_region"
+    },
+    {
+      "width": 54.0,
+      "height": 65.0,
+      "relative_area": 0.020282451923076924,
+      "domain": "board_region"
+    },
+    {
+      "width": 49.0,
+      "height": 60.0,
+      "relative_area": 0.016988720414201183,
+      "domain": "board_region"
+    },
+    {
+      "width": 44.0,
+      "height": 63.0,
+      "relative_area": 0.016017936390532544,
+      "domain": "board_region"
+    },
+    {
+      "width": 56.0,
+      "height": 76.0,
+      "relative_area": 0.02459319526627219,
+      "domain": "board_region"
+    },
+    {
+      "width": 53.0,
+      "height": 70.0,
+      "relative_area": 0.021438147189349114,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.0,
+      "height": 34.0,
+      "relative_area": 0.011395155325443787,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.0,
+      "height": 36.0,
+      "relative_area": 0.012065458579881656,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 37.0,
+      "relative_area": 0.012614413831360947,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.0,
+      "height": 37.0,
+      "relative_area": 0.012400610207100591,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 35.0,
+      "relative_area": 0.012134800295857989,
+      "domain": "board_region"
+    },
+    {
+      "width": 55.0,
+      "height": 38.0,
+      "relative_area": 0.012077015532544378,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 34.0,
+      "relative_area": 0.011591623520710059,
+      "domain": "board_region"
+    },
+    {
+      "width": 64.0,
+      "height": 42.0,
+      "relative_area": 0.015532544378698224,
+      "domain": "board_region"
+    },
+    {
+      "width": 62.0,
+      "height": 35.0,
+      "relative_area": 0.012539293639053255,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 39.0,
+      "relative_area": 0.0087890625,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 41.0,
+      "relative_area": 0.009239783653846154,
+      "domain": "board_region"
+    },
+    {
+      "width": 48.0,
+      "height": 62.0,
+      "relative_area": 0.01719674556213018,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 39.0,
+      "relative_area": 0.008338341346153846,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 53.0,
+      "relative_area": 0.012250369822485207,
+      "domain": "board_region"
+    },
+    {
+      "width": 36.0,
+      "height": 46.0,
+      "relative_area": 0.009569156804733728,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 48.0,
+      "relative_area": 0.010262573964497042,
+      "domain": "board_region"
+    },
+    {
+      "width": 41.0,
+      "height": 51.0,
+      "relative_area": 0.01208279400887574,
+      "domain": "board_region"
+    },
+    {
+      "width": 49.0,
+      "height": 61.0,
+      "relative_area": 0.01727186575443787,
+      "domain": "board_region"
+    },
+    {
+      "width": 53.0,
+      "height": 54.0,
+      "relative_area": 0.01653799926035503,
+      "domain": "board_region"
+    },
+    {
+      "width": 53.0,
+      "height": 66.0,
+      "relative_area": 0.020213110207100593,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 38.0,
+      "relative_area": 0.008563701923076924,
+      "domain": "board_region"
+    },
+    {
+      "width": 33.0,
+      "height": 41.0,
+      "relative_area": 0.007818278476331361,
+      "domain": "board_region"
+    },
+    {
+      "width": 67.0,
+      "height": 67.0,
+      "relative_area": 0.02593958025147929,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 61.0,
+      "relative_area": 0.021149223372781065,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 60.0,
+      "relative_area": 0.020455806213017753,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 40.0,
+      "relative_area": 0.009014423076923076,
+      "domain": "board_region"
+    },
+    {
+      "width": 75.0,
+      "height": 51.0,
+      "relative_area": 0.02210267196745562,
+      "domain": "board_region"
+    },
+    {
+      "width": 74.0,
+      "height": 54.0,
+      "relative_area": 0.023090791420118342,
+      "domain": "board_region"
+    },
+    {
+      "width": 64.0,
+      "height": 62.0,
+      "relative_area": 0.022928994082840236,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 61.0,
+      "relative_area": 0.021149223372781065,
+      "domain": "board_region"
+    },
+    {
+      "width": 63.0,
+      "height": 59.0,
+      "relative_area": 0.02147859652366864,
+      "domain": "board_region"
+    },
+    {
+      "width": 73.0,
+      "height": 63.0,
+      "relative_area": 0.026575212647928993,
+      "domain": "board_region"
+    },
+    {
+      "width": 57.0,
+      "height": 59.0,
+      "relative_area": 0.019433015902366863,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.0,
+      "height": 58.0,
+      "relative_area": 0.019438794378698224,
+      "domain": "board_region"
+    },
+    {
+      "width": 53.0,
+      "height": 41.0,
+      "relative_area": 0.012556629068047337,
+      "domain": "board_region"
+    },
+    {
+      "width": 68.0,
+      "height": 65.0,
+      "relative_area": 0.025540865384615384,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 58.0,
+      "relative_area": 0.01977394600591716,
+      "domain": "board_region"
+    },
+    {
+      "width": 55.0,
+      "height": 75.0,
+      "relative_area": 0.023836214866863905,
+      "domain": "board_region"
+    },
+    {
+      "width": 56.0,
+      "height": 71.0,
+      "relative_area": 0.022975221893491125,
+      "domain": "board_region"
+    },
+    {
+      "width": 47.0,
+      "height": 62.0,
+      "relative_area": 0.0168384800295858,
+      "domain": "board_region"
+    },
+    {
+      "width": 47.0,
+      "height": 64.0,
+      "relative_area": 0.017381656804733726,
+      "domain": "board_region"
+    },
+    {
+      "width": 62.0,
+      "height": 33.0,
+      "relative_area": 0.011822762573964496,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.0,
+      "height": 38.0,
+      "relative_area": 0.012735761834319527,
+      "domain": "board_region"
+    },
+    {
+      "width": 62.0,
+      "height": 40.0,
+      "relative_area": 0.014330621301775148,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 37.0,
+      "relative_area": 0.012828217455621302,
+      "domain": "board_region"
+    },
+    {
+      "width": 42.0,
+      "height": 41.0,
+      "relative_area": 0.00995053624260355,
+      "domain": "board_region"
+    },
+    {
+      "width": 57.0,
+      "height": 72.0,
+      "relative_area": 0.023714866863905327,
+      "domain": "board_region"
+    },
+    {
+      "width": 61.0,
+      "height": 30.0,
+      "relative_area": 0.010574611686390532,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.0,
+      "height": 34.0,
+      "relative_area": 0.011395155325443787,
+      "domain": "board_region"
+    },
+    {
+      "width": 56.0,
+      "height": 36.0,
+      "relative_area": 0.01164940828402367,
+      "domain": "board_region"
+    },
+    {
+      "width": 65.0,
+      "height": 41.0,
+      "relative_area": 0.015399639423076924,
+      "domain": "board_region"
+    },
+    {
+      "width": 63.0,
+      "height": 39.0,
+      "relative_area": 0.014197716346153846,
+      "domain": "board_region"
+    },
+    {
+      "width": 34.0,
+      "height": 51.0,
+      "relative_area": 0.010019877958579882,
+      "domain": "board_region"
+    },
+    {
+      "width": 35.0,
+      "height": 46.0,
+      "relative_area": 0.009303346893491124,
+      "domain": "board_region"
+    },
+    {
+      "width": 23.0,
+      "height": 49.0,
+      "relative_area": 0.006512342825443787,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 41.0,
+      "relative_area": 0.009476701183431952,
+      "domain": "board_region"
+    },
+    {
+      "width": 66.0,
+      "height": 66.0,
+      "relative_area": 0.025171042899408285,
+      "domain": "board_region"
+    },
+    {
+      "width": 55.0,
+      "height": 73.0,
+      "relative_area": 0.0232005824704142,
+      "domain": "board_region"
+    },
+    {
+      "width": 41.0,
+      "height": 70.0,
+      "relative_area": 0.016584227071005916,
+      "domain": "board_region"
+    },
+    {
+      "width": 50.0,
+      "height": 62.0,
+      "relative_area": 0.017913276627218935,
+      "domain": "board_region"
+    },
+    {
+      "width": 46.0,
+      "height": 62.0,
+      "relative_area": 0.01648021449704142,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 46.0,
+      "relative_area": 0.00983496671597633,
+      "domain": "board_region"
+    },
+    {
+      "width": 36.0,
+      "height": 46.0,
+      "relative_area": 0.009569156804733728,
+      "domain": "board_region"
+    },
+    {
+      "width": 41.0,
+      "height": 48.0,
+      "relative_area": 0.011372041420118344,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 37.0,
+      "relative_area": 0.008338341346153846,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 39.0,
+      "relative_area": 0.008338341346153846,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 82.0,
+      "relative_area": 0.02795626849112426,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 83.0,
+      "relative_area": 0.028776812130177513,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 80.0,
+      "relative_area": 0.027736686390532544,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 57.0,
+      "relative_area": 0.013174926035502958,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 54.0,
+      "relative_area": 0.011545395710059171,
+      "domain": "board_region"
+    },
+    {
+      "width": 22.0,
+      "height": 56.0,
+      "relative_area": 0.007119082840236686,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 53.0,
+      "relative_area": 0.012250369822485207,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 57.0,
+      "relative_area": 0.013174926035502958,
+      "domain": "board_region"
+    },
+    {
+      "width": 43.0,
+      "height": 56.0,
+      "relative_area": 0.01391457100591716,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 55.0,
+      "relative_area": 0.012712647928994084,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 55.0,
+      "relative_area": 0.012712647928994084,
+      "domain": "board_region"
+    },
+    {
+      "width": 49.0,
+      "height": 45.0,
+      "relative_area": 0.012741540310650888,
+      "domain": "board_region"
+    },
+    {
+      "width": 53.0,
+      "height": 43.0,
+      "relative_area": 0.013169147559171597,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 50.0,
+      "relative_area": 0.010690181213017751,
+      "domain": "board_region"
+    },
+    {
+      "width": 52.0,
+      "height": 71.0,
+      "relative_area": 0.021334134615384616,
+      "domain": "board_region"
+    },
+    {
+      "width": 56.0,
+      "height": 72.0,
+      "relative_area": 0.02329881656804734,
+      "domain": "board_region"
+    },
+    {
+      "width": 45.0,
+      "height": 57.0,
+      "relative_area": 0.014821791789940829,
+      "domain": "board_region"
+    },
+    {
+      "width": 44.0,
+      "height": 60.0,
+      "relative_area": 0.0152551775147929,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 34.0,
+      "relative_area": 0.01178809171597633,
+      "domain": "board_region"
+    },
+    {
+      "width": 38.0,
+      "height": 38.0,
+      "relative_area": 0.008344119822485207,
+      "domain": "board_region"
+    },
+    {
+      "width": 50.0,
+      "height": 38.0,
+      "relative_area": 0.010979105029585799,
+      "domain": "board_region"
+    },
+    {
+      "width": 52.0,
+      "height": 37.0,
+      "relative_area": 0.011117788461538462,
+      "domain": "board_region"
+    },
+    {
+      "width": 61.0,
+      "height": 35.0,
+      "relative_area": 0.012337046967455622,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 42.0,
+      "relative_area": 0.00970784023668639,
+      "domain": "board_region"
+    },
+    {
+      "width": 44.0,
+      "height": 34.0,
+      "relative_area": 0.008644600591715977,
+      "domain": "board_region"
+    },
+    {
+      "width": 44.0,
+      "height": 33.0,
+      "relative_area": 0.008390347633136095,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 52.0,
+      "relative_area": 0.01171875,
+      "domain": "board_region"
+    },
+    {
+      "width": 34.0,
+      "height": 43.0,
+      "relative_area": 0.008448132396449703,
+      "domain": "board_region"
+    },
+    {
+      "width": 34.0,
+      "height": 45.0,
+      "relative_area": 0.008841068786982249,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 49.0,
+      "relative_area": 0.01104266826923077,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 32.0,
+      "relative_area": 0.007211538461538462,
+      "domain": "board_region"
+    },
+    {
+      "width": 36.0,
+      "height": 49.0,
+      "relative_area": 0.01019323224852071,
+      "domain": "board_region"
+    },
+    {
+      "width": 32.0,
+      "height": 46.0,
+      "relative_area": 0.008505917159763314,
+      "domain": "board_region"
+    },
+    {
+      "width": 35.0,
+      "height": 49.0,
+      "relative_area": 0.009910086908284023,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 49.0,
+      "relative_area": 0.010476377588757397,
+      "domain": "board_region"
+    },
+    {
+      "width": 56.0,
+      "height": 33.0,
+      "relative_area": 0.01067862426035503,
+      "domain": "board_region"
+    },
+    {
+      "width": 56.0,
+      "height": 30.0,
+      "relative_area": 0.00970784023668639,
+      "domain": "board_region"
+    },
+    {
+      "width": 34.0,
+      "height": 31.0,
+      "relative_area": 0.006090514053254438,
+      "domain": "board_region"
+    },
+    {
+      "width": 47.0,
+      "height": 31.0,
+      "relative_area": 0.0084192400147929,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 82.0,
+      "relative_area": 0.02795626849112426,
+      "domain": "board_region"
+    },
+    {
+      "width": 56.0,
+      "height": 74.0,
+      "relative_area": 0.023946005917159764,
+      "domain": "board_region"
+    },
+    {
+      "width": 57.0,
+      "height": 70.0,
+      "relative_area": 0.02305612056213018,
+      "domain": "board_region"
+    },
+    {
+      "width": 50.0,
+      "height": 70.0,
+      "relative_area": 0.020224667159763312,
+      "domain": "board_region"
+    },
+    {
+      "width": 55.0,
+      "height": 70.0,
+      "relative_area": 0.022247133875739646,
+      "domain": "board_region"
+    },
+    {
+      "width": 36.0,
+      "height": 54.0,
+      "relative_area": 0.01123335798816568,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 56.0,
+      "relative_area": 0.012620192307692308,
+      "domain": "board_region"
+    },
+    {
+      "width": 41.0,
+      "height": 56.0,
+      "relative_area": 0.013267381656804734,
+      "domain": "board_region"
+    },
+    {
+      "width": 41.0,
+      "height": 56.0,
+      "relative_area": 0.013267381656804734,
+      "domain": "board_region"
+    },
+    {
+      "width": 29.0,
+      "height": 57.0,
+      "relative_area": 0.009551821375739645,
+      "domain": "board_region"
+    },
+    {
+      "width": 50.0,
+      "height": 34.0,
+      "relative_area": 0.00982340976331361,
+      "domain": "board_region"
+    },
+    {
+      "width": 31.0,
+      "height": 56.0,
+      "relative_area": 0.010031434911242603,
+      "domain": "board_region"
+    },
+    {
+      "width": 42.0,
+      "height": 58.0,
+      "relative_area": 0.014076368343195266,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 56.0,
+      "relative_area": 0.012943786982248521,
+      "domain": "board_region"
+    },
+    {
+      "width": 32.0,
+      "height": 51.0,
+      "relative_area": 0.009430473372781065,
+      "domain": "board_region"
+    },
+    {
+      "width": 54.0,
+      "height": 66.0,
+      "relative_area": 0.020594489644970414,
+      "domain": "board_region"
+    },
+    {
+      "width": 53.0,
+      "height": 67.0,
+      "relative_area": 0.020519369452662722,
+      "domain": "board_region"
+    },
+    {
+      "width": 47.0,
+      "height": 63.0,
+      "relative_area": 0.017110068417159764,
+      "domain": "board_region"
+    },
+    {
+      "width": 44.0,
+      "height": 64.0,
+      "relative_area": 0.016272189349112426,
+      "domain": "board_region"
+    },
+    {
+      "width": 34.0,
+      "height": 64.0,
+      "relative_area": 0.01257396449704142,
+      "domain": "board_region"
+    },
+    {
+      "width": 55.0,
+      "height": 65.0,
+      "relative_area": 0.020658052884615384,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.0,
+      "height": 29.0,
+      "relative_area": 0.009719397189349112,
+      "domain": "board_region"
+    },
+    {
+      "width": 38.0,
+      "height": 42.0,
+      "relative_area": 0.00922244822485207,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.0,
+      "height": 35.0,
+      "relative_area": 0.011730306952662722,
+      "domain": "board_region"
+    },
+    {
+      "width": 53.0,
+      "height": 40.0,
+      "relative_area": 0.012250369822485207,
+      "domain": "board_region"
+    },
+    {
+      "width": 42.0,
+      "height": 40.0,
+      "relative_area": 0.00970784023668639,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 29.0,
+      "relative_area": 0.010054548816568048,
+      "domain": "board_region"
+    },
+    {
+      "width": 48.0,
+      "height": 36.0,
+      "relative_area": 0.009985207100591717,
+      "domain": "board_region"
+    },
+    {
+      "width": 44.0,
+      "height": 34.0,
+      "relative_area": 0.008644600591715977,
+      "domain": "board_region"
+    },
+    {
+      "width": 38.0,
+      "height": 52.0,
+      "relative_area": 0.01141826923076923,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 46.0,
+      "relative_area": 0.010366586538461538,
+      "domain": "board_region"
+    },
+    {
+      "width": 26.0,
+      "height": 50.0,
+      "relative_area": 0.007512019230769231,
+      "domain": "board_region"
+    },
+    {
+      "width": 33.0,
+      "height": 51.0,
+      "relative_area": 0.009725175665680473,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 46.0,
+      "relative_area": 0.00983496671597633,
+      "domain": "board_region"
+    },
+    {
+      "width": 56.0,
+      "height": 35.0,
+      "relative_area": 0.011325813609467456,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 30.0,
+      "relative_area": 0.010227903106508876,
+      "domain": "board_region"
+    },
+    {
+      "width": 35.0,
+      "height": 46.0,
+      "relative_area": 0.009303346893491124,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 47.0,
+      "relative_area": 0.010048770340236686,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 48.0,
+      "relative_area": 0.011094674556213017,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 48.0,
+      "relative_area": 0.010262573964497042,
+      "domain": "board_region"
+    },
+    {
+      "width": 39.0,
+      "height": 48.0,
+      "relative_area": 0.010817307692307692,
+      "domain": "board_region"
+    },
+    {
+      "width": 40.0,
+      "height": 50.0,
+      "relative_area": 0.011556952662721894,
+      "domain": "board_region"
+    },
+    {
+      "width": 72.0,
+      "height": 70.0,
+      "relative_area": 0.02912352071005917,
+      "domain": "board_region"
+    },
+    {
+      "width": 57.0,
+      "height": 68.0,
+      "relative_area": 0.02239737426035503,
+      "domain": "board_region"
+    },
+    {
+      "width": 62.0,
+      "height": 63.0,
+      "relative_area": 0.02257072855029586,
+      "domain": "board_region"
+    },
+    {
+      "width": 73.0,
+      "height": 72.0,
+      "relative_area": 0.030371671597633137,
+      "domain": "board_region"
+    },
+    {
+      "width": 68.0,
+      "height": 69.0,
+      "relative_area": 0.027112610946745563,
+      "domain": "board_region"
+    },
+    {
+      "width": 70.0,
+      "height": 72.0,
+      "relative_area": 0.02912352071005917,
+      "domain": "board_region"
+    },
+    {
+      "width": 64.0,
+      "height": 66.0,
+      "relative_area": 0.02440828402366864,
+      "domain": "board_region"
+    },
+    {
+      "width": 61.0,
+      "height": 61.0,
+      "relative_area": 0.021501710428994084,
+      "domain": "board_region"
+    },
+    {
+      "width": 61.0,
+      "height": 61.0,
+      "relative_area": 0.021501710428994084,
+      "domain": "board_region"
+    },
+    {
+      "width": 71.0,
+      "height": 69.0,
+      "relative_area": 0.028308755547337278,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 36.0,
+      "relative_area": 0.01227348372781065,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 35.0,
+      "relative_area": 0.011932553624260355,
+      "domain": "board_region"
+    },
+    {
+      "width": 51.0,
+      "height": 58.0,
+      "relative_area": 0.01709273298816568,
+      "domain": "board_region"
+    },
+    {
+      "width": 57.0,
+      "height": 56.0,
+      "relative_area": 0.01844489644970414,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 54.0,
+      "relative_area": 0.018410225591715977,
+      "domain": "board_region"
+    },
+    {
+      "width": 61.0,
+      "height": 60.0,
+      "relative_area": 0.021149223372781065,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 60.0,
+      "relative_area": 0.020455806213017753,
+      "domain": "board_region"
+    },
+    {
+      "width": 68.0,
+      "height": 67.0,
+      "relative_area": 0.02632673816568047,
+      "domain": "board_region"
+    },
+    {
+      "width": 72.0,
+      "height": 69.0,
+      "relative_area": 0.028707470414201183,
+      "domain": "board_region"
+    },
+    {
+      "width": 71.0,
+      "height": 70.0,
+      "relative_area": 0.028719027366863905,
+      "domain": "board_region"
+    },
+    {
+      "width": 66.0,
+      "height": 69.0,
+      "relative_area": 0.026315181213017753,
+      "domain": "board_region"
+    },
+    {
+      "width": 63.0,
+      "height": 37.0,
+      "relative_area": 0.013469628328402367,
+      "domain": "board_region"
+    },
+    {
+      "width": 78.0,
+      "height": 69.0,
+      "relative_area": 0.031099759615384616,
+      "domain": "board_region"
+    },
+    {
+      "width": 53.0,
+      "height": 58.0,
+      "relative_area": 0.01776303624260355,
+      "domain": "board_region"
+    },
+    {
+      "width": 59.0,
+      "height": 39.0,
+      "relative_area": 0.013296274038461538,
+      "domain": "board_region"
+    },
+    {
+      "width": 69.0,
+      "height": 68.0,
+      "relative_area": 0.027112610946745563,
+      "domain": "board_region"
+    },
+    {
+      "width": 69.0,
+      "height": 67.0,
+      "relative_area": 0.026713896079881658,
+      "domain": "board_region"
+    },
+    {
+      "width": 68.0,
+      "height": 57.0,
+      "relative_area": 0.02239737426035503,
+      "domain": "board_region"
+    },
+    {
+      "width": 55.0,
+      "height": 64.0,
+      "relative_area": 0.020340236686390532,
+      "domain": "board_region"
+    },
+    {
+      "width": 64.0,
+      "height": 56.0,
+      "relative_area": 0.020710059171597635,
+      "domain": "board_region"
+    },
+    {
+      "width": 62.0,
+      "height": 60.0,
+      "relative_area": 0.021495931952662722,
+      "domain": "board_region"
+    },
+    {
+      "width": 56.0,
+      "height": 53.0,
+      "relative_area": 0.01715051775147929,
+      "domain": "board_region"
+    },
+    {
+      "width": 41.0,
+      "height": 50.0,
+      "relative_area": 0.011845876479289941,
+      "domain": "board_region"
+    },
+    {
+      "width": 63.0,
+      "height": 61.0,
+      "relative_area": 0.022206684541420118,
+      "domain": "board_region"
+    },
+    {
+      "width": 38.0,
+      "height": 56.0,
+      "relative_area": 0.012296597633136095,
+      "domain": "board_region"
+    },
+    {
+      "width": 37.0,
+      "height": 57.0,
+      "relative_area": 0.012186806582840236,
+      "domain": "board_region"
+    },
+    {
+      "width": 57.0,
+      "height": 57.0,
+      "relative_area": 0.018774269600591715,
+      "domain": "board_region"
+    },
+    {
+      "width": 71.0,
+      "height": 65.0,
+      "relative_area": 0.026667668269230768,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.0,
+      "height": 57.0,
+      "relative_area": 0.01910364275147929,
+      "domain": "board_region"
+    },
+    {
+      "width": 62.0,
+      "height": 60.0,
+      "relative_area": 0.021495931952662722,
+      "domain": "board_region"
+    },
+    {
+      "width": 67.0,
+      "height": 67.0,
+      "relative_area": 0.02593958025147929,
+      "domain": "board_region"
+    },
+    {
+      "width": 57.0,
+      "height": 57.0,
+      "relative_area": 0.018774269600591715,
+      "domain": "board_region"
+    },
+    {
+      "width": 60.0,
+      "height": 46.0,
+      "relative_area": 0.015948594674556213,
+      "domain": "board_region"
+    },
+    {
+      "width": 58.22222222222217,
+      "height": 93.15555555555557,
+      "relative_area": 0.0009284730251121825,
+      "domain": "full_board"
+    },
+    {
+      "width": 58.22222222222217,
+      "height": 93.15555555555557,
+      "relative_area": 0.0009284730251121825,
+      "domain": "full_board"
+    },
+    {
+      "width": 58.22222222222217,
+      "height": 93.15555555555557,
+      "relative_area": 0.0009284730251121825,
+      "domain": "full_board"
+    },
+    {
+      "width": 58.22222222222217,
+      "height": 93.15555555555557,
+      "relative_area": 0.0009284730251121825,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.04416314408832,
+      "height": 48.201892338221796,
+      "relative_area": 0.0008750293303848314,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.86435237791011,
+      "height": 53.022081572044044,
+      "relative_area": 0.0010062837299425538,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.86435237791011,
+      "height": 53.022081572044044,
+      "relative_area": 0.0010062837299425538,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.86435237791011,
+      "height": 53.022081572044044,
+      "relative_area": 0.0010062837299425538,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.86435237791011,
+      "height": 53.022081572044044,
+      "relative_area": 0.0010062837299425538,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.86435237791011,
+      "height": 53.022081572044044,
+      "relative_area": 0.0010062837299425538,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.86435237791011,
+      "height": 53.022081572044044,
+      "relative_area": 0.0010062837299425538,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.86435237791011,
+      "height": 53.022081572044044,
+      "relative_area": 0.0010062837299425538,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.86435237791011,
+      "height": 53.022081572044044,
+      "relative_area": 0.0010062837299425538,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.86435237791011,
+      "height": 53.022081572044044,
+      "relative_area": 0.0010062837299425538,
+      "domain": "full_board"
+    },
+    {
+      "width": 57.84227080586652,
+      "height": 91.58359544262134,
+      "relative_area": 0.0009068485787624635,
+      "domain": "full_board"
+    },
+    {
+      "width": 57.84227080586652,
+      "height": 91.58359544262134,
+      "relative_area": 0.0009068485787624635,
+      "domain": "full_board"
+    },
+    {
+      "width": 57.84227080586652,
+      "height": 91.58359544262134,
+      "relative_area": 0.0009068485787624635,
+      "domain": "full_board"
+    },
+    {
+      "width": 57.84227080586652,
+      "height": 91.58359544262134,
+      "relative_area": 0.0009068485787624635,
+      "domain": "full_board"
+    },
+    {
+      "width": 57.84227080586652,
+      "height": 91.58359544262134,
+      "relative_area": 0.0009068485787624635,
+      "domain": "full_board"
+    },
+    {
+      "width": 57.84227080586652,
+      "height": 91.58359544262134,
+      "relative_area": 0.0009068485787624635,
+      "domain": "full_board"
+    },
+    {
+      "width": 57.84227080586652,
+      "height": 91.58359544262134,
+      "relative_area": 0.0009068485787624635,
+      "domain": "full_board"
+    },
+    {
+      "width": 57.84227080586652,
+      "height": 91.5835954426214,
+      "relative_area": 0.0009068485787624642,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.86435237791011,
+      "height": 55.432176188955054,
+      "relative_area": 0.0010520238994853955,
+      "domain": "full_board"
+    },
+    {
+      "width": 101.22397391026584,
+      "height": 53.022081572044044,
+      "relative_area": 0.0009187807969040716,
+      "domain": "full_board"
+    },
+    {
+      "width": 62.66246003968854,
+      "height": 103.63406852717696,
+      "relative_area": 0.0011116849901934573,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.201892338222024,
+      "height": 108.45425776099904,
+      "relative_area": 0.0008949163606208515,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.201892338222024,
+      "height": 108.4542577609991,
+      "relative_area": 0.0008949163606208519,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.201892338222024,
+      "height": 108.4542577609991,
+      "relative_area": 0.0008949163606208519,
+      "domain": "full_board"
+    },
+    {
+      "width": 79.53312235806652,
+      "height": 175.93690703450966,
+      "relative_area": 0.002395392791928486,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.80756935288719,
+      "height": 310.90220558153055,
+      "relative_area": 0.010261707601785715,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.80756935288719,
+      "height": 310.9022055815308,
+      "relative_area": 0.010261707601785722,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.80756935288719,
+      "height": 310.9022055815308,
+      "relative_area": 0.010261707601785722,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.80756935288719,
+      "height": 310.9022055815308,
+      "relative_area": 0.010261707601785722,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.80756935288719,
+      "height": 310.9022055815308,
+      "relative_area": 0.010261707601785722,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.80756935288719,
+      "height": 310.9022055815308,
+      "relative_area": 0.010261707601785722,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.80756935288719,
+      "height": 310.90220558153067,
+      "relative_area": 0.010261707601785719,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.80756935288719,
+      "height": 310.90220558153067,
+      "relative_area": 0.010261707601785719,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.80756935288719,
+      "height": 310.90220558153067,
+      "relative_area": 0.010261707601785719,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.80756935288719,
+      "height": 310.90220558153067,
+      "relative_area": 0.010261707601785719,
+      "domain": "full_board"
+    },
+    {
+      "width": 118.09463622864314,
+      "height": 86.76340620880006,
+      "relative_area": 0.0017540360668168735,
+      "domain": "full_board"
+    },
+    {
+      "width": 118.0946362286436,
+      "height": 86.7634062088,
+      "relative_area": 0.0017540360668168791,
+      "domain": "full_board"
+    },
+    {
+      "width": 118.09463622864314,
+      "height": 86.7634062088,
+      "relative_area": 0.0017540360668168722,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.63406852717662,
+      "height": 93.99369005953236,
+      "relative_area": 0.0016675274852901722,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.63406852717662,
+      "height": 93.99369005953236,
+      "relative_area": 0.0016675274852901722,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.63406852717662,
+      "height": 93.99369005953236,
+      "relative_area": 0.0016675274852901722,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.63406852717662,
+      "height": 93.99369005953236,
+      "relative_area": 0.0016675274852901722,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.63406852717662,
+      "height": 93.99369005953236,
+      "relative_area": 0.0016675274852901722,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.63406852717662,
+      "height": 93.99369005953247,
+      "relative_area": 0.0016675274852901744,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.63406852717662,
+      "height": 93.99369005953236,
+      "relative_area": 0.0016675274852901722,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.63406852717662,
+      "height": 93.99369005953236,
+      "relative_area": 0.0016675274852901722,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.63406852717662,
+      "height": 93.99369005953236,
+      "relative_area": 0.0016675274852901722,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.00119049642535,
+      "height": 86.40214289356481,
+      "relative_area": 0.00044273563148328817,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.0011904964249,
+      "height": 86.40214289356481,
+      "relative_area": 0.000442735631483284,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.00119049642535,
+      "height": 86.40214289356481,
+      "relative_area": 0.00044273563148328817,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.00119049642535,
+      "height": 86.40214289356481,
+      "relative_area": 0.00044273563148328817,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 48.0011904964249,
+      "relative_area": 0.0005411213273684582,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767081,
+      "height": 52.80130954606739,
+      "relative_area": 0.0005546493605526684,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767058,
+      "height": 52.80130954606739,
+      "relative_area": 0.000554649360552667,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767058,
+      "height": 52.80130954606739,
+      "relative_area": 0.000554649360552667,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767058,
+      "height": 52.80130954606739,
+      "relative_area": 0.000554649360552667,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767081,
+      "height": 52.80130954606739,
+      "relative_area": 0.0005546493605526684,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767081,
+      "height": 52.80130954606739,
+      "relative_area": 0.0005546493605526684,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767058,
+      "height": 52.80130954606739,
+      "relative_area": 0.000554649360552667,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767081,
+      "height": 52.80130954606739,
+      "relative_area": 0.0005546493605526684,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767081,
+      "height": 52.80130954606739,
+      "relative_area": 0.0005546493605526684,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.8025000424932,
+      "height": 45.60113097160365,
+      "relative_area": 0.0004906986582273108,
+      "domain": "full_board"
+    },
+    {
+      "width": 112.80279766659896,
+      "height": 50.40125002124614,
+      "relative_area": 0.0006069167614916708,
+      "domain": "full_board"
+    },
+    {
+      "width": 88.80220241838651,
+      "height": 96.0023809928498,
+      "relative_area": 0.000910067686937866,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767604,
+      "height": 96.0023809928498,
+      "relative_area": 0.001008453382823087,
+      "domain": "full_board"
+    },
+    {
+      "width": 88.80220241838651,
+      "height": 96.0023809928498,
+      "relative_area": 0.000910067686937866,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.20255956731853,
+      "height": 96.0023809928498,
+      "relative_area": 0.0010576462307656741,
+      "domain": "full_board"
+    },
+    {
+      "width": 88.80220241838651,
+      "height": 96.0023809928498,
+      "relative_area": 0.000910067686937866,
+      "domain": "full_board"
+    },
+    {
+      "width": 88.80220241838651,
+      "height": 96.0023809928498,
+      "relative_area": 0.000910067686937866,
+      "domain": "full_board"
+    },
+    {
+      "width": 88.80220241838651,
+      "height": 96.0023809928498,
+      "relative_area": 0.000910067686937866,
+      "domain": "full_board"
+    },
+    {
+      "width": 88.80220241838651,
+      "height": 96.0023809928498,
+      "relative_area": 0.000910067686937866,
+      "domain": "full_board"
+    },
+    {
+      "width": 88.80220241838651,
+      "height": 96.0023809928498,
+      "relative_area": 0.000910067686937866,
+      "domain": "full_board"
+    },
+    {
+      "width": 115.20285719141975,
+      "height": 81.60202384392232,
+      "relative_area": 0.0010035340980287769,
+      "domain": "full_board"
+    },
+    {
+      "width": 115.20285719141975,
+      "height": 81.60202384392232,
+      "relative_area": 0.0010035340980287769,
+      "domain": "full_board"
+    },
+    {
+      "width": 115.20285719141975,
+      "height": 81.60202384392232,
+      "relative_area": 0.0010035340980287769,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.60470246087834,
+      "height": 307.20761917711934,
+      "relative_area": 0.00621797597994301,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.60470246087834,
+      "height": 307.20761917711934,
+      "relative_area": 0.00621797597994301,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.60470246087812,
+      "height": 307.20761917711934,
+      "relative_area": 0.006217975979943002,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 307.20761917711934,
+      "relative_area": 0.006217975979942995,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 307.20761917711934,
+      "relative_area": 0.006217975979942995,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 307.20761917711934,
+      "relative_area": 0.006217975979942995,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 307.2076191771191,
+      "relative_area": 0.00621797597994299,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 307.20761917711934,
+      "relative_area": 0.006217975979942995,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 307.2076191771191,
+      "relative_area": 0.00621797597994299,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.60470246087834,
+      "height": 307.20761917711934,
+      "relative_area": 0.00621797597994301,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088863,
+      "height": 96.0023809928498,
+      "relative_area": 0.0005657177513397518,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088863,
+      "height": 96.0023809928498,
+      "relative_area": 0.0005657177513397518,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088863,
+      "height": 96.0023809928498,
+      "relative_area": 0.0005657177513397518,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.00119049642399,
+      "height": 98.40244051767093,
+      "relative_area": 0.0005042266914115077,
+      "domain": "full_board"
+    },
+    {
+      "width": 88.80220241838606,
+      "height": 177.60440483677166,
+      "relative_area": 0.0016836252208350393,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.80130954606739,
+      "height": 91.20226194320776,
+      "relative_area": 0.0005140652610000378,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.80130954606739,
+      "height": 91.20226194320776,
+      "relative_area": 0.0005140652610000378,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.80130954606739,
+      "height": 91.20226194320776,
+      "relative_area": 0.0005140652610000378,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.80130954606739,
+      "height": 91.20226194320776,
+      "relative_area": 0.0005140652610000378,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.80130954606739,
+      "height": 91.20226194320776,
+      "relative_area": 0.0005140652610000378,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.80130954606739,
+      "height": 91.20226194320776,
+      "relative_area": 0.0005140652610000378,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.80130954606739,
+      "height": 91.20226194320776,
+      "relative_area": 0.0005140652610000378,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.80130954606739,
+      "height": 91.20226194320776,
+      "relative_area": 0.0005140652610000378,
+      "domain": "full_board"
+    },
+    {
+      "width": 111.27548705989375,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005961075478993243,
+      "domain": "full_board"
+    },
+    {
+      "width": 111.27548705989375,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005961075478993243,
+      "domain": "full_board"
+    },
+    {
+      "width": 111.27548705989375,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005961075478993243,
+      "domain": "full_board"
+    },
+    {
+      "width": 111.27548705989375,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005961075478993243,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.36493508700869,
+      "height": 96.0023809928498,
+      "relative_area": 0.0005366492502827655,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.9117424693095,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005727307813150362,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.9117424693095,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005727307813150362,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.9117424693095,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005727307813150362,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.9117424693095,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005727307813150362,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.9117424693095,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005727307813150362,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.9117424693095,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005727307813150362,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.9117424693095,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005727307813150362,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.9117424693095,
+      "height": 50.18306279171702,
+      "relative_area": 0.0005727307813150362,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.18306279171702,
+      "height": 85.09301951638963,
+      "relative_area": 0.0004558469483936025,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.18306279171702,
+      "height": 85.09301951638952,
+      "relative_area": 0.0004558469483936019,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.18306279171702,
+      "height": 85.0930195163894,
+      "relative_area": 0.0004558469483936014,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.18306279171702,
+      "height": 85.0930195163894,
+      "relative_area": 0.0004558469483936014,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.18306279171702,
+      "height": 85.0930195163894,
+      "relative_area": 0.0004558469483936014,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.18306279171702,
+      "height": 85.09301951638952,
+      "relative_area": 0.0004558469483936019,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.18306279171702,
+      "height": 85.09301951638952,
+      "relative_area": 0.0004558469483936019,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.18306279171702,
+      "height": 85.09301951638963,
+      "relative_area": 0.0004558469483936025,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.18306279171702,
+      "height": 85.09301951638963,
+      "relative_area": 0.0004558469483936025,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.91174246930996,
+      "height": 45.819318201133,
+      "relative_area": 0.0005229281046789491,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.91174246931041,
+      "height": 45.819318201133,
+      "relative_area": 0.0005229281046789512,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.91174246931018,
+      "height": 45.819318201133,
+      "relative_area": 0.0005229281046789503,
+      "domain": "full_board"
+    },
+    {
+      "width": 93.82050869755767,
+      "height": 113.4573593551861,
+      "relative_area": 0.0011363141322275274,
+      "domain": "full_board"
+    },
+    {
+      "width": 93.82050869755767,
+      "height": 113.4573593551861,
+      "relative_area": 0.0011363141322275274,
+      "domain": "full_board"
+    },
+    {
+      "width": 93.8205086975579,
+      "height": 113.4573593551861,
+      "relative_area": 0.0011363141322275302,
+      "domain": "full_board"
+    },
+    {
+      "width": 312.00773822676183,
+      "height": 189.82288969040746,
+      "relative_area": 0.006322398979893863,
+      "domain": "full_board"
+    },
+    {
+      "width": 312.00773822676183,
+      "height": 189.82288969040746,
+      "relative_area": 0.006322398979893863,
+      "domain": "full_board"
+    },
+    {
+      "width": 312.00773822676183,
+      "height": 189.82288969040746,
+      "relative_area": 0.006322398979893863,
+      "domain": "full_board"
+    },
+    {
+      "width": 312.00773822676183,
+      "height": 189.82288969040758,
+      "relative_area": 0.0063223989798938665,
+      "domain": "full_board"
+    },
+    {
+      "width": 312.00773822676183,
+      "height": 189.82288969040758,
+      "relative_area": 0.0063223989798938665,
+      "domain": "full_board"
+    },
+    {
+      "width": 312.00773822676183,
+      "height": 189.82288969040746,
+      "relative_area": 0.006322398979893863,
+      "domain": "full_board"
+    },
+    {
+      "width": 312.00773822676183,
+      "height": 189.82288969040746,
+      "relative_area": 0.006322398979893863,
+      "domain": "full_board"
+    },
+    {
+      "width": 312.00773822676183,
+      "height": 189.82288969040746,
+      "relative_area": 0.006322398979893863,
+      "domain": "full_board"
+    },
+    {
+      "width": 312.00773822676183,
+      "height": 189.82288969040746,
+      "relative_area": 0.006322398979893863,
+      "domain": "full_board"
+    },
+    {
+      "width": 312.00773822676183,
+      "height": 189.82288969040746,
+      "relative_area": 0.006322398979893863,
+      "domain": "full_board"
+    },
+    {
+      "width": 109.09361476460163,
+      "height": 109.09361476460208,
+      "relative_area": 0.0012704764447982165,
+      "domain": "full_board"
+    },
+    {
+      "width": 109.09361476460208,
+      "height": 109.09361476460208,
+      "relative_area": 0.0012704764447982217,
+      "domain": "full_board"
+    },
+    {
+      "width": 109.09361476460208,
+      "height": 109.09361476460208,
+      "relative_area": 0.0012704764447982217,
+      "domain": "full_board"
+    },
+    {
+      "width": 109.09361476460185,
+      "height": 109.09361476460208,
+      "relative_area": 0.0012704764447982189,
+      "domain": "full_board"
+    },
+    {
+      "width": 109.09361476460208,
+      "height": 109.09361476460208,
+      "relative_area": 0.0012704764447982217,
+      "domain": "full_board"
+    },
+    {
+      "width": 109.09361476460163,
+      "height": 109.09361476460208,
+      "relative_area": 0.0012704764447982165,
+      "domain": "full_board"
+    },
+    {
+      "width": 109.09361476460163,
+      "height": 109.09361476460208,
+      "relative_area": 0.0012704764447982165,
+      "domain": "full_board"
+    },
+    {
+      "width": 109.09361476460208,
+      "height": 109.09361476460208,
+      "relative_area": 0.0012704764447982217,
+      "domain": "full_board"
+    },
+    {
+      "width": 109.09361476460163,
+      "height": 109.09361476460208,
+      "relative_area": 0.0012704764447982165,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.0011904964249,
+      "height": 89.45676410697342,
+      "relative_area": 0.00045838790128319677,
+      "domain": "full_board"
+    },
+    {
+      "width": 45.81931820113277,
+      "height": 98.18425328814192,
+      "relative_area": 0.0004802400961337269,
+      "domain": "full_board"
+    },
+    {
+      "width": 117.82110394577012,
+      "height": 50.183062791716566,
+      "relative_area": 0.0006311726977757509,
+      "domain": "full_board"
+    },
+    {
+      "width": 199.83703703703736,
+      "height": 85.03703703703718,
+      "relative_area": 0.0018140617014981634,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.31111111111113,
+      "height": 48.155555555555566,
+      "relative_area": 0.000733715088645954,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.31111111111113,
+      "height": 48.15555555555534,
+      "relative_area": 0.0007337150886459505,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.31111111111113,
+      "height": 48.15555555555534,
+      "relative_area": 0.0007337150886459505,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.31111111111113,
+      "height": 48.15555555555534,
+      "relative_area": 0.0007337150886459505,
+      "domain": "full_board"
+    },
+    {
+      "width": 44.14259259259268,
+      "height": 100.32407407407436,
+      "relative_area": 0.0007005960047834661,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.31111111111113,
+      "height": 44.14259259259234,
+      "relative_area": 0.0006725721645921204,
+      "domain": "full_board"
+    },
+    {
+      "width": 97.40415791915007,
+      "height": 47.56947247214339,
+      "relative_area": 0.0007330109983038368,
+      "domain": "full_board"
+    },
+    {
+      "width": 97.40415791915007,
+      "height": 45.30425949727896,
+      "relative_area": 0.0006981057126703138,
+      "domain": "full_board"
+    },
+    {
+      "width": 95.1389449442861,
+      "height": 40.77383354755102,
+      "relative_area": 0.0006136836264869261,
+      "domain": "full_board"
+    },
+    {
+      "width": 104.19979684374192,
+      "height": 47.569472472142934,
+      "relative_area": 0.0007841513005110736,
+      "domain": "full_board"
+    },
+    {
+      "width": 104.19979684374198,
+      "height": 45.30425949727896,
+      "relative_area": 0.0007468107623914987,
+      "domain": "full_board"
+    },
+    {
+      "width": 99.66937089401404,
+      "height": 45.30425949727896,
+      "relative_area": 0.0007143407292440422,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.46500981860572,
+      "height": 45.30425949727896,
+      "relative_area": 0.0007630457789652255,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.36511139673485,
+      "height": 88.34330601969441,
+      "relative_area": 0.0007597987756504837,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.36511139673485,
+      "height": 88.34330601969418,
+      "relative_area": 0.0007597987756504817,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.36511139673485,
+      "height": 88.34330601969418,
+      "relative_area": 0.0007597987756504817,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.36511139673485,
+      "height": 88.34330601969418,
+      "relative_area": 0.0007597987756504817,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.36511139673485,
+      "height": 88.34330601969418,
+      "relative_area": 0.0007597987756504817,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.36511139673485,
+      "height": 88.34330601969418,
+      "relative_area": 0.0007597987756504817,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.3651113967349,
+      "height": 88.34330601969418,
+      "relative_area": 0.0007597987756504825,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.36511139673485,
+      "height": 88.34330601969441,
+      "relative_area": 0.0007597987756504837,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.36511139673485,
+      "height": 88.34330601969441,
+      "relative_area": 0.0007597987756504837,
+      "domain": "full_board"
+    },
+    {
+      "width": 106.46500981860595,
+      "height": 52.099898421870876,
+      "relative_area": 0.0008775026458100123,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.36511139673485,
+      "height": 90.60851899455838,
+      "relative_area": 0.0007792807955389577,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.36511139673485,
+      "height": 97.4041579191503,
+      "relative_area": 0.0008377268552043799,
+      "domain": "full_board"
+    },
+    {
+      "width": 90.60851899455815,
+      "height": 95.13894494428632,
+      "relative_area": 0.0013637413921931774,
+      "domain": "full_board"
+    },
+    {
+      "width": 90.60851899455815,
+      "height": 95.13894494428632,
+      "relative_area": 0.0013637413921931774,
+      "domain": "full_board"
+    },
+    {
+      "width": 90.60851899455815,
+      "height": 95.1389449442861,
+      "relative_area": 0.0013637413921931743,
+      "domain": "full_board"
+    },
+    {
+      "width": 90.60851899455815,
+      "height": 95.13894494428621,
+      "relative_area": 0.001363741392193176,
+      "domain": "full_board"
+    },
+    {
+      "width": 90.60851899455815,
+      "height": 95.13894494428632,
+      "relative_area": 0.0013637413921931774,
+      "domain": "full_board"
+    },
+    {
+      "width": 90.60851899455821,
+      "height": 95.13894494428632,
+      "relative_area": 0.0013637413921931782,
+      "domain": "full_board"
+    },
+    {
+      "width": 90.60851899455821,
+      "height": 95.1389449442861,
+      "relative_area": 0.0013637413921931752,
+      "domain": "full_board"
+    },
+    {
+      "width": 90.60851899455815,
+      "height": 95.13894494428632,
+      "relative_area": 0.0013637413921931774,
+      "domain": "full_board"
+    },
+    {
+      "width": 90.60851899455815,
+      "height": 95.13894494428632,
+      "relative_area": 0.0013637413921931774,
+      "domain": "full_board"
+    },
+    {
+      "width": 299.00811268204154,
+      "height": 192.5431028634357,
+      "relative_area": 0.009107844297861524,
+      "domain": "full_board"
+    },
+    {
+      "width": 299.0081126820414,
+      "height": 192.54310286343593,
+      "relative_area": 0.009107844297861531,
+      "domain": "full_board"
+    },
+    {
+      "width": 299.0081126820414,
+      "height": 192.54310286343593,
+      "relative_area": 0.009107844297861531,
+      "domain": "full_board"
+    },
+    {
+      "width": 299.0081126820414,
+      "height": 192.54310286343593,
+      "relative_area": 0.009107844297861531,
+      "domain": "full_board"
+    },
+    {
+      "width": 299.0081126820414,
+      "height": 192.54310286343593,
+      "relative_area": 0.009107844297861531,
+      "domain": "full_board"
+    },
+    {
+      "width": 299.00811268204154,
+      "height": 192.54310286343582,
+      "relative_area": 0.009107844297861531,
+      "domain": "full_board"
+    },
+    {
+      "width": 299.0081126820414,
+      "height": 192.54310286343582,
+      "relative_area": 0.009107844297861527,
+      "domain": "full_board"
+    },
+    {
+      "width": 299.0081126820414,
+      "height": 192.5431028634357,
+      "relative_area": 0.00910784429786152,
+      "domain": "full_board"
+    },
+    {
+      "width": 299.0081126820414,
+      "height": 192.5431028634357,
+      "relative_area": 0.00910784429786152,
+      "domain": "full_board"
+    },
+    {
+      "width": 299.0081126820414,
+      "height": 192.5431028634357,
+      "relative_area": 0.00910784429786152,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.87373196942212,
+      "height": 104.19979684374175,
+      "relative_area": 0.0015309620629025732,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.87373196942212,
+      "height": 104.19979684374175,
+      "relative_area": 0.0015309620629025732,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.87373196942212,
+      "height": 104.19979684374175,
+      "relative_area": 0.0015309620629025732,
+      "domain": "full_board"
+    },
+    {
+      "width": 104.19979684374175,
+      "height": 45.30425949727919,
+      "relative_area": 0.0007468107623915008,
+      "domain": "full_board"
+    },
+    {
+      "width": 104.19979684374175,
+      "height": 45.30425949727919,
+      "relative_area": 0.0007468107623915008,
+      "domain": "full_board"
+    },
+    {
+      "width": 104.19979684374175,
+      "height": 45.30425949727919,
+      "relative_area": 0.0007468107623915008,
+      "domain": "full_board"
+    },
+    {
+      "width": 212.68703703703704,
+      "height": 104.33703703703713,
+      "relative_area": 0.0035106228894240454,
+      "domain": "full_board"
+    },
+    {
+      "width": 47.52117859146074,
+      "height": 100.32248813752813,
+      "relative_area": 0.0005089246083900364,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005357101140947746,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005357101140947746,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005357101140947746,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005357101140947746,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876452,
+      "height": 97.6824226602248,
+      "relative_area": 0.0005230614030675418,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876406,
+      "height": 97.6824226602248,
+      "relative_area": 0.000523061403067537,
+      "domain": "full_board"
+    },
+    {
+      "width": 116.16288100134807,
+      "height": 52.80130954606739,
+      "relative_area": 0.0006547568061158333,
+      "domain": "full_board"
+    },
+    {
+      "width": 108.2426845694381,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005491028669471437,
+      "domain": "full_board"
+    },
+    {
+      "width": 108.2426845694381,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005491028669471437,
+      "domain": "full_board"
+    },
+    {
+      "width": 108.2426845694381,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005491028669471437,
+      "domain": "full_board"
+    },
+    {
+      "width": 108.2426845694381,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005491028669471437,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876361,
+      "height": 89.76222622831438,
+      "relative_area": 0.0004806510190350281,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876361,
+      "height": 89.7622262283146,
+      "relative_area": 0.00048065101903502927,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876361,
+      "height": 89.76222622831438,
+      "relative_area": 0.0004806510190350281,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876361,
+      "height": 89.76222622831438,
+      "relative_area": 0.0004806510190350281,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876361,
+      "height": 89.76222622831438,
+      "relative_area": 0.0004806510190350281,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876361,
+      "height": 89.76222622831438,
+      "relative_area": 0.0004806510190350281,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876361,
+      "height": 89.76222622831438,
+      "relative_area": 0.0004806510190350281,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876361,
+      "height": 89.76222622831438,
+      "relative_area": 0.0004806510190350281,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.16124406876361,
+      "height": 89.76222622831438,
+      "relative_area": 0.0004806510190350281,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 44.881113114157415,
+      "relative_area": 0.0004932997300622723,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 44.881113114157415,
+      "relative_area": 0.0004932997300622723,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 44.881113114157415,
+      "relative_area": 0.0004932997300622723,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 44.881113114157415,
+      "relative_area": 0.0004932997300622723,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 44.881113114157415,
+      "relative_area": 0.0004932997300622723,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 44.881113114157415,
+      "relative_area": 0.0004932997300622723,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 44.881113114157415,
+      "relative_area": 0.0004932997300622723,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 44.881113114157415,
+      "relative_area": 0.0004932997300622723,
+      "domain": "full_board"
+    },
+    {
+      "width": 195.3648453204496,
+      "height": 84.48209527370796,
+      "relative_area": 0.001761891041911705,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.5277263217979,
+      "height": 187.44464888853918,
+      "relative_area": 0.006233582410952801,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.5277263217977,
+      "height": 187.44464888853918,
+      "relative_area": 0.006233582410952796,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.5277263217977,
+      "height": 187.44464888853918,
+      "relative_area": 0.006233582410952796,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.5277263217977,
+      "height": 187.44464888853918,
+      "relative_area": 0.006233582410952796,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.5277263217977,
+      "height": 187.4446488885393,
+      "relative_area": 0.0062335824109528,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.5277263217977,
+      "height": 187.44464888853918,
+      "relative_area": 0.006233582410952796,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.5277263217979,
+      "height": 187.44464888853918,
+      "relative_area": 0.006233582410952801,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.5277263217979,
+      "height": 187.44464888853918,
+      "relative_area": 0.006233582410952801,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.5277263217979,
+      "height": 187.44464888853918,
+      "relative_area": 0.006233582410952801,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.5277263217979,
+      "height": 187.4446488885393,
+      "relative_area": 0.0062335824109528044,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 105.60261909213614,
+      "relative_area": 0.0010416585551842928,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 105.60261909213614,
+      "relative_area": 0.0010416585551842928,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 105.60261909213614,
+      "relative_area": 0.0010416585551842928,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 97.6824226602248,
+      "relative_area": 0.0009635341635454598,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 97.6824226602248,
+      "relative_area": 0.0009635341635454598,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 97.6824226602248,
+      "relative_area": 0.0009635341635454598,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 97.6824226602248,
+      "relative_area": 0.0009635341635454598,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 97.6824226602248,
+      "relative_area": 0.0009635341635454598,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 97.6824226602248,
+      "relative_area": 0.0009635341635454598,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 97.6824226602248,
+      "relative_area": 0.0009635341635454598,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 97.6824226602248,
+      "relative_area": 0.0009635341635454598,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.4022917056177,
+      "height": 97.6824226602248,
+      "relative_area": 0.0009635341635454598,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.80130954606739,
+      "height": 105.60261909213477,
+      "relative_area": 0.0005952334601053039,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.80130954606739,
+      "height": 105.60261909213477,
+      "relative_area": 0.0005952334601053039,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546067614,
+      "height": 105.60261909213477,
+      "relative_area": 0.0005952334601053065,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546067614,
+      "height": 105.60261909213477,
+      "relative_area": 0.0005952334601053065,
+      "domain": "full_board"
+    },
+    {
+      "width": 112.80279766659805,
+      "height": 55.20136907088863,
+      "relative_area": 0.0006647183578242056,
+      "domain": "full_board"
+    },
+    {
+      "width": 115.20285719141975,
+      "height": 50.40125002124614,
+      "relative_area": 0.0006198298840765975,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.40273814177817,
+      "height": 57.601428595709876,
+      "relative_area": 0.0006788613016077077,
+      "domain": "full_board"
+    },
+    {
+      "width": 45.60113097160411,
+      "height": 93.60232146802855,
+      "relative_area": 0.00045564875406821766,
+      "domain": "full_board"
+    },
+    {
+      "width": 98.40244051767104,
+      "height": 184.80458341123585,
+      "relative_area": 0.0019412727619343437,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 300.0074406026556,
+      "relative_area": 0.006072242167913081,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 300.0074406026556,
+      "relative_area": 0.006072242167913081,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 300.0074406026556,
+      "relative_area": 0.006072242167913081,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 300.0074406026556,
+      "relative_area": 0.006072242167913081,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 300.0074406026556,
+      "relative_area": 0.006072242167913081,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 300.0074406026556,
+      "relative_area": 0.006072242167913081,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 300.0074406026554,
+      "relative_area": 0.006072242167913077,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 300.0074406026556,
+      "relative_area": 0.006072242167913081,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 300.0074406026556,
+      "relative_area": 0.006072242167913081,
+      "domain": "full_board"
+    },
+    {
+      "width": 189.6047024608779,
+      "height": 300.0074406026556,
+      "relative_area": 0.006072242167913081,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.40273814177726,
+      "height": 103.20255956731353,
+      "relative_area": 0.0012162931653804663,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.40273814177726,
+      "height": 103.20255956731353,
+      "relative_area": 0.0012162931653804663,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.40273814177726,
+      "height": 103.20255956731353,
+      "relative_area": 0.0012162931653804663,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.40125002124614,
+      "height": 105.60261909213477,
+      "relative_area": 0.000568177393736881,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.40125002124614,
+      "height": 105.60261909213477,
+      "relative_area": 0.000568177393736881,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.40125002124614,
+      "height": 105.60261909213477,
+      "relative_area": 0.000568177393736881,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.80250004249228,
+      "height": 103.20255956731353,
+      "relative_area": 0.0011105285423039038,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.80250004249228,
+      "height": 103.20255956731353,
+      "relative_area": 0.0011105285423039038,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.80250004249228,
+      "height": 103.20255956731353,
+      "relative_area": 0.0011105285423039038,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.80250004249228,
+      "height": 103.20255956731353,
+      "relative_area": 0.0011105285423039038,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.80250004249228,
+      "height": 103.20255956731353,
+      "relative_area": 0.0011105285423039038,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.80250004249228,
+      "height": 103.20255956731353,
+      "relative_area": 0.0011105285423039038,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.80250004249228,
+      "height": 103.20255956731353,
+      "relative_area": 0.0011105285423039038,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.80250004249228,
+      "height": 103.20255956731353,
+      "relative_area": 0.0011105285423039038,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.80250004249228,
+      "height": 103.20255956731353,
+      "relative_area": 0.0011105285423039038,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.0023809928498,
+      "height": 48.0011904964249,
+      "relative_area": 0.0004919284794258711,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.0023809928498,
+      "height": 48.0011904964249,
+      "relative_area": 0.0004919284794258711,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.0023809928498,
+      "height": 48.0011904964249,
+      "relative_area": 0.0004919284794258711,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.0023809928498,
+      "height": 48.0011904964249,
+      "relative_area": 0.0004919284794258711,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.0023809928498,
+      "height": 48.0011904964249,
+      "relative_area": 0.0004919284794258711,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.0023809928498,
+      "height": 48.0011904964249,
+      "relative_area": 0.0004919284794258711,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.0023809928498,
+      "height": 48.0011904964249,
+      "relative_area": 0.0004919284794258711,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.0023809928498,
+      "height": 48.0011904964249,
+      "relative_area": 0.0004919284794258711,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.0023809928498,
+      "height": 48.0011904964249,
+      "relative_area": 0.0004919284794258711,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088818,
+      "height": 100.80250004249228,
+      "relative_area": 0.0005940036389067343,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088818,
+      "height": 100.80250004249228,
+      "relative_area": 0.0005940036389067343,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088818,
+      "height": 100.80250004249228,
+      "relative_area": 0.0005940036389067343,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088818,
+      "height": 100.80250004249228,
+      "relative_area": 0.0005940036389067343,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088818,
+      "height": 100.80250004249228,
+      "relative_area": 0.0005940036389067343,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088818,
+      "height": 100.80250004249228,
+      "relative_area": 0.0005940036389067343,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088818,
+      "height": 100.80250004249228,
+      "relative_area": 0.0005940036389067343,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.20136907088818,
+      "height": 100.80250004249228,
+      "relative_area": 0.0005940036389067343,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 96.10137299502776,
+      "relative_area": 0.0007999152431635048,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 96.10137299502776,
+      "relative_area": 0.0007999152431635048,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 96.10137299502776,
+      "relative_area": 0.0007999152431635048,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 96.10137299502776,
+      "relative_area": 0.0007999152431635048,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.88619960964752,
+      "height": 49.28275538206526,
+      "relative_area": 0.0008790277397401091,
+      "domain": "full_board"
+    },
+    {
+      "width": 110.88619960964752,
+      "height": 46.8186176129625,
+      "relative_area": 0.0008350763527531126,
+      "domain": "full_board"
+    },
+    {
+      "width": 113.35033737875119,
+      "height": 61.603444227581804,
+      "relative_area": 0.0011232021118901475,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.21103092027215,
+      "height": 91.17309745682132,
+      "relative_area": 0.0007950317557205042,
+      "domain": "full_board"
+    },
+    {
+      "width": 88.70895968771788,
+      "height": 177.4179193754362,
+      "relative_area": 0.0025315998904515283,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.20274599005552,
+      "height": 308.0172211379097,
+      "relative_area": 0.00952280051385123,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.20274599005552,
+      "height": 308.01722113790953,
+      "relative_area": 0.009522800513851223,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.20274599005552,
+      "height": 308.01722113790964,
+      "relative_area": 0.009522800513851227,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.20274599005552,
+      "height": 308.01722113790964,
+      "relative_area": 0.009522800513851227,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.20274599005552,
+      "height": 308.01722113790953,
+      "relative_area": 0.009522800513851223,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.20274599005552,
+      "height": 308.01722113790964,
+      "relative_area": 0.009522800513851227,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.20274599005552,
+      "height": 308.0172211379095,
+      "relative_area": 0.009522800513851223,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.20274599005552,
+      "height": 308.0172211379095,
+      "relative_area": 0.009522800513851223,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.20274599005552,
+      "height": 308.0172211379095,
+      "relative_area": 0.009522800513851223,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.20274599005552,
+      "height": 308.0172211379095,
+      "relative_area": 0.009522800513851223,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.21103092027215,
+      "height": 101.0296485332342,
+      "relative_area": 0.0008809811347173133,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.21103092027215,
+      "height": 101.0296485332342,
+      "relative_area": 0.0008809811347173133,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.21103092027215,
+      "height": 101.0296485332342,
+      "relative_area": 0.0008809811347173133,
+      "domain": "full_board"
+    },
+    {
+      "width": 115.81447514785395,
+      "height": 88.70895968771765,
+      "relative_area": 0.0016525721507114068,
+      "domain": "full_board"
+    },
+    {
+      "width": 115.81447514785395,
+      "height": 88.70895968771765,
+      "relative_area": 0.0016525721507114068,
+      "domain": "full_board"
+    },
+    {
+      "width": 115.81447514785395,
+      "height": 88.70895968771765,
+      "relative_area": 0.0016525721507114068,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.49378630233741,
+      "height": 49.28275538206526,
+      "relative_area": 0.0008204258904240996,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.49378630233741,
+      "height": 49.28275538206526,
+      "relative_area": 0.0008204258904240996,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.49378630233741,
+      "height": 49.28275538206526,
+      "relative_area": 0.0008204258904240996,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.49378630233741,
+      "height": 49.28275538206526,
+      "relative_area": 0.0008204258904240996,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.49378630233741,
+      "height": 49.28275538206526,
+      "relative_area": 0.0008204258904240996,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.49378630233741,
+      "height": 49.28275538206526,
+      "relative_area": 0.0008204258904240996,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.49378630233741,
+      "height": 49.28275538206526,
+      "relative_area": 0.0008204258904240996,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.49378630233741,
+      "height": 49.28275538206526,
+      "relative_area": 0.0008204258904240996,
+      "domain": "full_board"
+    },
+    {
+      "width": 103.49378630233741,
+      "height": 49.28275538206526,
+      "relative_area": 0.0008204258904240996,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.17309745682132,
+      "height": 103.49378630233741,
+      "relative_area": 0.001517787897284594,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.17309745682132,
+      "height": 103.49378630233741,
+      "relative_area": 0.001517787897284594,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.17309745682132,
+      "height": 103.49378630233741,
+      "relative_area": 0.001517787897284594,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.17309745682132,
+      "height": 103.49378630233741,
+      "relative_area": 0.001517787897284594,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.17309745682132,
+      "height": 103.49378630233741,
+      "relative_area": 0.001517787897284594,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.17309745682132,
+      "height": 103.49378630233741,
+      "relative_area": 0.001517787897284594,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.17309745682132,
+      "height": 103.49378630233741,
+      "relative_area": 0.001517787897284594,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.17309745682132,
+      "height": 103.49378630233741,
+      "relative_area": 0.001517787897284594,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.17309745682132,
+      "height": 103.49378630233741,
+      "relative_area": 0.001517787897284594,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.17309745682132,
+      "height": 103.49378630233741,
+      "relative_area": 0.001517787897284594,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 98.56551076413098,
+      "relative_area": 0.0008204258904241071,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 98.56551076413098,
+      "relative_area": 0.0008204258904241071,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 98.56551076413098,
+      "relative_area": 0.0008204258904241071,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 98.56551076413098,
+      "relative_area": 0.0008204258904241071,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 98.56551076413098,
+      "relative_area": 0.0008204258904241071,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 98.56551076413098,
+      "relative_area": 0.0008204258904241071,
+      "domain": "full_board"
+    },
+    {
+      "width": 51.74689315116893,
+      "height": 98.56551076413098,
+      "relative_area": 0.0008204258904241071,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.21103092027215,
+      "height": 98.56551076413098,
+      "relative_area": 0.000859493789968111,
+      "domain": "full_board"
+    },
+    {
+      "width": 116.16288100134807,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005892811255042512,
+      "domain": "full_board"
+    },
+    {
+      "width": 116.16288100134807,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005892811255042512,
+      "domain": "full_board"
+    },
+    {
+      "width": 116.16288100134807,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005892811255042512,
+      "domain": "full_board"
+    },
+    {
+      "width": 116.16288100134807,
+      "height": 47.52117859146074,
+      "relative_area": 0.0005892811255042512,
+      "domain": "full_board"
+    },
+    {
+      "width": 44.88111311415696,
+      "height": 97.6824226602248,
+      "relative_area": 0.00046800230800779263,
+      "domain": "full_board"
+    },
+    {
+      "width": 44.881113114157415,
+      "height": 100.32248813752813,
+      "relative_area": 0.0004806510190350349,
+      "domain": "full_board"
+    },
+    {
+      "width": 44.88111311415696,
+      "height": 92.4022917056177,
+      "relative_area": 0.0004427048859533156,
+      "domain": "full_board"
+    },
+    {
+      "width": 116.16288100134807,
+      "height": 47.521178591460284,
+      "relative_area": 0.0005892811255042455,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 52.801309546067614,
+      "relative_area": 0.0005952334601053065,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 52.801309546067614,
+      "relative_area": 0.0005952334601053065,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 52.801309546067614,
+      "relative_area": 0.0005952334601053065,
+      "domain": "full_board"
+    },
+    {
+      "width": 192.72477984314628,
+      "height": 87.12216075101128,
+      "relative_area": 0.0017923967567421012,
+      "domain": "full_board"
+    },
+    {
+      "width": 314.16779179910145,
+      "height": 179.5244524566292,
+      "relative_area": 0.006020786448965163,
+      "domain": "full_board"
+    },
+    {
+      "width": 314.16779179910145,
+      "height": 179.52445245662943,
+      "relative_area": 0.00602078644896517,
+      "domain": "full_board"
+    },
+    {
+      "width": 314.1677917991017,
+      "height": 179.52445245662943,
+      "relative_area": 0.006020786448965174,
+      "domain": "full_board"
+    },
+    {
+      "width": 314.1677917991017,
+      "height": 179.52445245662943,
+      "relative_area": 0.006020786448965174,
+      "domain": "full_board"
+    },
+    {
+      "width": 314.16779179910145,
+      "height": 179.52445245662943,
+      "relative_area": 0.00602078644896517,
+      "domain": "full_board"
+    },
+    {
+      "width": 314.1677917991017,
+      "height": 179.52445245662966,
+      "relative_area": 0.006020786448965182,
+      "domain": "full_board"
+    },
+    {
+      "width": 314.16779179910145,
+      "height": 179.5244524566292,
+      "relative_area": 0.006020786448965163,
+      "domain": "full_board"
+    },
+    {
+      "width": 314.16779179910145,
+      "height": 179.5244524566292,
+      "relative_area": 0.006020786448965163,
+      "domain": "full_board"
+    },
+    {
+      "width": 314.1677917991017,
+      "height": 179.5244524566292,
+      "relative_area": 0.0060207864489651665,
+      "domain": "full_board"
+    },
+    {
+      "width": 314.1677917991017,
+      "height": 179.5244524566292,
+      "relative_area": 0.0060207864489651665,
+      "domain": "full_board"
+    },
+    {
+      "width": 97.6824226602248,
+      "height": 108.2426845694381,
+      "relative_area": 0.0011287114487246836,
+      "domain": "full_board"
+    },
+    {
+      "width": 97.6824226602248,
+      "height": 108.2426845694381,
+      "relative_area": 0.0011287114487246836,
+      "domain": "full_board"
+    },
+    {
+      "width": 97.6824226602248,
+      "height": 108.2426845694381,
+      "relative_area": 0.0011287114487246836,
+      "domain": "full_board"
+    },
+    {
+      "width": 113.52281552404474,
+      "height": 100.32248813752858,
+      "relative_area": 0.0012157643422650885,
+      "domain": "full_board"
+    },
+    {
+      "width": 113.52281552404474,
+      "height": 100.32248813752858,
+      "relative_area": 0.0012157643422650885,
+      "domain": "full_board"
+    },
+    {
+      "width": 113.52281552404474,
+      "height": 100.32248813752858,
+      "relative_area": 0.0012157643422650885,
+      "domain": "full_board"
+    },
+    {
+      "width": 113.52281552404474,
+      "height": 100.32248813752858,
+      "relative_area": 0.0012157643422650885,
+      "domain": "full_board"
+    },
+    {
+      "width": 113.52281552404474,
+      "height": 100.32248813752858,
+      "relative_area": 0.0012157643422650885,
+      "domain": "full_board"
+    },
+    {
+      "width": 113.52281552404474,
+      "height": 100.32248813752858,
+      "relative_area": 0.0012157643422650885,
+      "domain": "full_board"
+    },
+    {
+      "width": 113.52281552404474,
+      "height": 100.32248813752858,
+      "relative_area": 0.0012157643422650885,
+      "domain": "full_board"
+    },
+    {
+      "width": 113.52281552404474,
+      "height": 100.32248813752858,
+      "relative_area": 0.0012157643422650885,
+      "domain": "full_board"
+    },
+    {
+      "width": 113.52281552404474,
+      "height": 100.32248813752858,
+      "relative_area": 0.0012157643422650885,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.44137502337071,
+      "height": 92.4022917056177,
+      "relative_area": 0.0005468707414717462,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.44137502337071,
+      "height": 92.40229170561793,
+      "relative_area": 0.0005468707414717476,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.44137502337071,
+      "height": 92.40229170561781,
+      "relative_area": 0.0005468707414717469,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.44137502337071,
+      "height": 92.40229170561793,
+      "relative_area": 0.0005468707414717476,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.44137502337071,
+      "height": 92.40229170561793,
+      "relative_area": 0.0005468707414717476,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.44137502337071,
+      "height": 92.40229170561793,
+      "relative_area": 0.0005468707414717476,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.44137502337071,
+      "height": 92.40229170561793,
+      "relative_area": 0.0005468707414717476,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.44137502337071,
+      "height": 92.4022917056177,
+      "relative_area": 0.0005468707414717462,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.44137502337071,
+      "height": 92.4022917056177,
+      "relative_area": 0.0005468707414717462,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 42.24104763685409,
+      "relative_area": 0.0004642820988821393,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 42.24104763685409,
+      "relative_area": 0.0004642820988821393,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 42.24104763685409,
+      "relative_area": 0.0004642820988821393,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 42.24104763685409,
+      "relative_area": 0.0004642820988821393,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 42.24104763685409,
+      "relative_area": 0.0004642820988821393,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 42.24104763685409,
+      "relative_area": 0.0004642820988821393,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 42.24104763685409,
+      "relative_area": 0.0004642820988821393,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 42.24104763685409,
+      "relative_area": 0.0004642820988821393,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 47.521178591460284,
+      "relative_area": 0.0005357101140947694,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 47.52117859146051,
+      "relative_area": 0.000535710114094772,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 47.521178591460284,
+      "relative_area": 0.0005357101140947694,
+      "domain": "full_board"
+    },
+    {
+      "width": 105.60261909213477,
+      "height": 47.521178591460284,
+      "relative_area": 0.0005357101140947694,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546068296,
+      "height": 102.96255361483122,
+      "relative_area": 0.0005803526236026804,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546068296,
+      "height": 102.96255361483145,
+      "relative_area": 0.0005803526236026817,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546068296,
+      "height": 102.96255361483145,
+      "relative_area": 0.0005803526236026817,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546068296,
+      "height": 102.96255361483145,
+      "relative_area": 0.0005803526236026817,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546068296,
+      "height": 102.96255361483145,
+      "relative_area": 0.0005803526236026817,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546068296,
+      "height": 102.96255361483145,
+      "relative_area": 0.0005803526236026817,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546068296,
+      "height": 102.96255361483145,
+      "relative_area": 0.0005803526236026817,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546068296,
+      "height": 102.96255361483122,
+      "relative_area": 0.0005803526236026804,
+      "domain": "full_board"
+    },
+    {
+      "width": 52.801309546068296,
+      "height": 102.96255361483122,
+      "relative_area": 0.0005803526236026804,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 47.52117859146051,
+      "relative_area": 0.000522317361242403,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 47.52117859146051,
+      "relative_area": 0.000522317361242403,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 47.52117859146051,
+      "relative_area": 0.000522317361242403,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 47.521178591460625,
+      "relative_area": 0.0005223173612424042,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 47.5211785914604,
+      "relative_area": 0.0005223173612424018,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 47.52117859146051,
+      "relative_area": 0.000522317361242403,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 47.521178591460625,
+      "relative_area": 0.0005223173612424042,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 47.52117859146051,
+      "relative_area": 0.000522317361242403,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 105.60261909213477,
+      "relative_area": 0.0011607052472053434,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 105.60261909213477,
+      "relative_area": 0.0011607052472053434,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 105.60261909213477,
+      "relative_area": 0.0011607052472053434,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 105.60261909213477,
+      "relative_area": 0.0011607052472053434,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 105.60261909213477,
+      "relative_area": 0.0011607052472053434,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 105.60261909213477,
+      "relative_area": 0.0011607052472053434,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 105.60261909213477,
+      "relative_area": 0.0011607052472053434,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 105.60261909213477,
+      "relative_area": 0.0011607052472053434,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.96255361483145,
+      "height": 105.60261909213477,
+      "relative_area": 0.0011607052472053434,
+      "domain": "full_board"
+    },
+    {
+      "width": 97.6824226602248,
+      "height": 108.24268456943855,
+      "relative_area": 0.0011287114487246886,
+      "domain": "full_board"
+    },
+    {
+      "width": 97.6824226602248,
+      "height": 108.24268456943855,
+      "relative_area": 0.0011287114487246886,
+      "domain": "full_board"
+    },
+    {
+      "width": 97.6824226602248,
+      "height": 108.24268456943855,
+      "relative_area": 0.0011287114487246886,
+      "domain": "full_board"
+    },
+    {
+      "width": 116.16288100134807,
+      "height": 50.16124406876406,
+      "relative_area": 0.0006220189658100422,
+      "domain": "full_board"
+    },
+    {
+      "width": 116.16288100134807,
+      "height": 50.16124406876406,
+      "relative_area": 0.0006220189658100422,
+      "domain": "full_board"
+    },
+    {
+      "width": 116.16288100134807,
+      "height": 50.16124406876406,
+      "relative_area": 0.0006220189658100422,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.08471436584205,
+      "height": 81.8420297964044,
+      "relative_area": 0.0016607013536937925,
+      "domain": "full_board"
+    },
+    {
+      "width": 322.08798823101097,
+      "height": 195.3648453204496,
+      "relative_area": 0.006717209597288363,
+      "domain": "full_board"
+    },
+    {
+      "width": 322.08798823101097,
+      "height": 195.36484532044938,
+      "relative_area": 0.006717209597288355,
+      "domain": "full_board"
+    },
+    {
+      "width": 322.08798823101097,
+      "height": 195.3648453204495,
+      "relative_area": 0.006717209597288359,
+      "domain": "full_board"
+    },
+    {
+      "width": 322.08798823101097,
+      "height": 195.3648453204496,
+      "relative_area": 0.006717209597288363,
+      "domain": "full_board"
+    },
+    {
+      "width": 322.08798823101097,
+      "height": 195.3648453204496,
+      "relative_area": 0.006717209597288363,
+      "domain": "full_board"
+    },
+    {
+      "width": 322.08798823101097,
+      "height": 195.3648453204496,
+      "relative_area": 0.006717209597288363,
+      "domain": "full_board"
+    },
+    {
+      "width": 322.08798823101097,
+      "height": 195.36484532044938,
+      "relative_area": 0.006717209597288355,
+      "domain": "full_board"
+    },
+    {
+      "width": 322.08798823101097,
+      "height": 195.36484532044938,
+      "relative_area": 0.006717209597288355,
+      "domain": "full_board"
+    },
+    {
+      "width": 322.08798823101097,
+      "height": 195.3648453204496,
+      "relative_area": 0.006717209597288363,
+      "domain": "full_board"
+    },
+    {
+      "width": 322.08798823101097,
+      "height": 195.3648453204496,
+      "relative_area": 0.006717209597288363,
+      "domain": "full_board"
+    },
+    {
+      "width": 116.1628810013483,
+      "height": 50.16124406876406,
+      "relative_area": 0.0006220189658100435,
+      "domain": "full_board"
+    },
+    {
+      "width": 60.72150597797736,
+      "height": 89.7622262283146,
+      "relative_area": 0.0005818407072529335,
+      "domain": "full_board"
+    },
+    {
+      "width": 66.001636932584,
+      "height": 87.12216075101105,
+      "relative_area": 0.0006138345057335917,
+      "domain": "full_board"
+    },
+    {
+      "width": 39.60098215955077,
+      "height": 79.20196431910108,
+      "relative_area": 0.00033481882130923543,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 43.06936086310316,
+      "relative_area": 0.0007630738038700603,
+      "domain": "full_board"
+    },
+    {
+      "width": 49.22212670068939,
+      "height": 94.3424095096546,
+      "relative_area": 0.000818691428058843,
+      "domain": "full_board"
+    },
+    {
+      "width": 49.22212670068939,
+      "height": 94.34240950965454,
+      "relative_area": 0.0008186914280588425,
+      "domain": "full_board"
+    },
+    {
+      "width": 49.22212670068916,
+      "height": 94.34240950965466,
+      "relative_area": 0.0008186914280588398,
+      "domain": "full_board"
+    },
+    {
+      "width": 49.22212670068916,
+      "height": 94.34240950965466,
+      "relative_area": 0.0008186914280588398,
+      "domain": "full_board"
+    },
+    {
+      "width": 49.22212670068984,
+      "height": 102.54609729310278,
+      "relative_area": 0.0008898819870204893,
+      "domain": "full_board"
+    },
+    {
+      "width": 49.22212670068984,
+      "height": 102.54609729310278,
+      "relative_area": 0.0008898819870204893,
+      "domain": "full_board"
+    },
+    {
+      "width": 49.22212670068984,
+      "height": 102.54609729310278,
+      "relative_area": 0.0008898819870204893,
+      "domain": "full_board"
+    },
+    {
+      "width": 53.32397059241339,
+      "height": 96.39333145551677,
+      "relative_area": 0.0009061964901158562,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.29148756379254,
+      "height": 180.48113123586108,
+      "relative_area": 0.002936610557167589,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.73574096517132,
+      "height": 303.5364479875843,
+      "relative_area": 0.010206946391124919,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.73574096517132,
+      "height": 303.5364479875843,
+      "relative_area": 0.010206946391124919,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.73574096517132,
+      "height": 303.5364479875843,
+      "relative_area": 0.010206946391124919,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.73574096517132,
+      "height": 303.5364479875843,
+      "relative_area": 0.010206946391124919,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.73574096517132,
+      "height": 303.5364479875843,
+      "relative_area": 0.010206946391124919,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.73574096517132,
+      "height": 303.5364479875843,
+      "relative_area": 0.010206946391124919,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.73574096517132,
+      "height": 303.5364479875843,
+      "relative_area": 0.010206946391124919,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.73574096517132,
+      "height": 303.5364479875843,
+      "relative_area": 0.010206946391124919,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.73574096517132,
+      "height": 303.53644798758455,
+      "relative_area": 0.010206946391124927,
+      "domain": "full_board"
+    },
+    {
+      "width": 190.73574096517132,
+      "height": 303.53644798758455,
+      "relative_area": 0.010206946391124927,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.37489253827562,
+      "height": 104.59701923896489,
+      "relative_area": 0.0010211395801060037,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.37489253827562,
+      "height": 104.597019238965,
+      "relative_area": 0.0010211395801060048,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.37489253827562,
+      "height": 104.59701923896478,
+      "relative_area": 0.0010211395801060026,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.37489253827562,
+      "height": 104.597019238965,
+      "relative_area": 0.0010211395801060048,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.37489253827562,
+      "height": 104.59701923896495,
+      "relative_area": 0.0010211395801060041,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.37489253827562,
+      "height": 104.59701923896495,
+      "relative_area": 0.0010211395801060041,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.37489253827562,
+      "height": 104.59701923896489,
+      "relative_area": 0.0010211395801060037,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.37489253827562,
+      "height": 104.59701923896489,
+      "relative_area": 0.0010211395801060037,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 100.49517534724077,
+      "relative_area": 0.0017805055423634752,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 100.49517534724077,
+      "relative_area": 0.0017805055423634752,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 100.49517534724077,
+      "relative_area": 0.0017805055423634752,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 100.49517534724077,
+      "relative_area": 0.0017805055423634752,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 100.49517534724077,
+      "relative_area": 0.0017805055423634752,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 100.49517534724077,
+      "relative_area": 0.0017805055423634752,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 100.49517534724072,
+      "relative_area": 0.0017805055423634744,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 100.49517534724072,
+      "relative_area": 0.0017805055423634744,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 100.49517534724077,
+      "relative_area": 0.0017805055423634752,
+      "domain": "full_board"
+    },
+    {
+      "width": 100.49517534724055,
+      "height": 47.171204754827386,
+      "relative_area": 0.0008357474994767348,
+      "domain": "full_board"
+    },
+    {
+      "width": 104.597019238965,
+      "height": 49.22212670068939,
+      "relative_area": 0.0009076796267608922,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.393331455517,
+      "height": 43.06936086310327,
+      "relative_area": 0.0007319279343243497,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.393331455517,
+      "height": 43.06936086310327,
+      "relative_area": 0.0007319279343243497,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.393331455517,
+      "height": 43.06936086310327,
+      "relative_area": 0.0007319279343243497,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.393331455517,
+      "height": 43.06936086310327,
+      "relative_area": 0.0007319279343243497,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.393331455517,
+      "height": 43.06936086310316,
+      "relative_area": 0.0007319279343243477,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.393331455517,
+      "height": 43.06936086310316,
+      "relative_area": 0.0007319279343243477,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.393331455517,
+      "height": 43.06936086310327,
+      "relative_area": 0.0007319279343243497,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.393331455517,
+      "height": 43.06936086310321,
+      "relative_area": 0.0007319279343243486,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.393331455517,
+      "height": 43.06936086310321,
+      "relative_area": 0.0007319279343243486,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.54609729310278,
+      "height": 79.9859558886202,
+      "relative_area": 0.0014460582289082806,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.54609729310278,
+      "height": 79.98595588862008,
+      "relative_area": 0.001446058228908279,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.54609729310278,
+      "height": 79.98595588862014,
+      "relative_area": 0.0014460582289082798,
+      "domain": "full_board"
+    },
+    {
+      "width": 566.0376480000001,
+      "height": 454.71732,
+      "relative_area": 0.47721547768000006,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 383.750272,
+      "height": 337.49975000000006,
+      "relative_area": 0.4931298388000001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 317.52542,
+      "height": 381.443049,
+      "relative_area": 0.483485147658,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 365.27813,
+      "height": 352.77803,
+      "relative_area": 0.5053633651,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 395.384493,
+      "height": 349.999808,
+      "relative_area": 0.492604749456,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 291.25012,
+      "height": 498.749502,
+      "relative_area": 0.42532384360799996,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 445.79496000000006,
+      "height": 370.09344400000003,
+      "relative_area": 0.4824823134950001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 222.49998399999996,
+      "height": 302.49999,
+      "relative_area": 0.4638962494399999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 355.68226,
+      "height": 474.999525,
+      "relative_area": 0.46616239098,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 413.28676199999995,
+      "height": 406.99281199999996,
+      "relative_area": 0.5096526503879999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 383.07658499999997,
+      "height": 326.923248,
+      "relative_area": 0.48869974987199993,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 373.584613,
+      "height": 333.96237599999995,
+      "relative_area": 0.4968230780039999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 255.68160800000004,
+      "height": 270.45446400000003,
+      "relative_area": 0.5025745119360001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 296.20249,
+      "height": 337.341975,
+      "relative_area": 0.493366577675,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 361.36335399999996,
+      "height": 390.909174,
+      "relative_area": 0.49950760160399993,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 431.95880299999993,
+      "height": 443.30557999999996,
+      "relative_area": 0.5088211396609998,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 475.2576,
+      "height": 388.659916,
+      "relative_area": 0.4798403392000001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 281.13249,
+      "height": 464.15117100000003,
+      "relative_area": 0.43238721089400006,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 464.15117100000003,
+      "height": 424.528419,
+      "relative_area": 0.49854484428900003,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 388.67899000000006,
+      "height": 516.9811500000001,
+      "relative_area": 0.46710069210000016,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 314.43311400000005,
+      "height": 403.092799,
+      "relative_area": 0.4749485652530001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 242.30763100000001,
+      "height": 354.61503,
+      "relative_area": 0.45323167885800003,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 431.249637,
+      "height": 517.708488,
+      "relative_area": 0.484770628056,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 351.250181,
+      "height": 448.75017,
+      "relative_area": 0.47522356719000003,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 354.999933,
+      "height": 492.499956,
+      "relative_area": 0.460536065532,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 441.5090880000001,
+      "height": 390.566036,
+      "relative_area": 0.4929799031360001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 466.03721199999995,
+      "height": 439.62289799999996,
+      "relative_area": 0.5019713972129999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 341.509104,
+      "height": 339.622668,
+      "relative_area": 0.510826740336,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 496.2265250000001,
+      "height": 488.67958799999997,
+      "relative_area": 0.50788177938,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 231.818048,
+      "height": 301.136248,
+      "relative_area": 0.47107007931200007,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 288.785138,
+      "height": 436.4489,
+      "relative_area": 0.44626971574,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 317.50014799999997,
+      "height": 411.25035,
+      "relative_area": 0.47112410965199997,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 307.05854999999997,
+      "height": 330.58825799999994,
+      "relative_area": 0.5004977425499999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 340.000064,
+      "height": 393.84619999999995,
+      "relative_area": 0.49086412465599993,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 500.00020000000006,
+      "height": 469.81136999999995,
+      "relative_area": 0.500865200346,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 441.50939800000003,
+      "height": 494.33946000000003,
+      "relative_area": 0.4957873731140001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 551.8292640000001,
+      "height": 503.972568,
+      "relative_area": 0.5464904642120001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 399.9996,
+      "height": 384.905705,
+      "relative_area": 0.504463066965,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 386.79249500000003,
+      "height": 398.11323600000003,
+      "relative_area": 0.5081750770410001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 400.280436,
+      "height": 533.75602,
+      "relative_area": 0.50889901771,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 303.12511400000005,
+      "height": 327.083583,
+      "relative_area": 0.5010448117020001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 491.25034200000005,
+      "height": 470.00019599999996,
+      "relative_area": 0.504626366596,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 434.09114,
+      "height": 469.318635,
+      "relative_area": 0.501667227999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 208.411139,
+      "height": 410.28085000000004,
+      "relative_area": 0.399375527825,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 397.7274,
+      "height": 411.363648,
+      "relative_area": 0.5054202321,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 239.080512,
+      "height": 311.49453200000005,
+      "relative_area": 0.4705453546880001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 267.289737,
+      "height": 380.374148,
+      "relative_area": 0.456107927847,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 512.149788,
+      "height": 459.81269599999996,
+      "relative_area": 0.4953325342769999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 317.89467600000006,
+      "height": 311.05266700000004,
+      "relative_area": 0.5096274083890001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 325.000182,
+      "height": 459.72263599999997,
+      "relative_area": 0.45974128309599993,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 357.732144,
+      "height": 428.86602999999997,
+      "relative_area": 0.48508614231,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 212.500152,
+      "height": 331.24964600000004,
+      "relative_area": 0.44195213298600006,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 263.917382,
+      "height": 337.113069,
+      "relative_area": 0.47461297255099993,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 334.67718,
+      "height": 295.49353400000007,
+      "relative_area": 0.4752599534200001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 245.167209,
+      "height": 346.986626,
+      "relative_area": 0.193942427301,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 387.882832,
+      "height": 373.938925,
+      "relative_area": 0.5254473598899999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 289.82401200000004,
+      "height": 312.731,
+      "relative_area": 0.4759344313,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 426.89455200000003,
+      "height": 497.178646,
+      "relative_area": 0.4930227793440001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 256.17579,
+      "height": 368.653632,
+      "relative_area": 0.46817437742400003,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 247.79008899999997,
+      "height": 338.150065,
+      "relative_area": 0.41101246769499994,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 342.49999199999996,
+      "height": 418.75002,
+      "relative_area": 0.4816613050559999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 253.93140800000003,
+      "height": 433.42018199999995,
+      "relative_area": 0.417933390816,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 291.14525699999996,
+      "height": 466.9044,
+      "relative_area": 0.41828442839999996,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 242.14117199999995,
+      "height": 307.46309999999994,
+      "relative_area": 0.3563266999499998,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 495.75691199999994,
+      "height": 461.33896200000004,
+      "relative_area": 0.5214187208159999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 489.77478799999994,
+      "height": 468.58878400000003,
+      "relative_area": 0.482733249358,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 481.784856,
+      "height": 515.9135699999999,
+      "relative_area": 0.5432492427599999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 303.12511400000005,
+      "height": 327.083583,
+      "relative_area": 0.5010448117020001,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 353.80478000000005,
+      "height": 354.497375,
+      "relative_area": 0.39118486750000003,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 199.99996800000002,
+      "height": 340.000136,
+      "relative_area": 0.42517017006800006,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 190.68692600000003,
+      "height": 308.52773,
+      "relative_area": 0.15756319008500003,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 274.8064,
+      "height": 341.018584,
+      "relative_area": 0.4878299743999999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 426.41454,
+      "height": 439.62234799999993,
+      "relative_area": 0.17907492443499998,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 544.706499,
+      "height": 421.41083399999997,
+      "relative_area": 0.501692128873,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 250.000764,
+      "height": 350.00047800000004,
+      "relative_area": 0.045826404534000005,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 367.315194,
+      "height": 342.3681,
+      "relative_area": 0.39977685292500004,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 214.50464,
+      "height": 343.64381999999995,
+      "relative_area": 0.06948830495599999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 138.52662500000002,
+      "height": 238.83576,
+      "relative_area": 0.15086690270000003,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 454.71715,
+      "height": 418.868121,
+      "relative_area": 0.5007466991099999,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 302.27276400000005,
+      "height": 412.50018500000004,
+      "relative_area": 0.46372598787000013,
+      "domain": "solder_macro"
+    },
+    {
+      "width": 595.0,
+      "height": 192.0,
+      "relative_area": 0.010826055312954877,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 594.0,
+      "height": 179.0,
+      "relative_area": 0.010076078056768559,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 54.0,
+      "height": 181.0,
+      "relative_area": 0.0009262418122270742,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 53.0,
+      "height": 180.0,
+      "relative_area": 0.0009040665938864629,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 109.0,
+      "height": 237.0,
+      "relative_area": 0.002448087245269287,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 282.0,
+      "height": 370.0,
+      "relative_area": 0.009887872998544395,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 110.0,
+      "height": 237.0,
+      "relative_area": 0.0024705467612809316,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 171.0,
+      "height": 54.0,
+      "relative_area": 0.0008750682314410481,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 174.0,
+      "height": 51.0,
+      "relative_area": 0.0008409525109170305,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 212.0,
+      "height": 79.0,
+      "relative_area": 0.0015871391314895681,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 170.0,
+      "height": 316.0,
+      "relative_area": 0.005090823629306162,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 312.0,
+      "height": 115.0,
+      "relative_area": 0.0034002001455604074,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 111.0,
+      "height": 206.0,
+      "relative_area": 0.002166916848617176,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 130.0,
+      "height": 186.0,
+      "relative_area": 0.0022914392285298397,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 71.0,
+      "height": 128.0,
+      "relative_area": 0.000861232411450752,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 114.0,
+      "height": 165.0,
+      "relative_area": 0.0017825463973799127,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 133.0,
+      "height": 377.0,
+      "relative_area": 0.004751656507763222,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 132.0,
+      "height": 77.0,
+      "relative_area": 0.0009632005094614265,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 237.0,
+      "height": 109.0,
+      "relative_area": 0.002448087245269287,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 130.0,
+      "height": 138.0,
+      "relative_area": 0.0017001000727802037,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 364.0,
+      "height": 358.0,
+      "relative_area": 0.012349132702571567,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 349.0,
+      "height": 365.0,
+      "relative_area": 0.012071752941533237,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 193.0,
+      "height": 362.0,
+      "relative_area": 0.006620913694808345,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 185.0,
+      "height": 356.0,
+      "relative_area": 0.006241281538088307,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 108.0,
+      "height": 71.0,
+      "relative_area": 0.000726664847161572,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 120.0,
+      "height": 126.0,
+      "relative_area": 0.0014328602620087337,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 437.0,
+      "height": 140.0,
+      "relative_area": 0.00579777717127608,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 188.0,
+      "height": 191.0,
+      "relative_area": 0.0034028535904900535,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 182.0,
+      "height": 206.0,
+      "relative_area": 0.00355296276079573,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 176.0,
+      "height": 177.0,
+      "relative_area": 0.0029521470160116447,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 102.0,
+      "height": 107.0,
+      "relative_area": 0.0010342749272197961,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 99.0,
+      "height": 103.0,
+      "relative_area": 0.0009663277838427947,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 63.0,
+      "height": 130.0,
+      "relative_area": 0.0007761326419213973,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 119.0,
+      "height": 133.0,
+      "relative_area": 0.0014998597464822901,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 124.0,
+      "height": 130.0,
+      "relative_area": 0.0015276261523532266,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 159.0,
+      "height": 178.0,
+      "relative_area": 0.00268206422852984,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 176.0,
+      "height": 173.0,
+      "relative_area": 0.002885431829209122,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 356.0,
+      "height": 116.0,
+      "relative_area": 0.0039134522076661815,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 359.0,
+      "height": 130.0,
+      "relative_area": 0.004422724102377487,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 370.0,
+      "height": 135.0,
+      "relative_area": 0.0047335562227074236,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 165.0,
+      "height": 406.0,
+      "relative_area": 0.006348366994177583,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 89.0,
+      "height": 136.0,
+      "relative_area": 0.001147046336729743,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 134.0,
+      "height": 162.0,
+      "relative_area": 0.002057177947598253,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 131.0,
+      "height": 158.0,
+      "relative_area": 0.0019614643983503154,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 119.0,
+      "height": 115.0,
+      "relative_area": 0.0012968712093643863,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 147.0,
+      "height": 82.0,
+      "relative_area": 0.0011423080422125183,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 156.0,
+      "height": 86.0,
+      "relative_area": 0.0012713791848617175,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 91.0,
+      "height": 77.0,
+      "relative_area": 0.0006640245936438622,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 124.0,
+      "height": 77.0,
+      "relative_area": 0.0009048247210092188,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 118.0,
+      "height": 67.0,
+      "relative_area": 0.0007492191290635613,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 150.0,
+      "height": 83.0,
+      "relative_area": 0.0011798353347889374,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 79.0,
+      "height": 156.0,
+      "relative_area": 0.0011678948326055312,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 43.0,
+      "height": 180.0,
+      "relative_area": 0.0007334879912663755,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 362.0,
+      "height": 114.0,
+      "relative_area": 0.0039107987627365354,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 151.0,
+      "height": 136.0,
+      "relative_area": 0.0019461123241145074,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 214.0,
+      "height": 515.0,
+      "relative_area": 0.010444148774866569,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 119.0,
+      "height": 122.0,
+      "relative_area": 0.001375811196021349,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 133.0,
+      "height": 90.0,
+      "relative_area": 0.0011343477074235808,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 120.0,
+      "height": 94.0,
+      "relative_area": 0.0010689592430858806,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 597.0,
+      "height": 203.0,
+      "relative_area": 0.011484773016739447,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 600.0,
+      "height": 194.0,
+      "relative_area": 0.011030749636098982,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 52.0,
+      "height": 169.0,
+      "relative_area": 0.0008328026443474042,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 53.0,
+      "height": 173.0,
+      "relative_area": 0.000868908448568656,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 115.0,
+      "height": 243.0,
+      "relative_area": 0.002648232805676856,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 282.0,
+      "height": 370.0,
+      "relative_area": 0.009887872998544395,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 102.0,
+      "height": 219.0,
+      "relative_area": 0.0021168804585152837,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 159.0,
+      "height": 51.0,
+      "relative_area": 0.0007684566048034935,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 174.0,
+      "height": 59.0,
+      "relative_area": 0.0009728666302765647,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 212.0,
+      "height": 79.0,
+      "relative_area": 0.0015871391314895681,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 170.0,
+      "height": 316.0,
+      "relative_area": 0.005090823629306162,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 312.0,
+      "height": 115.0,
+      "relative_area": 0.0034002001455604074,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 112.0,
+      "height": 229.0,
+      "relative_area": 0.0024305555555555556,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 161.0,
+      "height": 194.0,
+      "relative_area": 0.0029599178190198934,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 65.0,
+      "height": 134.0,
+      "relative_area": 0.0008254109049005337,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 159.0,
+      "height": 179.0,
+      "relative_area": 0.002697132005094614,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 127.0,
+      "height": 347.0,
+      "relative_area": 0.00417623802159146,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 136.0,
+      "height": 72.0,
+      "relative_area": 0.0009279475982532751,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 223.0,
+      "height": 96.0,
+      "relative_area": 0.0020287481804949054,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 110.0,
+      "height": 127.0,
+      "relative_area": 0.0013238794881125667,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 373.0,
+      "height": 357.0,
+      "relative_area": 0.012619120724163027,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 375.0,
+      "height": 370.0,
+      "relative_area": 0.013148767285298398,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 202.0,
+      "height": 367.0,
+      "relative_area": 0.007025374514798641,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 192.0,
+      "height": 375.0,
+      "relative_area": 0.006823144104803494,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 127.0,
+      "height": 86.0,
+      "relative_area": 0.0010350330543425522,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 115.0,
+      "height": 123.0,
+      "relative_area": 0.001340463518922853,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 435.0,
+      "height": 130.0,
+      "relative_area": 0.005359011098981077,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 189.0,
+      "height": 203.0,
+      "relative_area": 0.0036358829148471616,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 182.0,
+      "height": 206.0,
+      "relative_area": 0.00355296276079573,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 194.0,
+      "height": 209.0,
+      "relative_area": 0.0038423777899078116,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 121.0,
+      "height": 123.0,
+      "relative_area": 0.0014104007459970888,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 119.0,
+      "height": 128.0,
+      "relative_area": 0.0014434740417273168,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 64.0,
+      "height": 133.0,
+      "relative_area": 0.0008066472586123241,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 156.0,
+      "height": 171.0,
+      "relative_area": 0.0025279748908296944,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 147.0,
+      "height": 158.0,
+      "relative_area": 0.0022010325691411937,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 197.0,
+      "height": 224.0,
+      "relative_area": 0.004181829209121786,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 209.0,
+      "height": 221.0,
+      "relative_area": 0.004377141709121786,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 386.0,
+      "height": 137.0,
+      "relative_area": 0.005011409813197477,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 396.0,
+      "height": 128.0,
+      "relative_area": 0.00480349344978166,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 388.0,
+      "height": 109.0,
+      "relative_area": 0.004007839034449297,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 129.0,
+      "height": 368.0,
+      "relative_area": 0.00449872634643377,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 81.0,
+      "height": 141.0,
+      "relative_area": 0.0010823212336244542,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 127.0,
+      "height": 166.0,
+      "relative_area": 0.0019978545002426007,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 138.0,
+      "height": 148.0,
+      "relative_area": 0.0019354985443959243,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 129.0,
+      "height": 133.0,
+      "relative_area": 0.0016258983806404657,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 103.0,
+      "height": 73.0,
+      "relative_area": 0.0007125447295002426,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 82.0,
+      "height": 82.0,
+      "relative_area": 0.0006372058466763707,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 91.0,
+      "height": 77.0,
+      "relative_area": 0.0006640245936438622,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 113.0,
+      "height": 80.0,
+      "relative_area": 0.0008566836487142164,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 104.0,
+      "height": 65.0,
+      "relative_area": 0.0006406174187287725,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 100.0,
+      "height": 74.0,
+      "relative_area": 0.000701267588549248,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 64.0,
+      "height": 101.0,
+      "relative_area": 0.0006125667151868025,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 226.0,
+      "height": 59.0,
+      "relative_area": 0.0012636083818534692,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 47.0,
+      "height": 188.0,
+      "relative_area": 0.0008373514070839399,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 368.0,
+      "height": 138.0,
+      "relative_area": 0.0048125909752547305,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 177.0,
+      "height": 161.0,
+      "relative_area": 0.002700543577147016,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 214.0,
+      "height": 515.0,
+      "relative_area": 0.010444148774866569,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 127.0,
+      "height": 127.0,
+      "relative_area": 0.001528479045366327,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 106.0,
+      "height": 82.0,
+      "relative_area": 0.0008237051188743329,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 104.0,
+      "height": 85.0,
+      "relative_area": 0.0008377304706453178,
+      "domain": "reference_pairs"
+    },
+    {
+      "width": 436.6010879999999,
+      "height": 601.3091839999997,
+      "relative_area": 0.02781891758799998,
+      "domain": "full_board"
+    },
+    {
+      "width": 416.994048,
+      "height": 571.2404479999998,
+      "relative_area": 0.02524098998099999,
+      "domain": "full_board"
+    },
+    {
+      "width": 265.35859200000004,
+      "height": 231.3707519999998,
+      "relative_area": 0.006505777250999996,
+      "domain": "full_board"
+    },
+    {
+      "width": 248.36659199999986,
+      "height": 189.54240000000027,
+      "relative_area": 0.004988352450000004,
+      "domain": "full_board"
+    },
+    {
+      "width": 210.45657600000004,
+      "height": 937.2549119999999,
+      "relative_area": 0.020901516768000002,
+      "domain": "full_board"
+    },
+    {
+      "width": 307.190016,
+      "height": 265.3593599999999,
+      "relative_area": 0.008637719264999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 215.68665599999986,
+      "height": 243.13855999999987,
+      "relative_area": 0.0055569270399999935,
+      "domain": "full_board"
+    },
+    {
+      "width": 256.20940800000017,
+      "height": 197.38623999999982,
+      "relative_area": 0.005358824379999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 283.6592639999999,
+      "height": 737.255424,
+      "relative_area": 0.02216014130399999,
+      "domain": "full_board"
+    },
+    {
+      "width": 141.17759999999998,
+      "height": 226.14425600000004,
+      "relative_area": 0.0033830540250000003,
+      "domain": "full_board"
+    },
+    {
+      "width": 125.53113600000006,
+      "height": 68.0837120000001,
+      "relative_area": 0.0009056330480000017,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.07942400000002,
+      "height": 95.77267200000006,
+      "relative_area": 0.0009243138420000007,
+      "domain": "full_board"
+    },
+    {
+      "width": 795.959296,
+      "height": 830.3040000000001,
+      "relative_area": 0.07003023225,
+      "domain": "full_board"
+    },
+    {
+      "width": 715.1534080000001,
+      "height": 723.232512,
+      "relative_area": 0.05480683599400001,
+      "domain": "full_board"
+    },
+    {
+      "width": 494.9483519999999,
+      "height": 624.2434560000002,
+      "relative_area": 0.032739455943000005,
+      "domain": "full_board"
+    },
+    {
+      "width": 498.9911039999997,
+      "height": 246.46579199999996,
+      "relative_area": 0.013031878751999992,
+      "domain": "full_board"
+    },
+    {
+      "width": 618.1806079999999,
+      "height": 737.3744639999999,
+      "relative_area": 0.04830154784299998,
+      "domain": "full_board"
+    },
+    {
+      "width": 476.766208,
+      "height": 705.0516479999999,
+      "relative_area": 0.03561918477599999,
+      "domain": "full_board"
+    },
+    {
+      "width": 575.7583359999999,
+      "height": 690.9096959999998,
+      "relative_area": 0.04215208868399998,
+      "domain": "full_board"
+    },
+    {
+      "width": 452.52607999999964,
+      "height": 272.72678399999995,
+      "relative_area": 0.013077628079999987,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.60518400000001,
+      "height": 65.07315199999994,
+      "relative_area": 0.00033515215199999974,
+      "domain": "full_board"
+    },
+    {
+      "width": 46.745856,
+      "height": 28.95052799999985,
+      "relative_area": 0.00014340265199999926,
+      "domain": "full_board"
+    },
+    {
+      "width": 29.48198400000001,
+      "height": 41.16889600000013,
+      "relative_area": 0.00012861259600000047,
+      "domain": "full_board"
+    },
+    {
+      "width": 95.61830400000008,
+      "height": 95.3507840000002,
+      "relative_area": 0.0009661017790000029,
+      "domain": "full_board"
+    },
+    {
+      "width": 59.556096000000025,
+      "height": 52.445184000000154,
+      "relative_area": 0.0003309705960000011,
+      "domain": "full_board"
+    },
+    {
+      "width": 73.184256,
+      "height": 36.147199999999884,
+      "relative_area": 0.0002803172999999991,
+      "domain": "full_board"
+    },
+    {
+      "width": 91.55635200000006,
+      "height": 46.81318400000009,
+      "relative_area": 0.00045416560200000114,
+      "domain": "full_board"
+    },
+    {
+      "width": 36.14745599999992,
+      "height": 16.88780799999995,
+      "relative_area": 6.468574699999967e-05,
+      "domain": "full_board"
+    },
+    {
+      "width": 14.517503999999917,
+      "height": 31.99795200000017,
+      "relative_area": 4.922341199999998e-05,
+      "domain": "full_board"
+    },
+    {
+      "width": 27.850752000000057,
+      "height": 11.853823999999804,
+      "relative_area": 3.498267199999949e-05,
+      "domain": "full_board"
+    },
+    {
+      "width": 12.443903999999975,
+      "height": 23.109632000000147,
+      "relative_area": 3.047244200000013e-05,
+      "domain": "full_board"
+    },
+    {
+      "width": 13.925375999999915,
+      "height": 26.963968000000023,
+      "relative_area": 3.978765199999979e-05,
+      "domain": "full_board"
+    },
+    {
+      "width": 16.593407999999954,
+      "height": 32.59187199999997,
+      "relative_area": 5.730631399999978e-05,
+      "domain": "full_board"
+    },
+    {
+      "width": 31.7030400000001,
+      "height": 16.88780799999995,
+      "relative_area": 5.673248000000002e-05,
+      "domain": "full_board"
+    },
+    {
+      "width": 19.8512639999999,
+      "height": 16.297983999999815,
+      "relative_area": 3.4283063999999436e-05,
+      "domain": "full_board"
+    },
+    {
+      "width": 297.14227200000005,
+      "height": 241.9056639999999,
+      "relative_area": 0.007616721111999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 95.98003200000005,
+      "height": 98.8159999999998,
+      "relative_area": 0.0010049992499999985,
+      "domain": "full_board"
+    },
+    {
+      "width": 112.52966400000003,
+      "height": 63.827968000000055,
+      "relative_area": 0.0007610893030000009,
+      "domain": "full_board"
+    },
+    {
+      "width": 29.786112000000003,
+      "height": 67.13753600000018,
+      "relative_area": 0.00021190284800000057,
+      "domain": "full_board"
+    },
+    {
+      "width": 27.422207999999955,
+      "height": 64.30310400000008,
+      "relative_area": 0.0001868494979999999,
+      "domain": "full_board"
+    },
+    {
+      "width": 72.34099199999991,
+      "height": 46.809087999999974,
+      "relative_area": 0.00035881634399999936,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.319040000000086,
+      "height": 27.422720000000027,
+      "relative_area": 0.00016074695000000043,
+      "domain": "full_board"
+    },
+    {
+      "width": 55.79135999999994,
+      "height": 27.897856000000047,
+      "relative_area": 0.00016492836500000012,
+      "domain": "full_board"
+    },
+    {
+      "width": 59.5745280000001,
+      "height": 39.2437759999998,
+      "relative_area": 0.0002477359169999991,
+      "domain": "full_board"
+    },
+    {
+      "width": 319.58784000000014,
+      "height": 301.7195519999998,
+      "relative_area": 0.010217656019999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 230.24102399999992,
+      "height": 327.8356480000002,
+      "relative_area": 0.007998277378000003,
+      "domain": "full_board"
+    },
+    {
+      "width": 50.34931199999983,
+      "height": 74.12531200000012,
+      "relative_area": 0.0003954737409999993,
+      "domain": "full_board"
+    },
+    {
+      "width": 118.64447999999993,
+      "height": 111.86585600000035,
+      "relative_area": 0.0014063799450000037,
+      "domain": "full_board"
+    },
+    {
+      "width": 423.7286399999999,
+      "height": 644.632576,
+      "relative_area": 0.028943939709999995,
+      "domain": "full_board"
+    },
+    {
+      "width": 433.898496,
+      "height": 622.034944,
+      "relative_area": 0.028599635935999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 255.555072,
+      "height": 1424.9984000000002,
+      "relative_area": 0.038588372200000005,
+      "domain": "full_board"
+    },
+    {
+      "width": 294.44428800000014,
+      "height": 275.00134400000024,
+      "relative_area": 0.008580162783000011,
+      "domain": "full_board"
+    },
+    {
+      "width": 262.4993279999999,
+      "height": 270.8316160000004,
+      "relative_area": 0.007533297772000008,
+      "domain": "full_board"
+    },
+    {
+      "width": 406.94399999999996,
+      "height": 512.4997119999999,
+      "relative_area": 0.022099673249999993,
+      "domain": "full_board"
+    },
+    {
+      "width": 394.4447999999999,
+      "height": 379.16672000000005,
+      "relative_area": 0.015847983999999996,
+      "domain": "full_board"
+    },
+    {
+      "width": 181.94457599999987,
+      "height": 290.27942399999984,
+      "relative_area": 0.005596454060999993,
+      "domain": "full_board"
+    },
+    {
+      "width": 204.16665599999988,
+      "height": 1161.109504,
+      "relative_area": 0.025119765035999983,
+      "domain": "full_board"
+    },
+    {
+      "width": 454.54540800000007,
+      "height": 789.8987520000001,
+      "relative_area": 0.03804576137400001,
+      "domain": "full_board"
+    },
+    {
+      "width": 379.7975040000001,
+      "height": 775.7568000000001,
+      "relative_area": 0.031220170800000016,
+      "domain": "full_board"
+    },
+    {
+      "width": 509.09184000000005,
+      "height": 204.039936,
+      "relative_area": 0.011006998110000003,
+      "domain": "full_board"
+    },
+    {
+      "width": 264.6466559999999,
+      "height": 462.627072,
+      "relative_area": 0.012973436522999995,
+      "domain": "full_board"
+    },
+    {
+      "width": 581.8163199999999,
+      "height": 397.9791359999999,
+      "relative_area": 0.02453600102999999,
+      "domain": "full_board"
+    },
+    {
+      "width": 349.49529600000005,
+      "height": 371.71814399999994,
+      "relative_area": 0.013766155536,
+      "domain": "full_board"
+    },
+    {
+      "width": 296.9681919999998,
+      "height": 846.4642560000002,
+      "relative_area": 0.02663643727799999,
+      "domain": "full_board"
+    },
+    {
+      "width": 206.06156800000008,
+      "height": 793.9399679999999,
+      "relative_area": 0.017335734336000004,
+      "domain": "full_board"
+    },
+    {
+      "width": 385.8595839999998,
+      "height": 173.73772800000006,
+      "relative_area": 0.007103641027999999,
+      "domain": "full_board"
+    },
+    {
+      "width": 127.27091199999995,
+      "height": 395.9585280000001,
+      "relative_area": 0.005339940703999999,
+      "domain": "full_board"
+    },
+    {
+      "width": 454.54540799999995,
+      "height": 280.8092160000001,
+      "relative_area": 0.013525278267000004,
+      "domain": "full_board"
+    },
+    {
+      "width": 206.06156800000008,
+      "height": 329.2922880000001,
+      "relative_area": 0.007190119976000006,
+      "domain": "full_board"
+    },
+    {
+      "width": 434.78343199999995,
+      "height": 489.85599999999977,
+      "relative_area": 0.023685639775999984,
+      "domain": "full_board"
+    },
+    {
+      "width": 805.7978480000002,
+      "height": 284.05600000000004,
+      "relative_area": 0.02545503931400001,
+      "domain": "full_board"
+    },
+    {
+      "width": 689.8549999999998,
+      "height": 463.76800000000003,
+      "relative_area": 0.03557970124999999,
+      "domain": "full_board"
+    },
+    {
+      "width": 179.7096160000001,
+      "height": 620.2879999999996,
+      "relative_area": 0.012396765823999997,
+      "domain": "full_board"
+    },
+    {
+      "width": 503.0297599999999,
+      "height": 654.545664,
+      "relative_area": 0.03488921571,
+      "domain": "full_board"
+    },
+    {
+      "width": 575.7583360000001,
+      "height": 759.596544,
+      "relative_area": 0.04634264227600001,
+      "domain": "full_board"
+    },
+    {
+      "width": 567.6769279999999,
+      "height": 652.525056,
+      "relative_area": 0.03925147790199998,
+      "domain": "full_board"
+    },
+    {
+      "width": 686.8705280000004,
+      "height": 141.41491199999996,
+      "relative_area": 0.010292660954000003,
+      "domain": "full_board"
+    },
+    {
+      "width": 563.6382720000001,
+      "height": 759.5965439999999,
+      "relative_area": 0.045367101402,
+      "domain": "full_board"
+    },
+    {
+      "width": 301.0109439999999,
+      "height": 662.6257919999998,
+      "relative_area": 0.021135289421999985,
+      "domain": "full_board"
+    },
+    {
+      "width": 599.9984639999998,
+      "height": 614.1404160000002,
+      "relative_area": 0.03904589613599999,
+      "domain": "full_board"
+    },
+    {
+      "width": 785.8585599999997,
+      "height": 181.8178559999999,
+      "relative_area": 0.015140440039999984,
+      "domain": "full_board"
+    },
+    {
+      "width": 275.640768,
+      "height": 206.41200000000003,
+      "relative_area": 0.006327353448000001,
+      "domain": "full_board"
+    },
+    {
+      "width": 130.66724799999997,
+      "height": 234.22400000000016,
+      "relative_area": 0.003403626056000002,
+      "domain": "full_board"
+    },
+    {
+      "width": 174.66735199999994,
+      "height": 149.33199999999988,
+      "relative_area": 0.0029007367669999966,
+      "domain": "full_board"
+    },
+    {
+      "width": 94.2226720000001,
+      "height": 116.44399999999996,
+      "relative_area": 0.0012201584540000008,
+      "domain": "full_board"
+    },
+    {
+      "width": 253.77671999999995,
+      "height": 124.0,
+      "relative_area": 0.0034995899999999995,
+      "domain": "full_board"
+    },
+    {
+      "width": 185.334112,
+      "height": 107.11200000000008,
+      "relative_area": 0.0022076854320000018,
+      "domain": "full_board"
+    },
+    {
+      "width": 40.46515200000022,
+      "height": 68.65715200000022,
+      "relative_area": 0.00029439100600000255,
+      "domain": "full_board"
+    },
+    {
+      "width": 43.44883200000004,
+      "height": 76.2839039999999,
+      "relative_area": 0.0003512113919999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 35.15673599999991,
+      "height": 89.21907199999987,
+      "relative_area": 0.00033237153799999864,
+      "domain": "full_board"
+    },
+    {
+      "width": 41.1287040000002,
+      "height": 80.59699199999977,
+      "relative_area": 0.0003512541270000007,
+      "domain": "full_board"
+    },
+    {
+      "width": 44.775936,
+      "height": 82.58764799999972,
+      "relative_area": 0.0003918477419999987,
+      "domain": "full_board"
+    },
+    {
+      "width": 43.78060800000003,
+      "height": 79.26988799999981,
+      "relative_area": 0.00036774570599999934,
+      "domain": "full_board"
+    },
+    {
+      "width": 42.121728000000076,
+      "height": 71.3113599999997,
+      "relative_area": 0.00031828961999999923,
+      "domain": "full_board"
+    },
+    {
+      "width": 44.04326399999991,
+      "height": 86.15935999999965,
+      "relative_area": 0.0004021050599999975,
+      "domain": "full_board"
+    },
+    {
+      "width": 45.91180799999984,
+      "height": 87.10553600000003,
+      "relative_area": 0.0004237675819999986,
+      "domain": "full_board"
+    },
+    {
+      "width": 39.1380479999998,
+      "height": 68.98892799999976,
+      "relative_area": 0.00028611204099999755,
+      "domain": "full_board"
+    },
+    {
+      "width": 36.152063999999996,
+      "height": 64.34406399999989,
+      "relative_area": 0.00024648991899999954,
+      "domain": "full_board"
+    },
+    {
+      "width": 36.815615999999864,
+      "height": 65.33939199999986,
+      "relative_area": 0.0002548970079999985,
+      "domain": "full_board"
+    },
+    {
+      "width": 36.44006399999989,
+      "height": 63.27500800000007,
+      "relative_area": 0.00024432556799999956,
+      "domain": "full_board"
+    },
+    {
+      "width": 33.89875200000006,
+      "height": 54.51776000000018,
+      "relative_area": 0.000195830030000001,
+      "domain": "full_board"
+    },
+    {
+      "width": 85.48991999999998,
+      "height": 26.664960000000065,
+      "relative_area": 0.00024155355000000055,
+      "domain": "full_board"
+    },
+    {
+      "width": 32.34816000000001,
+      "height": 52.46566399999983,
+      "relative_area": 0.00017983835999999946,
+      "domain": "full_board"
+    },
+    {
+      "width": 241.80710399999998,
+      "height": 351.41222400000015,
+      "relative_area": 0.009004166094000003,
+      "domain": "full_board"
+    },
+    {
+      "width": 132.7426559999999,
+      "height": 303.2432639999997,
+      "relative_area": 0.004265394875999993,
+      "domain": "full_board"
+    },
+    {
+      "width": 142.77196800000002,
+      "height": 294.395904,
+      "relative_area": 0.004453816158,
+      "domain": "full_board"
+    },
+    {
+      "width": 149.26233599999978,
+      "height": 299.7043199999998,
+      "relative_area": 0.00474024527999999,
+      "domain": "full_board"
+    },
+    {
+      "width": 306.6301440000002,
+      "height": 306.6306560000003,
+      "relative_area": 0.009962951046000014,
+      "domain": "full_board"
+    },
+    {
+      "width": 372.95539199999985,
+      "height": 372.95718399999987,
+      "relative_area": 0.01473918414199999,
+      "domain": "full_board"
+    },
+    {
+      "width": 43.13779199999999,
+      "height": 71.76601599999958,
+      "relative_area": 0.000328045682999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 26.2748160000001,
+      "height": 77.25465600000007,
+      "relative_area": 0.00021509084400000102,
+      "domain": "full_board"
+    },
+    {
+      "width": 30.19622400000003,
+      "height": 76.86143999999967,
+      "relative_area": 0.00024593408999999916,
+      "domain": "full_board"
+    },
+    {
+      "width": 30.19622400000003,
+      "height": 78.43020799999977,
+      "relative_area": 0.0002509536879999995,
+      "domain": "full_board"
+    },
+    {
+      "width": 326.852352,
+      "height": 322.22412799999984,
+      "relative_area": 0.011160078483999993,
+      "domain": "full_board"
+    },
+    {
+      "width": 109.93305600000008,
+      "height": 109.93254399999978,
+      "relative_area": 0.0012805960459999982,
+      "domain": "full_board"
+    },
+    {
+      "width": 104.44492799999989,
+      "height": 104.44390399999975,
+      "relative_area": 0.001155920667999996,
+      "domain": "full_board"
+    },
+    {
+      "width": 115.97414400000002,
+      "height": 115.9741439999998,
+      "relative_area": 0.0014252135039999978,
+      "domain": "full_board"
+    },
+    {
+      "width": 311.11142400000006,
+      "height": 315.7401600000003,
+      "relative_area": 0.010408864635000011,
+      "domain": "full_board"
+    },
+    {
+      "width": 301.851648,
+      "height": 313.8887679999998,
+      "relative_area": 0.010039842595999994,
+      "domain": "full_board"
+    },
+    {
+      "width": 269.443584,
+      "height": 298.1478400000001,
+      "relative_area": 0.008512499340000002,
+      "domain": "full_board"
+    },
+    {
+      "width": 200.9249279999999,
+      "height": 151.85100799999987,
+      "relative_area": 0.0032330251109999957,
+      "domain": "full_board"
+    },
+    {
+      "width": 256.27622400000007,
+      "height": 177.4878719999997,
+      "relative_area": 0.004819861691999993,
+      "domain": "full_board"
+    },
+    {
+      "width": 39.74400000000003,
+      "height": 83.97619200000008,
+      "relative_area": 0.0003536595000000006,
+      "domain": "full_board"
+    },
+    {
+      "width": 46.79424000000006,
+      "height": 75.00185599999986,
+      "relative_area": 0.0003718964099999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 31.410432000000128,
+      "height": 68.59161600000016,
+      "relative_area": 0.00022829821800000145,
+      "domain": "full_board"
+    },
+    {
+      "width": 38.46067200000016,
+      "height": 73.07673599999998,
+      "relative_area": 0.0002978198130000012,
+      "domain": "full_board"
+    },
+    {
+      "width": 41.665535999999975,
+      "height": 80.13004799999999,
+      "relative_area": 0.00035377729199999975,
+      "domain": "full_board"
+    },
+    {
+      "width": 36.53913599999987,
+      "height": 65.3844479999998,
+      "relative_area": 0.0002531572169999983,
+      "domain": "full_board"
+    },
+    {
+      "width": 35.89631999999983,
+      "height": 71.15571200000022,
+      "relative_area": 0.0002706557599999996,
+      "domain": "full_board"
+    },
+    {
+      "width": 39.1034880000002,
+      "height": 67.30956799999967,
+      "relative_area": 0.0002789008760000001,
+      "domain": "full_board"
+    },
+    {
+      "width": 42.30835200000001,
+      "height": 64.10240000000022,
+      "relative_area": 0.00028738095000000103,
+      "domain": "full_board"
+    },
+    {
+      "width": 28.8460799999998,
+      "height": 47.435775999999805,
+      "relative_area": 0.0001449941199999984,
+      "domain": "full_board"
+    },
+    {
+      "width": 26.28172799999993,
+      "height": 60.25625599999967,
+      "relative_area": 0.0001678083769999986,
+      "domain": "full_board"
+    },
+    {
+      "width": 32.69145600000002,
+      "height": 57.6921599999996,
+      "relative_area": 0.00019985206499999872,
+      "domain": "full_board"
+    },
+    {
+      "width": 43.5893759999999,
+      "height": 79.48697600000014,
+      "relative_area": 0.0003671421139999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 83.33337600000004,
+      "height": 92.30745599999955,
+      "relative_area": 0.0008151045839999965,
+      "domain": "full_board"
+    },
+    {
+      "width": 47.43475200000012,
+      "height": 100.64281599999958,
+      "relative_area": 0.0005058677479999992,
+      "domain": "full_board"
+    },
+    {
+      "width": 128.57241599999998,
+      "height": 74.76019200000019,
+      "relative_area": 0.0010185346080000023,
+      "domain": "full_board"
+    },
+    {
+      "width": 80.95334400000002,
+      "height": 60.952576000000136,
+      "relative_area": 0.0005228588160000013,
+      "domain": "full_board"
+    },
+    {
+      "width": 71.90553600000021,
+      "height": 70.0006400000002,
+      "relative_area": 0.000533361810000003,
+      "domain": "full_board"
+    },
+    {
+      "width": 64.28620799999999,
+      "height": 59.52307199999996,
+      "relative_area": 0.0004054718639999996,
+      "domain": "full_board"
+    },
+    {
+      "width": 34.76275200000009,
+      "height": 57.14329600000019,
+      "relative_area": 0.00021049268800000127,
+      "domain": "full_board"
+    },
+    {
+      "width": 402.4696319999998,
+      "height": 153.08799999999974,
+      "relative_area": 0.0065287771249999856,
+      "domain": "full_board"
+    },
+    {
+      "width": 114.16319999999996,
+      "height": 114.16371200000003,
+      "relative_area": 0.0013810576,
+      "domain": "full_board"
+    },
+    {
+      "width": 153.08697600000005,
+      "height": 248.56166399999984,
+      "relative_area": 0.004032087695999999,
+      "domain": "full_board"
+    },
+    {
+      "width": 56.81203199999982,
+      "height": 240.00102400000014,
+      "relative_area": 0.0014448108519999963,
+      "domain": "full_board"
+    },
+    {
+      "width": 74.78553599999998,
+      "height": 271.37638400000014,
+      "relative_area": 0.0021505385860000007,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.443520000000035,
+      "height": 93.33145599999989,
+      "relative_area": 0.0005384331799999997,
+      "domain": "full_board"
+    },
+    {
+      "width": 44.67455999999993,
+      "height": 85.55724800000007,
+      "relative_area": 0.0004050183199999997,
+      "domain": "full_board"
+    },
+    {
+      "width": 198.8881919999999,
+      "height": 290.00089600000047,
+      "relative_area": 0.006111754723000007,
+      "domain": "full_board"
+    },
+    {
+      "width": 39.999743999999964,
+      "height": 62.222335999999814,
+      "relative_area": 0.00026373095099999896,
+      "domain": "full_board"
+    },
+    {
+      "width": 45.12844799999999,
+      "height": 76.92288000000008,
+      "relative_area": 0.0003678438600000003,
+      "domain": "full_board"
+    },
+    {
+      "width": 49.23187200000007,
+      "height": 67.69049599999994,
+      "relative_area": 0.0003531275680000001,
+      "domain": "full_board"
+    },
+    {
+      "width": 48.204287999999906,
+      "height": 68.71859199999994,
+      "relative_area": 0.000351008393999999,
+      "domain": "full_board"
+    },
+    {
+      "width": 38.9744639999999,
+      "height": 68.71859200000017,
+      "relative_area": 0.00028379973199999995,
+      "domain": "full_board"
+    },
+    {
+      "width": 45.128447999999935,
+      "height": 59.486207999999806,
+      "relative_area": 0.00028446200099999867,
+      "domain": "full_board"
+    },
+    {
+      "width": 43.077887999999916,
+      "height": 58.46220799999992,
+      "relative_area": 0.00026686228099999913,
+      "domain": "full_board"
+    },
+    {
+      "width": 45.128447999999935,
+      "height": 60.51430399999981,
+      "relative_area": 0.0002893783379999987,
+      "domain": "full_board"
+    },
+    {
+      "width": 37.38239999999996,
+      "height": 52.78924800000004,
+      "relative_area": 0.00020910779999999996,
+      "domain": "full_board"
+    },
+    {
+      "width": 30.22387200000003,
+      "height": 49.32403199999999,
+      "relative_area": 0.0001579669560000001,
+      "domain": "full_board"
+    },
+    {
+      "width": 32.82047999999986,
+      "height": 50.25792000000001,
+      "relative_area": 0.0001747861499999993,
+      "domain": "full_board"
+    },
+    {
+      "width": 86.15347199999997,
+      "height": 74.87078399999973,
+      "relative_area": 0.0006835066469999973,
+      "domain": "full_board"
+    },
+    {
+      "width": 81.024768,
+      "height": 65.64249600000039,
+      "relative_area": 0.0005635863420000033,
+      "domain": "full_board"
+    },
+    {
+      "width": 56.41113599999994,
+      "height": 54.358016000000134,
+      "relative_area": 0.00032492716400000046,
+      "domain": "full_board"
+    },
+    {
+      "width": 42.0503040000001,
+      "height": 59.486207999999806,
+      "relative_area": 0.0002650592729999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 45.128447999999935,
+      "height": 61.53830400000015,
+      "relative_area": 0.00029427508800000034,
+      "domain": "full_board"
+    },
+    {
+      "width": 45.12844800000005,
+      "height": 65.64249600000016,
+      "relative_area": 0.0003139012620000011,
+      "domain": "full_board"
+    },
+    {
+      "width": 49.23187199999984,
+      "height": 60.51430399999981,
+      "relative_area": 0.000315690831999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 46.88179200000013,
+      "height": 63.733760000000075,
+      "relative_area": 0.00031661488000000126,
+      "domain": "full_board"
+    },
+    {
+      "width": 26.40614400000004,
+      "height": 57.57747199999994,
+      "relative_area": 0.00016110727700000007,
+      "domain": "full_board"
+    },
+    {
+      "width": 37.94918400000006,
+      "height": 62.56230400000004,
+      "relative_area": 0.00025157805400000057,
+      "domain": "full_board"
+    },
+    {
+      "width": 54.35827199999994,
+      "height": 78.97497600000042,
+      "relative_area": 0.0004548966330000019,
+      "domain": "full_board"
+    },
+    {
+      "width": 86.14655999999991,
+      "height": 35.06585600000017,
+      "relative_area": 0.0003200957900000012,
+      "domain": "full_board"
+    },
+    {
+      "width": 43.0778879999998,
+      "height": 52.30591999999979,
+      "relative_area": 0.00023876068999999792,
+      "domain": "full_board"
+    },
+    {
+      "width": 43.0778879999998,
+      "height": 49.22982400000001,
+      "relative_area": 0.000224719242999999,
+      "domain": "full_board"
+    },
+    {
+      "width": 37.94918400000006,
+      "height": 49.22982400000001,
+      "relative_area": 0.00019796494900000035,
+      "domain": "full_board"
+    },
+    {
+      "width": 39.99974400000019,
+      "height": 59.486207999999806,
+      "relative_area": 0.00025213380300000035,
+      "domain": "full_board"
+    },
+    {
+      "width": 35.89632000000006,
+      "height": 56.41011200000003,
+      "relative_area": 0.00021456776000000047,
+      "domain": "full_board"
+    },
+    {
+      "width": 83.077632,
+      "height": 60.51430399999981,
+      "relative_area": 0.0005327208919999983,
+      "domain": "full_board"
+    },
+    {
+      "width": 42.05030399999987,
+      "height": 64.61439999999993,
+      "relative_area": 0.0002879095249999988,
+      "domain": "full_board"
+    },
+    {
+      "width": 46.15372800000023,
+      "height": 66.66649599999982,
+      "relative_area": 0.0003260408320000008,
+      "domain": "full_board"
+    },
+    {
+      "width": 92.53094400000009,
+      "height": 92.53273600000011,
+      "relative_area": 0.000907277151000002,
+      "domain": "full_board"
+    },
+    {
+      "width": 88.49203200000011,
+      "height": 88.48998399999982,
+      "relative_area": 0.0008297664319999994,
+      "domain": "full_board"
+    },
+    {
+      "width": 96.12518399999999,
+      "height": 96.12492800000018,
+      "relative_area": 0.0009791084280000018,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.39206400000012,
+      "height": 96.10444800000005,
+      "relative_area": 0.0010427191830000018,
+      "domain": "full_board"
+    },
+    {
+      "width": 195.83308799999998,
+      "height": 125.833216,
+      "relative_area": 0.0026111928369999997,
+      "domain": "full_board"
+    },
+    {
+      "width": 331.4396159999999,
+      "height": 133.64428799999996,
+      "relative_area": 0.004693668311999997,
+      "domain": "full_board"
+    },
+    {
+      "width": 186.25075199999992,
+      "height": 107.99103999999988,
+      "relative_area": 0.0021312938699999968,
+      "domain": "full_board"
+    },
+    {
+      "width": 101.79532799999993,
+      "height": 257.691648,
+      "relative_area": 0.002779622165999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 95.38560000000007,
+      "height": 242.05312000000004,
+      "relative_area": 0.0024465330000000025,
+      "domain": "full_board"
+    },
+    {
+      "width": 102.3805440000001,
+      "height": 238.09638399999994,
+      "relative_area": 0.0025830202440000017,
+      "domain": "full_board"
+    },
+    {
+      "width": 245.67091200000004,
+      "height": 363.4216959999999,
+      "relative_area": 0.009460675927999998,
+      "domain": "full_board"
+    },
+    {
+      "width": 203.572224,
+      "height": 325.0012160000001,
+      "relative_area": 0.007010695176000002,
+      "domain": "full_board"
+    },
+    {
+      "width": 36.36403199999995,
+      "height": 70.5617920000002,
+      "relative_area": 0.0002718937410000004,
+      "domain": "full_board"
+    },
+    {
+      "width": 272.500992,
+      "height": 358.33446399999957,
+      "relative_area": 0.010346995131999987,
+      "domain": "full_board"
+    },
+    {
+      "width": 44.99942400000009,
+      "height": 304.16486399999985,
+      "relative_area": 0.0014503525290000022,
+      "domain": "full_board"
+    }
+  ],
+  "objects_per_image": {
+    "fe8f67c95a0e60a3711dad0f": 2,
+    "c829528761c6effc9678d8d9": 3,
+    "df83d659bd3531f2c92d09c2": 3,
+    "517f2a47f749e628fa41a91d": 3,
+    "d601c9fd00324629af075370": 1,
+    "3a0205902fb80e895b55cd7e": 2,
+    "42cbeebfe6b58ef82ff583e1": 3,
+    "3098cabad439e8a3fee6cb74": 6,
+    "c9704db7cfd0d7dac95ad887": 6,
+    "2a6c27768bbd7778ac1a9351": 3,
+    "95cb90c2815b3ed43e86b66c": 4,
+    "cd37d1823a7420916ea1ec23": 5,
+    "1fa1c8def5d117e83a6edb50": 2,
+    "05029d3316474516eef8830d": 5,
+    "4e9938792e3b29fdd40a997a": 11,
+    "fd57de8cb3005590138c2ad8": 6,
+    "38d47812bc0e7c187a0e9203": 5,
+    "418efdd1bb25f996beaf8a86": 6,
+    "533b37fed5f3178dd7fdc3e7": 3,
+    "f9d86fe0132e67b2241a8085": 4,
+    "27e942084b7d60ba405bc45c": 4,
+    "2cb37e8a0529ab5c36557921": 8,
+    "4d810bb180eb167f0bc542e0": 9,
+    "da8067aed54168df282f7165": 3,
+    "9e3f932bd13d0e4ddd281fd8": 7,
+    "463ca58f52a9ded52465f176": 1,
+    "d0493a3e2976e20baa2ec553": 4,
+    "03e56a62915b84f8a803fc37": 7,
+    "fe3e49a56d8d46176d1ad7e8": 2,
+    "09dfdadf74ff33c32ef5c395": 4,
+    "709053948279ec48d842b22a": 8,
+    "805d4d3f5edf0449c9d90bcf": 11,
+    "3731dd1221ff4531bd24b279": 2,
+    "c676e46ce65454eda8d757b9": 2,
+    "973a54b13af8b7afb19ddcd3": 3,
+    "57c7ab7e7a954e240b579f36": 5,
+    "e74443ac29ffc564d3889b58": 5,
+    "3cc4b0af6a11f1b6793646d2": 4,
+    "5831700580610e5017fbdb1e": 6,
+    "c220d4e75650f8ec05847cfd": 11,
+    "f0934447970a807cab7f8a06": 6,
+    "79b10a899b1f20c539c687b2": 2,
+    "28da6e9bf1ac3633997dfd6f": 1,
+    "53be9013a1f56c053b86ce6c": 1,
+    "88dae2211a067f4e75673ed7": 1,
+    "0042614df764f1ba722611e9": 1,
+    "93e491e5852a84f406ee044f": 3,
+    "44786abd3e9a8d4169db09c0": 3,
+    "9607e2457c82600e856f312b": 3,
+    "d4dc16ce3e27cf4330a32bff": 3,
+    "56593b29a67b0c2212a2208a": 1,
+    "6bde8e0aacb5ade27284ec5a": 1,
+    "d4766ba6fec12d5610b30447": 1,
+    "e01e5588f81143f14d069333": 1,
+    "54f3a4354b09cbbc8e1e715e": 3,
+    "a18b1ec6494a1b74af23dbf4": 2,
+    "48ee411e1468f537a1f79501": 4,
+    "b44711846f4c573c6995d698": 5,
+    "3b888b3d5ac3a873c260eacf": 3,
+    "2bb0e84bd1a3a0bf71a2278c": 4,
+    "ee0e7f91349a2087ae5d0e6b": 51,
+    "8533b894d2e7e916ee9000a3": 51,
+    "aea95f176d533ddb03b5db4f": 51,
+    "c51c722c6f798b61acb7d0ec": 51,
+    "3f7815cbad437d8ec89bb10f": 52,
+    "61b0773d51020fa0cbdbfd38": 51,
+    "0c414e448cbafee20c745632": 52,
+    "05bc703c661104f6e25538e4": 51,
+    "e6ba63d4b7cea3bb0dd3d632": 51,
+    "8d43364a5c71100c008e8a4b": 51,
+    "3d2fe3a1593fa9a65c6bf2e0": 1,
+    "01207f501b4de9598becc3c9": 1,
+    "34c9f7622fc1af0908e9b768": 1,
+    "decdc3a748881d821df24583": 1,
+    "5a679fc148cf4c60a85fb83a": 1,
+    "27ed26ca4e47d1d1fc618f3d": 1,
+    "b1ea0fb65bf9c456499b7e99": 1,
+    "542313bcf43b0c3b0f80fba9": 1,
+    "cdfde26d983def42099349fd": 1,
+    "bc65f19310087028d92e2f9a": 1,
+    "250e63d16a56159f5d71c0a8": 1,
+    "7b5677deacbfe74ee4008368": 1,
+    "d5196e0d1220ef110041e259": 1,
+    "c754257a92396a6c206d21dc": 1,
+    "e3d935f679a2423bc0387ee0": 1,
+    "fe20b7cf91f876e589fbdd20": 1,
+    "449d528eb617932bd518c6e5": 1,
+    "d6632893b355534ff1543992": 1,
+    "e52dee4b156c42be0f851367": 1,
+    "e202896d6910174fa177395c": 1,
+    "6959fd65cf8ad1ffdeb58201": 1,
+    "522877ede9d17c2280c2788e": 1,
+    "e4ce0cac12f62abb38295820": 1,
+    "5529b7b6a72d9e1cf4b02c64": 1,
+    "a85fcd13925d4ec958d64d78": 1,
+    "1d24b164b34606706973c6ec": 1,
+    "af7adf959e3d0904b466a06b": 1,
+    "a228f2a470f692c6f0871ce6": 1,
+    "b1d308a178136c2cfcc1033e": 1,
+    "32a4f5bf57c7a7ac0b4d6a0c": 1,
+    "8e1de66cc113dc4a656734e2": 1,
+    "85f6dc096aedab5363e08826": 1,
+    "4f0d7c339b4a07d3c6118adc": 1,
+    "1f651e20925f3170da927848": 1,
+    "46af14ae4ea4fd15a57d4499": 1,
+    "bcc8ad6a326de5d2721a96e9": 1,
+    "7dbd3d94b79d2b194c28b34c": 1,
+    "a95d377539bf506601d78ad1": 1,
+    "7498f23fb5ef4408785519de": 1,
+    "0b773d5ae7124292c1a059f3": 1,
+    "7704c31b81cc2165f592244a": 1,
+    "0ed9f9d5f9746dd753397476": 1,
+    "c700108119915bddbc70f764": 1,
+    "315b0bc8605d2adffb0e0075": 1,
+    "1a296626312dd91147d2c255": 1,
+    "2efc4c76c3cfd72e029194dd": 1,
+    "49217036859c2f129e49c64d": 1,
+    "c2b2f164067330c0fa722717": 1,
+    "63e6898106748f2badd5a97f": 1,
+    "7af224e0683cc2e5d691ea71": 1,
+    "6f11a94d5f5bc24f3acc6e47": 1,
+    "8aa40eb9f21370345f95e0eb": 1,
+    "fe5e18b4a9f34567a906df28": 1,
+    "8c7729550735da1f93fa068f": 1,
+    "07bacffbba299aaf4969fd56": 1,
+    "55b3e1a4cc05ef72f44e6388": 1,
+    "8b1364eed8b33403ac83aa4d": 1,
+    "3cea277d7cc998f74f5fbbcb": 1,
+    "e09e5782efa410be777f9266": 1,
+    "e580cbd289568a7517293210": 1,
+    "645ce14fca5b1279dd01bddc": 1,
+    "4deb50edce8f58d9c6c838c2": 1,
+    "a498ba9465d34f816d0657d7": 1,
+    "cee582840b98ccb7229e6eec": 1,
+    "42dca8c6d5e53370260ee54f": 1,
+    "8b78aca1dc1faa7c59f1967f": 1,
+    "0c553cb7f86fd3a60872eff4": 1,
+    "803538ef3505f5da62a91040": 1,
+    "60ae2177c93edd89066b59db": 1,
+    "fbe97347bf8655446d50b633": 1,
+    "17b515982e01fd91015917c4": 1,
+    "744198a180e93d04e38398aa": 1,
+    "bd10fda223bfe2d756b09c61": 1,
+    "27bd58c074605648f9f697e4": 1,
+    "17b5e4c7142d4110a824d31c": 1,
+    "3597b26414154b7f74327f38": 1,
+    "0eca07961d6eb45203154009": 1,
+    "f1d8557d079dad33c071019f": 1,
+    "96ab03e8667ca507bd9bebae": 1,
+    "3da3fc184553fb6a06ddc8cb": 1,
+    "892cb2fee694d13b2cbe0189": 59,
+    "32f3a9d84d0e05af91472d98": 60,
+    "26a00a663314a08a8816d317": 12,
+    "116920fc53c5d78c19a8d9fd": 4,
+    "e38a0a0bf8686700cc135407": 4,
+    "63bc93e5e2df7e6f1b65cd12": 37,
+    "063e96de9a177d7272e0b4ba": 6,
+    "79fc537ec5961240be3c1bf3": 6,
+    "ea99773b9e9916f38dff673e": 4,
+    "00fbc37eea0d67478063a598": 4,
+    "d2ddee476f095db04f98bbd4": 4,
+    "dd64452df4c09073c623bcff": 0,
+    "c22d7ca27b2b63579af70de5": 6,
+    "70ec4ecd133f20555a6a4061": 59,
+    "265413a8eba38e89ad2255f8": 50
+  },
+  "object_classes": {
+    "solder_spot": 238,
+    "component": 827,
+    "excess_solder": 40,
+    "insufficient_solder": 40
+  }
+}

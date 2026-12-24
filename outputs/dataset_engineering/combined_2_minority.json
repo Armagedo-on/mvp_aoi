@@ -1,0 +1,4682 @@
+[
+  {
+    "image_id": "c55256326b58bc1ac6b02cbe",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0001.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0001.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/c55256326b58bc1ac6b02cbe.jpg",
+    "width": 223,
+    "height": 223,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "a377304a2b4d2576ed04d36d",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 14218521748111408154,
+      "geometry": {
+        "angle": -2.285178191923711,
+        "scale": 0.9110764629093739,
+        "shift": [
+          -5.671601663491377,
+          -0.2960362431301149
+        ],
+        "matrix": [
+          [
+            0.9103519232923127,
+            -0.03632763445977418,
+            8.374690131680573
+          ],
+          [
+            0.03632763445977418,
+            0.9103519232923127,
+            5.649193067512194
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 3.689860766868817,
+        "contrast": -0.07295605904636529,
+        "gamma": -0.06952407310363205,
+        "saturation": 0.041449686275112224,
+        "temperature": -1.8748396566007743,
+        "gradient": -0.03201309898958755
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "8e1fdc56688c08598b5e7b51830cca607b61feb505c1a3d0bac2ea254b1b9048",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 21556
+  },
+  {
+    "image_id": "64074c158407d0c2a4b5e164",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0001.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0001.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/64074c158407d0c2a4b5e164.jpg",
+    "width": 223,
+    "height": 223,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "a377304a2b4d2576ed04d36d",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 7207813383922897090,
+      "geometry": {
+        "angle": -5.162394507933632,
+        "scale": 0.8579524656319385,
+        "shift": [
+          7.618798854096173,
+          2.1467011617215523
+        ],
+        "matrix": [
+          [
+            0.8544723271899736,
+            -0.0771976382441414,
+            32.45267103663589
+          ],
+          [
+            0.0771976382441414,
+            0.8544723271899736,
+            9.76550001581773
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 7.092330280607243,
+        "contrast": 0.03401847996870255,
+        "gamma": -0.02556562051220561,
+        "saturation": -0.012796314384751317,
+        "temperature": 2.4849174360405435,
+        "gradient": -0.07618518195755575
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "6e37b76b890b0351fc2f7d11a251ac92e67868654bd3963f91149db2853a8d7a",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 21669
+  },
+  {
+    "image_id": "2f6680fb4612b172ae50265e",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0008.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0008.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/2f6680fb4612b172ae50265e.jpg",
+    "width": 965,
+    "height": 965,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "74a68f18826eeec7913074e0",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 3415559184107876722,
+      "geometry": {
+        "angle": 9.05560587610783,
+        "scale": 0.8316450401137101,
+        "shift": [
+          3.281118751376394,
+          -23.075790800387885
+        ],
+        "matrix": [
+          [
+            0.8212794620315987,
+            0.13089506480697563,
+            26.356909551764257
+          ],
+          [
+            -0.13089506480697563,
+            0.8212794620315987,
+            126.31373753873146
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 10.118800317301854,
+        "contrast": 0.06851998999142742,
+        "gamma": 0.020810903511317383,
+        "saturation": 0.03582936966687403,
+        "temperature": 6.496349053752892,
+        "gradient": 0.061805993587735905
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "b074632cccefcabb8c7f399ca1f0fd62a9a56cc0863a123a742d9c9bb9c41bb1",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 227733
+  },
+  {
+    "image_id": "430013c2f51fdb0af0a4e96c",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0008.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0008.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/430013c2f51fdb0af0a4e96c.jpg",
+    "width": 965,
+    "height": 965,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "74a68f18826eeec7913074e0",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 4827880528598260490,
+      "geometry": {
+        "angle": 4.151534009761866,
+        "scale": 0.8528145087048362,
+        "shift": [
+          42.30757403547704,
+          -5.863198538356835
+        ],
+        "matrix": [
+          [
+            0.8505767847952675,
+            0.061739123939495134,
+            84.61514807095404
+          ],
+          [
+            -0.061739123939495134,
+            0.8505767847952675,
+            96.02263009873296
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 9.168211835672004,
+        "contrast": 0.06403777303102753,
+        "gamma": 0.03531537706797397,
+        "saturation": -0.03202833322053566,
+        "temperature": 1.168967304181903,
+        "gradient": -0.0011486647118155585
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "16ac738e40530e9308b4b594af3b5bb4c137efa14479a509b2821f7d9fc6e6a0",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 228058
+  },
+  {
+    "image_id": "0735b3a0ccce4ba431508dd5",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0015.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0015.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/0735b3a0ccce4ba431508dd5.jpg",
+    "width": 432,
+    "height": 432,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "2733b33cc718566ad4c77261",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 519518835243371428,
+      "geometry": {
+        "angle": 3.8426126200376647,
+        "scale": 0.8856063516851709,
+        "shift": [
+          -12.319517352360034,
+          -11.414685531645352
+        ],
+        "matrix": [
+          [
+            0.8836154221842685,
+            0.05934977525850918,
+            -5.329070518200751e-15
+          ],
+          [
+            -0.05934977525850918,
+            0.8836154221842685,
+            26.54393473239064
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -8.10724208235606,
+        "contrast": -0.02352503241926167,
+        "gamma": 0.032561841131187624,
+        "saturation": 0.023191333953370197,
+        "temperature": -4.81354763100424,
+        "gradient": -0.024794831746408813
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "4db87c257982f9d87df279f70c563c9265eba85ed72d9f559678ec3dc2309ca7",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 54491
+  },
+  {
+    "image_id": "4e6ee8be407f06cfd9c0fb33",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0015.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0015.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/4e6ee8be407f06cfd9c0fb33.jpg",
+    "width": 432,
+    "height": 432,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "2733b33cc718566ad4c77261",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 5651710486220048079,
+      "geometry": {
+        "angle": 1.6061186613248637,
+        "scale": 0.8900275514149111,
+        "shift": [
+          18.441232974953188,
+          5.681526370449882
+        ],
+        "matrix": [
+          [
+            0.8896778841250857,
+            0.024946037287168085,
+            36.88246594990636
+          ],
+          [
+            -0.024946037287168085,
+            0.8896778841250857,
+            34.899447453459665
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -1.0891537213418019,
+        "contrast": -0.0884297124157867,
+        "gamma": 0.01647166269094702,
+        "saturation": 0.07307630842246456,
+        "temperature": -0.7890899957461608,
+        "gradient": -0.05154810149443005
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "52fc867c3110a1cea8ddf34014214be93d6b044a6c6b327cecb0c90c73cd3fef",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 53160
+  },
+  {
+    "image_id": "2d69a77a6aba8d211591e1a7",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0022.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0022.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/2d69a77a6aba8d211591e1a7.jpg",
+    "width": 1264,
+    "height": 1264,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "fb7a45e9872b098da68c81d7",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 3272330748479835425,
+      "geometry": {
+        "angle": -9.666253017907504,
+        "scale": 0.797359097289973,
+        "shift": [
+          31.580669639891212,
+          -50.60916276270694
+        ],
+        "matrix": [
+          [
+            0.7860386215403701,
+            -0.13388358927813163,
+            251.4186892501565
+          ],
+          [
+            0.13388358927813163,
+            0.7860386215403701,
+            -7.105427357601002e-15
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 5.406432730108456,
+        "contrast": -0.06660250525833104,
+        "gamma": -0.08626177861325923,
+        "saturation": -0.014494652887709597,
+        "temperature": 4.935001073596368,
+        "gradient": -0.06249729850349976
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "6be9c51160866b51855ca8e8476585d1031de82a3844dc87d0c2e3e76a9eff8b",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 327675
+  },
+  {
+    "image_id": "30599b41047b779b64e4d859",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0022.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0022.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/30599b41047b779b64e4d859.jpg",
+    "width": 1264,
+    "height": 1264,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "fb7a45e9872b098da68c81d7",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 3483986490298169243,
+      "geometry": {
+        "angle": 3.2763212490819065,
+        "scale": 0.8612964792140245,
+        "shift": [
+          11.816982278010393,
+          -57.44055993804016
+        ],
+        "matrix": [
+          [
+            0.8598887081785308,
+            0.04922432989419048,
+            69.25754221605054
+          ],
+          [
+            -0.04922432989419048,
+            0.8598887081785308,
+            62.219552986256765
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -1.6877762970823618,
+        "contrast": -0.10140199503694386,
+        "gamma": 0.05039880210716824,
+        "saturation": 0.07734780292628922,
+        "temperature": 4.3897665638624925,
+        "gradient": -0.05044838227933107
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "5fd2daface76b14a8407526fa727c19786697c373407cb1b66a8c54e6d99258b",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 339634
+  },
+  {
+    "image_id": "0b464899b2854a0ca8612a1d",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0029.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0029.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/0b464899b2854a0ca8612a1d.jpg",
+    "width": 685,
+    "height": 685,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "67bbe956e0b80c62c6f0b55d",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 812416607749229068,
+      "geometry": {
+        "angle": 6.0707048408250515,
+        "scale": 0.823927981841257,
+        "shift": [
+          32.04342376831584,
+          -16.118034449260634
+        ],
+        "matrix": [
+          [
+            0.8193075145544416,
+            0.08713504378624196,
+            64.08684753663172
+          ],
+          [
+            -0.08713504378624196,
+            0.8193075145544416,
+            75.61289431263098
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -0.6978447230706752,
+        "contrast": 0.07307068771227498,
+        "gamma": -0.005713650910006057,
+        "saturation": 0.004803449237243226,
+        "temperature": 4.3635988358589195,
+        "gradient": -0.00047396332566039534
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "c1e7849e862a2c2471376a41292f5e129dc2f900483b2edec40b59286b038213",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 113690
+  },
+  {
+    "image_id": "d76b9b8e8b12a9eaef13bc7e",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0029.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0029.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/d76b9b8e8b12a9eaef13bc7e.jpg",
+    "width": 685,
+    "height": 685,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "67bbe956e0b80c62c6f0b55d",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 15522671577183463914,
+      "geometry": {
+        "angle": 8.00413085205377,
+        "scale": 0.8257612300398814,
+        "shift": [
+          16.814050698926273,
+          -23.050456539485186
+        ],
+        "matrix": [
+          [
+            0.8177166907338632,
+            0.1149827062311436,
+            39.86450723841144
+          ],
+          [
+            -0.1149827062311436,
+            0.8177166907338632,
+            78.76315376833335
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -4.806422931369985,
+        "contrast": 0.04887706189723501,
+        "gamma": 0.0717228441102527,
+        "saturation": 0.05369060121757106,
+        "temperature": 2.1484185630443875,
+        "gradient": 0.015079819011997397
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "a3af796645f15d084496c76c5e95fcb123ebd6e66f0df7ca20ef09016f715ee8",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 113378
+  },
+  {
+    "image_id": "bc1eed910569215babef051b",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0036.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0036.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/bc1eed910569215babef051b.jpg",
+    "width": 2056,
+    "height": 2056,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "a18d9ea546a39199ce779a43",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 13555533135548588379,
+      "geometry": {
+        "angle": -1.7715457356241266,
+        "scale": 0.8968617744918428,
+        "shift": [
+          -70.61106409059052,
+          -77.96451451735736
+        ],
+        "matrix": [
+          [
+            0.8964331071555378,
+            -0.02772592541512626,
+            64.3579530802664
+          ],
+          [
+            0.02772592541512626,
+            0.8964331071555378,
+            -2.842170943040401e-14
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 2.6809924610886053,
+        "contrast": 0.09068219718061096,
+        "gamma": 0.09690592663787492,
+        "saturation": 0.038128095014539176,
+        "temperature": -0.45481908803572146,
+        "gradient": -0.05297513803764604
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "c0c5c44c0a5fc6f230cd57df8f1c0a9c3cfdd3f06ca90038e50d272e4f641d23",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 975020
+  },
+  {
+    "image_id": "96edcbd69a5871c9e43650fe",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0036.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0036.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/96edcbd69a5871c9e43650fe.jpg",
+    "width": 2056,
+    "height": 2056,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "a18d9ea546a39199ce779a43",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 10875572797742543305,
+      "geometry": {
+        "angle": 0.49035511984223135,
+        "scale": 0.9483109067706814,
+        "shift": [
+          -32.729131124119014,
+          -23.696108151269648
+        ],
+        "matrix": [
+          [
+            0.9482761776120029,
+            0.008115840917688256,
+            12.099873827358486
+          ],
+          [
+            -0.008115840917688256,
+            0.9482761776120029,
+            37.819065726974905
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 9.221450917780722,
+        "contrast": -0.05130010174645595,
+        "gamma": -0.00450775818924995,
+        "saturation": -0.014039108207477002,
+        "temperature": -5.8202764507387235,
+        "gradient": -0.060326342738670005
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "934b3033619e5fa7e4f77a3a359df74be961616594b981c7bde063cc949d02fb",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 1001216
+  },
+  {
+    "image_id": "44237be0f34a9d8e0a4c6f5a",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0043.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0043.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/44237be0f34a9d8e0a4c6f5a.jpg",
+    "width": 520,
+    "height": 520,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "47511081faf6386ae3905d69",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 4909904224848616846,
+      "geometry": {
+        "angle": 6.187988095747883,
+        "scale": 0.8175680129386967,
+        "shift": [
+          -4.7141375644671735,
+          25.75795564500216
+        ],
+        "matrix": [
+          [
+            0.8128045215017626,
+            0.08812641832515214,
+            21.043818080534987
+          ],
+          [
+            -0.08812641832515214,
+            0.8128045215017626,
+            97.34164881908343
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 4.83749905398507,
+        "contrast": 0.06951076819237148,
+        "gamma": -0.06408629634645899,
+        "saturation": 0.07146054390781138,
+        "temperature": -2.02266617009038,
+        "gradient": -0.01664227500597977
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "24d80b6a0b764bf88385518cdc9be595b84f1c5e7be2f9f81a97c4215bd31a16",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 61704
+  },
+  {
+    "image_id": "3322bf3ff118fa1425132ed4",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0043.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0043.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/3322bf3ff118fa1425132ed4.jpg",
+    "width": 520,
+    "height": 520,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "47511081faf6386ae3905d69",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 3684717726491277844,
+      "geometry": {
+        "angle": 5.082393144766153,
+        "scale": 0.8579031561922222,
+        "shift": [
+          10.00268245587947,
+          -18.06212847759615
+        ],
+        "matrix": [
+          [
+            0.8545301687099014,
+            0.07600010637626717,
+            28.06481093347564
+          ],
+          [
+            -0.07600010637626717,
+            0.8545301687099014,
+            39.52005531565895
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -2.1092941361498063,
+        "contrast": 0.11970833086219435,
+        "gamma": 0.003191155110968763,
+        "saturation": 0.060514878276919745,
+        "temperature": -4.713232005549209,
+        "gradient": 0.037311195700027874
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "33f9d0a6fd5d2e55888f0dce67bcad75f32c881d6a17bed8bd7862fcf394b9c9",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 65042
+  },
+  {
+    "image_id": "44ee6d605648e18577375d39",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0050.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0050.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/44ee6d605648e18577375d39.jpg",
+    "width": 368,
+    "height": 368,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "0a5180dae363cf73d7a92486",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 4967027699568140677,
+      "geometry": {
+        "angle": 2.8318367648878056,
+        "scale": 0.8894843483657229,
+        "shift": [
+          12.44890609006335,
+          6.7516660952073355
+        ],
+        "matrix": [
+          [
+            0.8883981451824252,
+            0.04394475650201301,
+            24.897812180126717
+          ],
+          [
+            -0.04394475650201301,
+            0.8883981451824252,
+            35.37224257801149
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 1.9953285897843394,
+        "contrast": 0.09833167459518463,
+        "gamma": 0.04097894234553068,
+        "saturation": 0.018541475246578176,
+        "temperature": 2.754216521877737,
+        "gradient": -0.07676970858528055
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "e6f7e82e050901ff93a7a2edea582a672a88d3898568834c25c9ef57d2cec025",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 41723
+  },
+  {
+    "image_id": "270cbefd4cbbc3884d6d78d2",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0050.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0050.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/270cbefd4cbbc3884d6d78d2.jpg",
+    "width": 368,
+    "height": 368,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "0a5180dae363cf73d7a92486",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 2813833862323094408,
+      "geometry": {
+        "angle": -8.21386213073877,
+        "scale": 0.8383899244459503,
+        "shift": [
+          -9.279324627224241,
+          6.3679195430429445
+        ],
+        "matrix": [
+          [
+            0.8297894643227675,
+            -0.11977942357275306,
+            44.07882787477311
+          ],
+          [
+            0.11977942357275306,
+            0.8297894643227675,
+            15.647244170267172
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 8.069248817499496,
+        "contrast": 0.11055140343263309,
+        "gamma": 0.09423619343018544,
+        "saturation": 0.02127677700191999,
+        "temperature": 5.030455796095405,
+        "gradient": -0.0702592342883597
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "fec8fd0e8649bf13686f11d205c99eff6edd6896c137d86798be84fa4851deb6",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 40677
+  },
+  {
+    "image_id": "12d4427c734758fb83a39313",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0057.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0057.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/12d4427c734758fb83a39313.jpg",
+    "width": 558,
+    "height": 558,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "a775aa5822e8904df85d311c",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 1356782490022795515,
+      "geometry": {
+        "angle": 1.0175237290249903,
+        "scale": 0.9127305315134133,
+        "shift": [
+          -19.866178195115847,
+          10.07600050784321
+        ],
+        "matrix": [
+          [
+            0.912586603611248,
+            0.01620845662131177,
+            -2.1316282072803006e-14
+          ],
+          [
+            -0.01620845662131177,
+            0.912586603611248,
+            38.986497497651
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -3.1280380957659357,
+        "contrast": -0.10752768066522021,
+        "gamma": 0.020692917335066813,
+        "saturation": -0.037375190562654856,
+        "temperature": -0.566115584110416,
+        "gradient": -0.03094814064654628
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "87a194b6534912a56a7e014f9b0eded70127c813f4e675d1b0fe929c7222315c",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 78544
+  },
+  {
+    "image_id": "24c5c04414fc4bb78a8cd3cf",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0057.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0057.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/24c5c04414fc4bb78a8cd3cf.jpg",
+    "width": 558,
+    "height": 558,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "a775aa5822e8904df85d311c",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 2649735354419792823,
+      "geometry": {
+        "angle": 8.30988409492753,
+        "scale": 0.8477326003761674,
+        "shift": [
+          -10.782704604463383,
+          -0.34407085355188605
+        ],
+        "matrix": [
+          [
+            0.8388321468346023,
+            0.12252016641104868,
+            0.0
+          ],
+          [
+            -0.12252016641104868,
+            0.8388321468346023,
+            78.80488660827668
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -8.102445570004356,
+        "contrast": -0.08404025470643788,
+        "gamma": 0.04967673165415823,
+        "saturation": 0.06615565394500363,
+        "temperature": 3.4427665734560495,
+        "gradient": -0.020266407489743267
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "eece29289428033e561b426b5363327c4bd9247b106fbb6c826b4de0a1072c65",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 76651
+  },
+  {
+    "image_id": "e74ab45db837d5aee67a6694",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0064.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0064.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/e74ab45db837d5aee67a6694.jpg",
+    "width": 582,
+    "height": 582,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "30d35d01eab127c4f62bb7c4",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 16666331685653566894,
+      "geometry": {
+        "angle": -8.727259066617137,
+        "scale": 0.7938412813928887,
+        "shift": [
+          -27.615772114012533,
+          -2.3478805897120685
+        ],
+        "matrix": [
+          [
+            0.7846500370180948,
+            -0.12045040245265257,
+            70.10213422744378
+          ],
+          [
+            0.12045040245265257,
+            0.7846500370180948,
+            25.267891524300452
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 2.4088122924310227,
+        "contrast": 0.10606615918305165,
+        "gamma": 0.007672821941369451,
+        "saturation": -0.013702613649360595,
+        "temperature": -3.809349608812545,
+        "gradient": -0.03487395588919169
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "0c7b09ea53624db5aecfe56fca2f3c2887ba827821682e64368f5eb7b3005526",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 88630
+  },
+  {
+    "image_id": "f660ca83ff62bf9512246868",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0064.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0064.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/f660ca83ff62bf9512246868.jpg",
+    "width": 582,
+    "height": 582,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "30d35d01eab127c4f62bb7c4",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 17753412399368683413,
+      "geometry": {
+        "angle": -9.9445083592367,
+        "scale": 0.7968247186711687,
+        "shift": [
+          -14.320586315150459,
+          -22.564172401274547
+        ],
+        "matrix": [
+          [
+            0.7848528029118217,
+            -0.13760708574359215,
+            88.33090998889473
+          ],
+          [
+            0.13760708574359215,
+            0.7848528029118217,
+            2.1316282072803006e-14
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 2.410399177622068,
+        "contrast": 0.04243888045289973,
+        "gamma": -0.00578992168417973,
+        "saturation": -0.006537206162882767,
+        "temperature": -6.679957119041209,
+        "gradient": -0.05123528614248619
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "9f96e7c06cf5c5b5e177c2c5deb2a5e1b8b2ab092f2a217bae26cd0f61f4fdc9",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 87986
+  },
+  {
+    "image_id": "701b84d9c16c96e20834ee8b",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0071.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0071.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/701b84d9c16c96e20834ee8b.jpg",
+    "width": 598,
+    "height": 598,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "9f7df5977e23e6a0c6ae54d9",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 8078196427407005410,
+      "geometry": {
+        "angle": -0.9956676200551264,
+        "scale": 0.9524306683304242,
+        "shift": [
+          -5.937295696443904,
+          -9.317718056648262
+        ],
+        "matrix": [
+          [
+            0.9522868626805427,
+            -0.0165502006751485,
+            13.277442363943216
+          ],
+          [
+            0.0165502006751485,
+            0.9522868626805427,
+            5.5067062021407764e-14
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -1.7724451107502368,
+        "contrast": -0.09184806486066055,
+        "gamma": 0.06535271218217373,
+        "saturation": 0.0496465877715163,
+        "temperature": 3.1430895384127737,
+        "gradient": -0.06059802269124855
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "53514b7de4b3422064ceb0e79b4c6dc5685c346693505bf1aa9cff09bbc6a176",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 99495
+  },
+  {
+    "image_id": "5d3ec7aa0021d9da1852dceb",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0071.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0071.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/5d3ec7aa0021d9da1852dceb.jpg",
+    "width": 598,
+    "height": 598,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "9f7df5977e23e6a0c6ae54d9",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 6719027227043944922,
+      "geometry": {
+        "angle": 0.9481163217948474,
+        "scale": 0.9333689583377109,
+        "shift": [
+          15.342998827844053,
+          -0.31916116742396095
+        ],
+        "matrix": [
+          [
+            0.9332411699388845,
+            0.015444452710466567,
+            30.68599765568808
+          ],
+          [
+            -0.015444452710466567,
+            0.9332411699388845,
+            24.259620381279074
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 11.057090202374162,
+        "contrast": -0.0018742797859947896,
+        "gamma": 0.014900187606076296,
+        "saturation": 0.059503204878931445,
+        "temperature": 4.44747681401183,
+        "gradient": -0.026618278527631156
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "272591b5bb3c7e1690a38c1ce907ee66105bec727fdef137d469944966b5c609",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 99788
+  },
+  {
+    "image_id": "95233be61c66886417b44be4",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0078.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0078.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/95233be61c66886417b44be4.jpg",
+    "width": 756,
+    "height": 756,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "3726ee1b14a76e096c9ecd1c",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 10746498995341133924,
+      "geometry": {
+        "angle": 6.997291880962006,
+        "scale": 0.812279194192204,
+        "shift": [
+          7.94329592618985,
+          35.84079140199729
+        ],
+        "matrix": [
+          [
+            0.8062292662656619,
+            0.09895382526344576,
+            43.78408732818714
+          ],
+          [
+            -0.09895382526344576,
+            0.8062292662656619,
+            146.49067470315958
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -3.6345270875365525,
+        "contrast": -0.11540349579163624,
+        "gamma": -0.013570275399052673,
+        "saturation": -0.056844667120544465,
+        "temperature": -4.343686342772626,
+        "gradient": -0.036923990138569035
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "180d174814d4a71fd085fcc54618db147b2b4c23e70df1a8c564dd15e89b7571",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 138257
+  },
+  {
+    "image_id": "707cbc4ae8b7e9ad0dbc0831",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/bridge/bridge_0078.jpg",
+    "original_path": "datasets/dataset_v4/train/bridge/bridge_0078.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/707cbc4ae8b7e9ad0dbc0831.jpg",
+    "width": 756,
+    "height": 756,
+    "original_class": "bridge",
+    "unified_class": "solder_bridge",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "3726ee1b14a76e096c9ecd1c",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 8105560459278018989,
+      "geometry": {
+        "angle": -8.693347748553009,
+        "scale": 0.797542584365364,
+        "shift": [
+          -34.42620534787709,
+          -13.844859831378448
+        ],
+        "matrix": [
+          [
+            0.7883799701956894,
+            -0.12054541248188438,
+            91.13233183630463
+          ],
+          [
+            0.12054541248188438,
+            0.7883799701956894,
+            20.581345516498658
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -4.895518354712098,
+        "contrast": 0.11494762488668864,
+        "gamma": 0.03932375787775838,
+        "saturation": 0.07699156391726415,
+        "temperature": -0.26545198641776224,
+        "gradient": -0.04908666769440981
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "92893495b5282773ce9a1f8b418ff53daa6e0595a8a02d92c869d0720ddf4335",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 148075
+  },
+  {
+    "image_id": "30dbf03ea6d6cd261f859ea0",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0001.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0001.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/30dbf03ea6d6cd261f859ea0.jpg",
+    "width": 211,
+    "height": 211,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "2405ccaf200dfcad72e444cb",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 3520671685597908262,
+      "geometry": {
+        "angle": 7.754157763225802,
+        "scale": 0.8487090985804737,
+        "shift": [
+          -4.699093247196637,
+          -2.532618638057484
+        ],
+        "matrix": [
+          [
+            0.8409485951743889,
+            0.11451023660573768,
+            7.993605777301127e-15
+          ],
+          [
+            -0.11451023660573768,
+            0.8409485951743889,
+            26.32813453294981
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -6.547667166779273,
+        "contrast": 0.09873457015530021,
+        "gamma": -0.09677806043066109,
+        "saturation": 0.06419269225963832,
+        "temperature": -5.492655405846167,
+        "gradient": 0.045466842042701974
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "64950d5e347835a859edd86ff71111e476ae4f32a4f297b36d3de32b3dc821c3",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 18764
+  },
+  {
+    "image_id": "12b335d3aaf566527f5e2e55",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0001.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0001.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/12b335d3aaf566527f5e2e55.jpg",
+    "width": 211,
+    "height": 211,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "2405ccaf200dfcad72e444cb",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 1347479896736491090,
+      "geometry": {
+        "angle": 1.2491492736055,
+        "scale": 0.9320844910951895,
+        "shift": [
+          3.77668888084144,
+          -0.47163548000277467
+        ],
+        "matrix": [
+          [
+            0.9318629820329526,
+            0.020319479738211247,
+            8.821439163983655
+          ],
+          [
+            -0.020319479738211247,
+            0.9318629820329526,
+            8.860525027902014
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 0.9603215610841751,
+        "contrast": -0.08314659464365601,
+        "gamma": 0.06296442279946238,
+        "saturation": 0.02042962708972458,
+        "temperature": -0.12351651874794722,
+        "gradient": 0.010588584395798323
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "17ce4f5bb7beb5da3e172013ac317749a8b8357ab2f6d131ed3d070f9768bb21",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 18887
+  },
+  {
+    "image_id": "89356c355a6e3dbb8f0699ce",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0010.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0010.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/89356c355a6e3dbb8f0699ce.jpg",
+    "width": 907,
+    "height": 907,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "af0580efcdec5b277e63ed58",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 9886927533368032699,
+      "geometry": {
+        "angle": -6.01998338038674,
+        "scale": 0.8418185953155273,
+        "shift": [
+          11.985676354035254,
+          33.802855943768336
+        ],
+        "matrix": [
+          [
+            0.8371762838715204,
+            -0.08828599629657578,
+            125.86393093879785
+          ],
+          [
+            0.08828599629657578,
+            0.8371762838715204,
+            67.6057118875367
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 9.20910853174102,
+        "contrast": 0.038046462092684946,
+        "gamma": 0.06711076749441217,
+        "saturation": 0.021363706273780828,
+        "temperature": 0.10423312153292397,
+        "gradient": 0.050912198832488584
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "37dcef6fa332e8393abc0170448aaf3e5327ef912aca541e71c9bb912e0ecdef",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 213075
+  },
+  {
+    "image_id": "5230596ab47e1e8530334f37",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0010.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0010.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/5230596ab47e1e8530334f37.jpg",
+    "width": 907,
+    "height": 907,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "af0580efcdec5b277e63ed58",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 5922331824821771909,
+      "geometry": {
+        "angle": 4.802415985988128,
+        "scale": 0.8482619511857108,
+        "shift": [
+          -37.95778806737468,
+          30.76926506762948
+        ],
+        "matrix": [
+          [
+            0.8452839833400391,
+            0.07101637373300462,
+            0.0
+          ],
+          [
+            -0.07101637373300462,
+            0.8452839833400391,
+            133.13890411083935
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -9.453712796832257,
+        "contrast": -0.11904561210930457,
+        "gamma": -0.05652779708096776,
+        "saturation": 0.05890261442295176,
+        "temperature": 3.533150463771806,
+        "gradient": -0.049586672405041304
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "c893936c16f241d8b666a3da9777ed8a430f1ae3e0f4551ae571ed59a764ebed",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 204068
+  },
+  {
+    "image_id": "445c6d58c8e08e857b8499be",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0019.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0019.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/445c6d58c8e08e857b8499be.jpg",
+    "width": 660,
+    "height": 660,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "b3476d9304c43bf9adc20a48",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 4925932320531189381,
+      "geometry": {
+        "angle": 8.238525255943106,
+        "scale": 0.8370520754366296,
+        "shift": [
+          17.041636644349357,
+          9.696601028931461
+        ],
+        "matrix": [
+          [
+            0.8284137855203897,
+            0.11994489131491538,
+            34.08327328869869
+          ],
+          [
+            -0.11994489131491538,
+            0.8284137855203897,
+            105.90186594112495
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -0.29288105074411064,
+        "contrast": -0.10630002707826841,
+        "gamma": -0.09794486933905162,
+        "saturation": -0.07095190283402104,
+        "temperature": 0.40002336405358285,
+        "gradient": -0.01705444700515804
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "7980acd1ec6d64a555453051f9ed95fcb230c3dd489a051a03bf1f09e03268ff",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 94017
+  },
+  {
+    "image_id": "cdecbcda391d1bb450f13a58",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0019.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0019.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/cdecbcda391d1bb450f13a58.jpg",
+    "width": 660,
+    "height": 660,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "b3476d9304c43bf9adc20a48",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 14838442517726043060,
+      "geometry": {
+        "angle": -0.5420337154466175,
+        "scale": 0.9317937158674164,
+        "shift": [
+          2.4416573754638655,
+          19.61291925282676
+        ],
+        "matrix": [
+          [
+            0.931752019916747,
+            -0.008814891438323338,
+            27.872404977584036
+          ],
+          [
+            0.008814891438323338,
+            0.931752019916747,
+            39.22583850565353
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 3.5470202267431006,
+        "contrast": -0.016812900512344922,
+        "gamma": 0.07830833290049882,
+        "saturation": 0.023824795764358267,
+        "temperature": -5.478760499662427,
+        "gradient": -0.033323402046697606
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "38610624f60302bd12d271a10b70b949600b98950d70cc582e6be3a1890f9b15",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 103314
+  },
+  {
+    "image_id": "49718d84377b46d9e37efb57",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0030.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0030.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/49718d84377b46d9e37efb57.jpg",
+    "width": 343,
+    "height": 343,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "5942e7875f1e96c47ba91917",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 5292166636143068889,
+      "geometry": {
+        "angle": 1.393475101751383,
+        "scale": 0.9165578728120152,
+        "shift": [
+          -10.534220641910544,
+          4.133292729347159
+        ],
+        "matrix": [
+          [
+            0.9162868151730759,
+            0.022289157760390393,
+            -7.105427357601002e-15
+          ],
+          [
+            -0.022289157760390393,
+            0.9162868151730759,
+            22.3126944830716
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 0.26980123241473564,
+        "contrast": 0.08555329695378383,
+        "gamma": -0.014680184211534303,
+        "saturation": -0.05424712790593303,
+        "temperature": -2.3545989589807768,
+        "gradient": 0.06541649722336233
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "a3938edeb898600ac5b5a0938d02451087ca7f1d4c651ef45043f39baa2401e6",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 37530
+  },
+  {
+    "image_id": "1bf4f460e39680632b8f4a22",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0030.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0030.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/1bf4f460e39680632b8f4a22.jpg",
+    "width": 343,
+    "height": 343,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "5942e7875f1e96c47ba91917",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 2014503630313783395,
+      "geometry": {
+        "angle": 2.2510114193287283,
+        "scale": 0.9520245569121861,
+        "shift": [
+          1.8240487439103652,
+          1.9408617287139371
+        ],
+        "matrix": [
+          [
+            0.9512899205437172,
+            0.03739310144628902,
+            3.7649104726242997
+          ],
+          [
+            -0.03739310144628902,
+            0.9512899205437172,
+            16.707557253505005
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -10.10408166666119,
+        "contrast": 0.012791876164465227,
+        "gamma": -0.044394997492073096,
+        "saturation": -0.05251083315118171,
+        "temperature": 4.394217946565794,
+        "gradient": 0.03215688666798651
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "a717fbe96a586db2cff6696b6a593912674ecdaf62afb18f24b32d6481db3445",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 38365
+  },
+  {
+    "image_id": "e4c7f84b8dd3755ad6b14a7a",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0039.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0039.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/e4c7f84b8dd3755ad6b14a7a.jpg",
+    "width": 282,
+    "height": 282,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "ae5e8a32f5366758d8604807",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 16485417964398671194,
+      "geometry": {
+        "angle": -1.1029492482507859,
+        "scale": 0.8909139226263919,
+        "shift": [
+          -12.986385432098674,
+          8.641026224269805
+        ],
+        "matrix": [
+          [
+            0.8907488564345019,
+            -0.017149119224372875,
+            4.836051621273141
+          ],
+          [
+            0.017149119224372875,
+            0.8907488564345019,
+            21.627411656368466
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -9.227542040017005,
+        "contrast": 0.09699569762142951,
+        "gamma": 0.06030892320681744,
+        "saturation": -0.07178768761706578,
+        "temperature": 4.339817868352043,
+        "gradient": 0.012405902608918176
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "35763b9db56b0e25c8b3731118b096299ba422af94babf34b59c1b6237e19073",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 27615
+  },
+  {
+    "image_id": "8da8386eea2c163f5a8b6dc0",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0039.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0039.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/8da8386eea2c163f5a8b6dc0.jpg",
+    "width": 282,
+    "height": 282,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "ae5e8a32f5366758d8604807",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 10207470604461545023,
+      "geometry": {
+        "angle": -6.728953262430801,
+        "scale": 0.8365564006875851,
+        "shift": [
+          -0.6972940247066083,
+          -10.03703903571135
+        ],
+        "matrix": [
+          [
+            0.8307938367480713,
+            -0.09802148923979137,
+            36.981804976625924
+          ],
+          [
+            0.09802148923979137,
+            0.8307938367480713,
+            1.5987211554602254e-14
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 1.3370963851075537,
+        "contrast": -0.04069696950296374,
+        "gamma": 0.0367294565040886,
+        "saturation": -0.017394691743418372,
+        "temperature": -4.340687361170258,
+        "gradient": -0.04108524323246055
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "120f90a9d8d3d750ebca31d6ecd0736f852ac2d6f0d4fd1ff2ecaa603b888c0a",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 25813
+  },
+  {
+    "image_id": "bcac76bc4cc9a5830f6c4bb2",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0050.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0050.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/bcac76bc4cc9a5830f6c4bb2.jpg",
+    "width": 686,
+    "height": 686,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "bf43817d8ed4bd6145fb8cf8",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 13595371926238897539,
+      "geometry": {
+        "angle": -1.6423713999400906,
+        "scale": 0.9415008568457447,
+        "shift": [
+          10.942280021470769,
+          -3.6316642398872006
+        ],
+        "matrix": [
+          [
+            0.9411140817796341,
+            -0.02698422719566981,
+            40.395739899171026
+          ],
+          [
+            0.02698422719566981,
+            0.9411140817796341,
+            7.310615781583568
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 8.589994081283855,
+        "contrast": 0.0511732971944977,
+        "gamma": 0.05111705773086378,
+        "saturation": 0.02050943916220907,
+        "temperature": -4.133973608421643,
+        "gradient": 0.016868286900899573
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "1f5f4fb86d6afda28a3e7e848ad0404e4727297fed41e2e98f47e3bb2f9c8d81",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 120690
+  },
+  {
+    "image_id": "6fc240e1510d6bd5e570741f",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0050.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0050.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/6fc240e1510d6bd5e570741f.jpg",
+    "width": 686,
+    "height": 686,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "bf43817d8ed4bd6145fb8cf8",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 8053070420163521493,
+      "geometry": {
+        "angle": -2.0261718280072056,
+        "scale": 0.8945541187924476,
+        "shift": [
+          -25.51142021406764,
+          15.324455104642729
+        ],
+        "matrix": [
+          [
+            0.8939948267447158,
+            -0.03162785484692364,
+            21.696708424989666
+          ],
+          [
+            0.03162785484692364,
+            0.8939948267447158,
+            40.835875318710414
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -4.68346993926596,
+        "contrast": 0.05692269330383698,
+        "gamma": -0.01509131731139235,
+        "saturation": 0.04848387848306841,
+        "temperature": 1.0544828410660738,
+        "gradient": -0.004568285953552478
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "af5f05723e5d3d2d629f9d73155d3f771707ff0ba7194fdd2d0611405849b31b",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 116527
+  },
+  {
+    "image_id": "858ad20690340153d7e22f49",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0059.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0059.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/858ad20690340153d7e22f49.jpg",
+    "width": 1244,
+    "height": 1244,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "80cfd27a3df67989063c5996",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 9622734479461450067,
+      "geometry": {
+        "angle": -4.51205082953801,
+        "scale": 0.8384861641465574,
+        "shift": [
+          -31.75576798800195,
+          -61.049167503109274
+        ],
+        "matrix": [
+          [
+            0.8358875359128097,
+            -0.06596267710469954,
+            111.35096983335352
+          ],
+          [
+            0.06596267710469954,
+            0.8358875359128097,
+            -3.552713678800501e-14
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 1.5365238840004594,
+        "contrast": 0.03920517157786449,
+        "gamma": 0.05471994385624873,
+        "saturation": 0.00466460398330433,
+        "temperature": 3.992659769378349,
+        "gradient": 0.029576986503762226
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "1bb3dc0b2e07d397284bff962ea1dd5fe4268383e0de872565e8a713ddc63ca5",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 383310
+  },
+  {
+    "image_id": "e34c41f07d676ed9ebf6b5a0",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0059.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0059.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/e34c41f07d676ed9ebf6b5a0.jpg",
+    "width": 1244,
+    "height": 1244,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "80cfd27a3df67989063c5996",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 16378538445991538393,
+      "geometry": {
+        "angle": -7.5401722406414295,
+        "scale": 0.8676924032333945,
+        "shift": [
+          -2.5312389496623955,
+          -16.141348255644306
+        ],
+        "matrix": [
+          [
+            0.8601895545129103,
+            -0.11385972481885123,
+            155.25160698063286
+          ],
+          [
+            0.11385972481885123,
+            0.8601895545129103,
+            -3.552713678800501e-15
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 11.014004575789322,
+        "contrast": -0.014141605930809473,
+        "gamma": 0.02364127950933692,
+        "saturation": 0.011990741778078864,
+        "temperature": -6.280436981264552,
+        "gradient": 0.03347848227872684
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "b13d4d0d27f209e4ca0d491b9cb60711a3da9ada93c011a1a4cd0d28f9baf45f",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 389372
+  },
+  {
+    "image_id": "9c87b04c03278d9fa23bf298",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0068.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0068.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/9c87b04c03278d9fa23bf298.jpg",
+    "width": 879,
+    "height": 879,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "919846bfede26999be333c24",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 11279177632289623455,
+      "geometry": {
+        "angle": -2.395054890973311,
+        "scale": 0.879466263793081,
+        "shift": [
+          33.86421701632393,
+          -37.159556412779374
+        ],
+        "matrix": [
+          [
+            0.8786979977710629,
+            -0.03675238581760753,
+            103.32912056278028
+          ],
+          [
+            0.03675238581760753,
+            0.8786979977710629,
+            -4.263256414560601e-14
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 4.192393872086182,
+        "contrast": 0.10692605867867241,
+        "gamma": 0.029499197058270893,
+        "saturation": -0.040559222276266155,
+        "temperature": -0.448573059358953,
+        "gradient": -0.050619321256318184
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "dd2ea5878d37fa053abd6a9e49f695aed9b4dfdbdeb285b2a90bb8fea1d88e62",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 213387
+  },
+  {
+    "image_id": "2ef82d644b1c43211f19d087",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0068.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0068.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/2ef82d644b1c43211f19d087.jpg",
+    "width": 879,
+    "height": 879,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "919846bfede26999be333c24",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 3384505028749050657,
+      "geometry": {
+        "angle": -6.748075991741032,
+        "scale": 0.8477161448479769,
+        "shift": [
+          -25.731147426355275,
+          3.693100214038081
+        ],
+        "matrix": [
+          [
+            0.8418435093088833,
+            -0.09961008016471107,
+            87.55726046478102
+          ],
+          [
+            0.09961008016471107,
+            0.8418435093088833,
+            29.42424764039336
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -8.856979442566686,
+        "contrast": -0.07179762624261615,
+        "gamma": -0.04741270638125364,
+        "saturation": -0.049929235085298895,
+        "temperature": -4.232253910289361,
+        "gradient": 0.009725150191654028
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "37d2035c7f69fe804b4acb5067e594edbe28001841920851f648f369bba7d1d7",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 198495
+  },
+  {
+    "image_id": "ec57160c58594628f695a32b",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0079.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0079.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/ec57160c58594628f695a32b.jpg",
+    "width": 542,
+    "height": 542,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "df26464a4dbecdab7ee53c89",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 17030104758202484264,
+      "geometry": {
+        "angle": -6.0642277597175624,
+        "scale": 0.8657846778771608,
+        "shift": [
+          11.745518497764905,
+          12.898480731155816
+        ],
+        "matrix": [
+          [
+            0.8609398295878491,
+            -0.09146430055548725,
+            74.21765012999484
+          ],
+          [
+            0.09146430055548725,
+            0.8609398295878491,
+            25.796961462311664
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 10.278978270506922,
+        "contrast": 0.047441753595985736,
+        "gamma": -0.04653805341790647,
+        "saturation": -0.07539444916737857,
+        "temperature": 0.9072024062517574,
+        "gradient": -0.04773289126029958
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "0d516e33e4616b2ec4961f56e6191531db52b107b8f66e5a86e1c07b7f290d50",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 74091
+  },
+  {
+    "image_id": "e7581ff6302b4612578a0ead",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0079.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0079.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/e7581ff6302b4612578a0ead.jpg",
+    "width": 542,
+    "height": 542,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "df26464a4dbecdab7ee53c89",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 16670109162942449170,
+      "geometry": {
+        "angle": -3.9230927078426543,
+        "scale": 0.8606494617967344,
+        "shift": [
+          -22.35311807659061,
+          -21.59434282849968
+        ],
+        "matrix": [
+          [
+            0.8586327747772958,
+            -0.058883394681779395,
+            31.914799917524434
+          ],
+          [
+            0.058883394681779395,
+            0.8586327747772958,
+            0.7587752480909309
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 2.4560092260330375,
+        "contrast": 0.036766619040645376,
+        "gamma": -0.0957904184804028,
+        "saturation": -0.039620814900372336,
+        "temperature": -6.704164383165827,
+        "gradient": 0.025495508375583467
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "6835da21c36e4f58c9b8a10a6dbef2f30c0a06547f9a2b61b767129be6259169",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 73616
+  },
+  {
+    "image_id": "722755a12a98ca7ccb4cd962",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0088.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0088.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/722755a12a98ca7ccb4cd962.jpg",
+    "width": 677,
+    "height": 677,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "ac5d63303e7e1aab277041c5",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 8225637395108252284,
+      "geometry": {
+        "angle": 3.1709039166386344,
+        "scale": 0.9292089787946723,
+        "shift": [
+          -0.011321840511381298,
+          7.0458627838044645
+        ],
+        "matrix": [
+          [
+            0.9277863439155956,
+            0.051398699559132704,
+            7.034540943293103
+          ],
+          [
+            -0.051398699559132704,
+            0.9277863439155956,
+            48.888645169141796
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -6.462072962623655,
+        "contrast": -0.07583766526611536,
+        "gamma": 0.07942538983037145,
+        "saturation": 0.0377514657282209,
+        "temperature": 5.243882145740237,
+        "gradient": 0.0267772851114461
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "f07e7faabf76b9e12318cff5dd1e0d0226678bebe0e8a3a69c21e51fb356c00e",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 119581
+  },
+  {
+    "image_id": "b04acde4c1d771c40c9d45b5",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0088.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0088.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/b04acde4c1d771c40c9d45b5.jpg",
+    "width": 677,
+    "height": 677,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "ac5d63303e7e1aab277041c5",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 12703192081340264900,
+      "geometry": {
+        "angle": 9.960608695898905,
+        "scale": 0.8065743783327076,
+        "shift": [
+          22.364409981232598,
+          19.50614970141417
+        ],
+        "matrix": [
+          [
+            0.7944168059122664,
+            0.13951403609295487,
+            44.72881996246521
+          ],
+          [
+            -0.13951403609295487,
+            0.7944168059122664,
+            136.32156211757723
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -2.597006870680211,
+        "contrast": 0.10282864127703317,
+        "gamma": 0.018382354407784046,
+        "saturation": -0.006738922103086742,
+        "temperature": -1.8006017374735848,
+        "gradient": -0.07561498291472096
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "b415923304699d1500ad5a1bb48fc50ae7bdca42ade02098a28ca8647955289e",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 115379
+  },
+  {
+    "image_id": "ce3e46c4a1357f0d9aa4c364",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0099.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0099.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/ce3e46c4a1357f0d9aa4c364.jpg",
+    "width": 261,
+    "height": 261,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "1c208f63e1b06d50d537aea3",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 14861393630701387533,
+      "geometry": {
+        "angle": 0.2002208322128336,
+        "scale": 0.9060230671924105,
+        "shift": [
+          10.619034207844855,
+          11.851535252389004
+        ],
+        "matrix": [
+          [
+            0.906017535193616,
+            0.003166102719111869,
+            22.47056946023386
+          ],
+          [
+            -0.003166102719111869,
+            0.906017535193616,
+            24.529423314466207
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -10.87249505815734,
+        "contrast": 0.07583824670771089,
+        "gamma": -0.09907718345057158,
+        "saturation": 0.03220626459268583,
+        "temperature": -4.013274897058406,
+        "gradient": 0.05420080729730732
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "e3ee7a377a923c8fec200d0b43cc3d44e26c4ebd4fd41c59971831e2b9b4f991",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 22652
+  },
+  {
+    "image_id": "cf75f6567f93ca99d47c3291",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0099.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0099.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/cf75f6567f93ca99d47c3291.jpg",
+    "width": 261,
+    "height": 261,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "1c208f63e1b06d50d537aea3",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 14949125389494241945,
+      "geometry": {
+        "angle": 4.334704315055051,
+        "scale": 0.8950354657239675,
+        "shift": [
+          4.205741417107042,
+          5.203758352163732
+        ],
+        "matrix": [
+          [
+            0.8924752486807815,
+            0.06764920839076081,
+            9.409499769270763
+          ],
+          [
+            -0.06764920839076081,
+            0.8924752486807815,
+            28.063960094316027
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 9.476939208899232,
+        "contrast": -0.07909133929963275,
+        "gamma": 0.08187972085673542,
+        "saturation": 0.05312560024990785,
+        "temperature": 5.2509629011107375,
+        "gradient": 0.0263298813264691
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "3575e5133ad1d9d90ac5f76ea7e4d8bf87e06371520145cca095a97fae1a5dd4",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 21663
+  },
+  {
+    "image_id": "4bda78e19657612ac88bab6e",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0108.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0108.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/4bda78e19657612ac88bab6e.jpg",
+    "width": 657,
+    "height": 657,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "ca9d840bee7e534944591565",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 5465814008052801834,
+      "geometry": {
+        "angle": -5.982840184623781,
+        "scale": 0.8490556094035967,
+        "shift": [
+          -19.796480608882,
+          -22.032982694270274
+        ],
+        "matrix": [
+          [
+            0.8444309364153314,
+            -0.08849757897501795,
+            60.37941147197504
+          ],
+          [
+            0.08849757897501795,
+            0.8444309364153314,
+            -3.552713678800501e-14
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -8.68565758041995,
+        "contrast": 0.08311898940353177,
+        "gamma": 0.07443972867772478,
+        "saturation": 0.062367494778544016,
+        "temperature": 1.4543024354646654,
+        "gradient": 0.04777193169186862
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "3df581d79bc9166b6e91ff81844a0fcd19c48fafcc05422354089d26f01509fe",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 106038
+  },
+  {
+    "image_id": "f02e2a1a75d405a51f0a40b6",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/missing/missing_0108.jpg",
+    "original_path": "datasets/dataset_v4/train/missing/missing_0108.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/f02e2a1a75d405a51f0a40b6.jpg",
+    "width": 657,
+    "height": 657,
+    "original_class": "missing",
+    "unified_class": "missing_component",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "ca9d840bee7e534944591565",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 17306816711165740453,
+      "geometry": {
+        "angle": 8.785010407519898,
+        "scale": 0.8121151146905063,
+        "shift": [
+          24.105387532383705,
+          -14.990167548284122
+        ],
+        "matrix": [
+          [
+            0.8025876818138415,
+            0.12403214304952613,
+            48.21077506476743
+          ],
+          [
+            -0.12403214304952613,
+            0.8025876818138415,
+            90.60433796763826
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 6.352373343370978,
+        "contrast": 0.07834113086915567,
+        "gamma": -0.07955424009381683,
+        "saturation": -0.02773369867074596,
+        "temperature": -4.221083335454908,
+        "gradient": 0.07393862768940455
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "b1f228043dd8556434bca59e8dd91c0b20be2dcc4a05fa2de70177bca44e75b1",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 104954
+  },
+  {
+    "image_id": "4e8ec1f3281b8780fde11a19",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0001.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0001.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/4e8ec1f3281b8780fde11a19.jpg",
+    "width": 521,
+    "height": 521,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "47f15c118d39795f70807b88",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 5660675031745398656,
+      "geometry": {
+        "angle": 9.825104195079376,
+        "scale": 0.8393021856748905,
+        "shift": [
+          7.108519893766356,
+          -7.759800988988421
+        ],
+        "matrix": [
+          [
+            0.8269923305859564,
+            0.14321956580948142,
+            14.868320882754787
+          ],
+          [
+            -0.14321956580948142,
+            0.8269923305859564,
+            74.61739378673984
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 4.424140876352382,
+        "contrast": -0.014518397528621982,
+        "gamma": -0.03878119877615627,
+        "saturation": -0.07880532733832644,
+        "temperature": -2.228848180872678,
+        "gradient": 0.07767620113908434
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "0ed4c7d58d8d0974034556d7a446f2785a7166fcc9654e254fcda051ed23e580",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 78370
+  },
+  {
+    "image_id": "e9af225b5972924831b9a33f",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0001.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0001.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/e9af225b5972924831b9a33f.jpg",
+    "width": 521,
+    "height": 521,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "47f15c118d39795f70807b88",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 16838715307499622984,
+      "geometry": {
+        "angle": -7.648574338717252,
+        "scale": 0.8196517575697377,
+        "shift": [
+          -2.765569657961284,
+          -20.46167839807343
+        ],
+        "matrix": [
+          [
+            0.812359364609836,
+            -0.10909292560869206,
+            74.53352298224071
+          ],
+          [
+            0.10909292560869206,
+            0.812359364609836,
+            -3.552713678800501e-15
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -9.421374845425504,
+        "contrast": -0.012029902709970605,
+        "gamma": -0.021279121431267492,
+        "saturation": -0.02181364013437872,
+        "temperature": -4.837002174952842,
+        "gradient": 0.03018634141352232
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "5f2f428fc3a4c22bf032cca82fd1ecda7b50c4aa971118d478dbf645879599e6",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 76552
+  },
+  {
+    "image_id": "415574c70e66c73a2211303d",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0009.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0009.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/415574c70e66c73a2211303d.jpg",
+    "width": 665,
+    "height": 665,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "2001e1be6a3ce3d17af583da",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 4707797383774652218,
+      "geometry": {
+        "angle": -6.058331571757991,
+        "scale": 0.8238325911814006,
+        "shift": [
+          11.649879109262935,
+          -31.195317610942325
+        ],
+        "matrix": [
+          [
+            0.8192314547362284,
+            -0.086948041170712,
+            100.66564409872875
+          ],
+          [
+            0.086948041170712,
+            0.8192314547362284,
+            0.0
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -11.187721445491094,
+        "contrast": 0.07304463855705962,
+        "gamma": 0.05052702289780661,
+        "saturation": 0.0014504521266821002,
+        "temperature": 1.219258476196245,
+        "gradient": -0.03549501032381938
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "924b2eb5ca7613fa21658d361d016eea4666fbe93a6a9c37b2b62b857f1f8ecd",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 116977
+  },
+  {
+    "image_id": "3e4085068dc9d4cfb7d2a489",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0009.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0009.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/3e4085068dc9d4cfb7d2a489.jpg",
+    "width": 665,
+    "height": 665,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "2001e1be6a3ce3d17af583da",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 4485731492056126671,
+      "geometry": {
+        "angle": 6.707228804912379,
+        "scale": 0.8223213230229519,
+        "shift": [
+          26.548101094151583,
+          -29.014892156682517
+        ],
+        "matrix": [
+          [
+            0.8166932915017056,
+            0.09604387494436202,
+            55.56299325083412
+          ],
+          [
+            -0.09604387494436202,
+            0.8166932915017056,
+            63.869176838000755
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 8.57919366225319,
+        "contrast": -0.11137641192457838,
+        "gamma": 0.0663182864710535,
+        "saturation": 0.05700505727127296,
+        "temperature": 4.492665287678824,
+        "gradient": -0.023313423009025114
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "65e9f7740049fda5b3fb084b456e85f28f35d2b23108b3abca7e645c720d61b9",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 111242
+  },
+  {
+    "image_id": "8ff9d4f3b5a7b3c0fdf967b7",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0017.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0017.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/8ff9d4f3b5a7b3c0fdf967b7.jpg",
+    "width": 388,
+    "height": 388,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "1dfaee536c2e7e9d7b3c5f70",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 10374557359814456256,
+      "geometry": {
+        "angle": -3.982077283309236,
+        "scale": 0.8635212259541848,
+        "shift": [
+          9.320426081096569,
+          15.247766715035237
+        ],
+        "matrix": [
+          [
+            0.8614365320123751,
+            -0.059966732343113414,
+            47.8352849452598
+          ],
+          [
+            0.059966732343113414,
+            0.8614365320123751,
+            30.49553343007046
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -6.503990592827839,
+        "contrast": -0.0042721686030672,
+        "gamma": 0.024653294862810177,
+        "saturation": -0.061618172823761114,
+        "temperature": 0.45187769561859525,
+        "gradient": -0.060408540943983305
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "f03e16d31f32991da03d905f00c572469504b84242a7d7338f33f332f1fba7b1",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 48236
+  },
+  {
+    "image_id": "a655fb64d361b9f2539b6ed0",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0017.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0017.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/a655fb64d361b9f2539b6ed0.jpg",
+    "width": 388,
+    "height": 388,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "1dfaee536c2e7e9d7b3c5f70",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 11985762393778141682,
+      "geometry": {
+        "angle": 0.10689597707199283,
+        "scale": 0.9027147661169402,
+        "shift": [
+          18.54690885308862,
+          16.061921745026748
+        ],
+        "matrix": [
+          [
+            0.9027131950384506,
+            0.0016841820074843309,
+            37.09381770617724
+          ],
+          [
+            -0.0016841820074843309,
+            0.9027131950384506,
+            35.26229321701929
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -7.023999369261527,
+        "contrast": -0.006361197019333839,
+        "gamma": -0.038159241923618574,
+        "saturation": 0.061231928101271246,
+        "temperature": 5.849031809887366,
+        "gradient": -0.06219189529569262
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "9c17fd2f472a9e760ee1aa7ee5e6440d6e13232d7bdd5ebe6842e61f38dd2ca0",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 49792
+  },
+  {
+    "image_id": "8bd35226296486ce7a806a34",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0025.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0025.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/8bd35226296486ce7a806a34.jpg",
+    "width": 677,
+    "height": 677,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "97904ef9f75a5ccf1edb1df4",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 10075487115214620366,
+      "geometry": {
+        "angle": -5.767316006017746,
+        "scale": 0.8465663123022926,
+        "shift": [
+          24.591498703540033,
+          17.669965778023247
+        ],
+        "matrix": [
+          [
+            0.8422811577314164,
+            -0.08507039705871637,
+            106.77565621583105
+          ],
+          [
+            0.08507039705871637,
+            0.8422811577314164,
+            42.261464481563294
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 10.300724849457232,
+        "contrast": -0.02144641238704474,
+        "gamma": -0.03247686350697253,
+        "saturation": 0.05982082476304125,
+        "temperature": -1.1915694682706484,
+        "gradient": 0.06707398527747797
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "8ff1313d97784bae43e4eb5086efebed1212141a7cb8d0b2f515d088d337e509",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 125939
+  },
+  {
+    "image_id": "73c93cca17ad5fece9dd38db",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0025.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0025.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/73c93cca17ad5fece9dd38db.jpg",
+    "width": 677,
+    "height": 677,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "97904ef9f75a5ccf1edb1df4",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 8343266623358853100,
+      "geometry": {
+        "angle": 8.971755569606842,
+        "scale": 0.8014288013568018,
+        "shift": [
+          27.73844983035089,
+          28.229392645607653
+        ],
+        "matrix": [
+          [
+            0.7916235894549019,
+            0.1249808635861391,
+            55.967842475958534
+          ],
+          [
+            -0.1249808635861391,
+            0.7916235894549019,
+            141.07082993903146
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -5.674519144894722,
+        "contrast": -0.11180645572124792,
+        "gamma": -0.05542719086111883,
+        "saturation": 0.002036821919990703,
+        "temperature": -2.388808927746304,
+        "gradient": 0.05762607001019655
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "91f8d248ac91056d971f02a524648005643f8d747f6946a58eac9604b7dd2d31",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 118208
+  },
+  {
+    "image_id": "c9223aa4928f65fc55520d6a",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0033.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0033.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/c9223aa4928f65fc55520d6a.jpg",
+    "width": 935,
+    "height": 935,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "42607e95b4427f6cfabda05e",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 14493211029339596284,
+      "geometry": {
+        "angle": -6.371039792015267,
+        "scale": 0.8444446641780644,
+        "shift": [
+          31.353048796776324,
+          -13.103871793399392
+        ],
+        "matrix": [
+          [
+            0.839229487336898,
+            -0.09370516764325953,
+            150.32042934000037
+          ],
+          [
+            0.09370516764325953,
+            0.839229487336898,
+            18.249177003376992
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 1.8309351739931365,
+        "contrast": -0.0885286718561607,
+        "gamma": 0.02021900725994033,
+        "saturation": 0.062407780033659474,
+        "temperature": -0.6029747929665277,
+        "gradient": -0.026418913583433665
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "a2a2edad509617cbba910b1608c48acacf9d34bf3bf37e717ebe3006a461a455",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 227359
+  },
+  {
+    "image_id": "eab0c9e4f15f5b6a33a30567",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0033.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0033.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/eab0c9e4f15f5b6a33a30567.jpg",
+    "width": 935,
+    "height": 935,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "42607e95b4427f6cfabda05e",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 16911238585915497322,
+      "geometry": {
+        "angle": 1.1451338692575845,
+        "scale": 0.8947210692481992,
+        "shift": [
+          29.050730963729013,
+          40.9420611031258
+        ],
+        "matrix": [
+          [
+            0.8945423750439659,
+            0.017881023665925432,
+            69.99279206685479
+          ],
+          [
+            -0.017881023665925432,
+            0.8945423750439659,
+            98.60287933389188
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -0.525861418007791,
+        "contrast": -0.09618258549287671,
+        "gamma": 0.06849601790299517,
+        "saturation": 0.00323151415603061,
+        "temperature": 1.1118844509229753,
+        "gradient": 0.027273025036974458
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "f2b40e103736e6e1bfaa98256c026f060bdbf0fa590dcc24d6cee2e3a7614568",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 235717
+  },
+  {
+    "image_id": "43e148155440d95cbe776e0f",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0043.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0043.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/43e148155440d95cbe776e0f.jpg",
+    "width": 729,
+    "height": 729,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "7fd1338b18a3bc9b9ccaf421",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 4891269926746118492,
+      "geometry": {
+        "angle": -2.5086107984474104,
+        "scale": 0.8975323790945183,
+        "shift": [
+          -23.343744844667025,
+          -14.696582839008562
+        ],
+        "matrix": [
+          [
+            0.8966722333208732,
+            -0.039284570946158164,
+            28.638452219749343
+          ],
+          [
+            0.039284570946158164,
+            0.8966722333208732,
+            8.64716200565851
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -3.391458470512662,
+        "contrast": -0.03936851844066955,
+        "gamma": -0.041680466579120994,
+        "saturation": 0.04130173706873565,
+        "temperature": -4.509643496216752,
+        "gradient": 0.03392749015930009
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "69d4da2079f6e2459f7e3b9ae9690e4b2d037e7edb48846a04f97e3480163226",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 131623
+  },
+  {
+    "image_id": "41eb493bfed41c0b3b161053",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0043.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0043.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/41eb493bfed41c0b3b161053.jpg",
+    "width": 729,
+    "height": 729,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "7fd1338b18a3bc9b9ccaf421",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 4749970754019531787,
+      "geometry": {
+        "angle": 2.7818660929331145,
+        "scale": 0.9316088093914024,
+        "shift": [
+          -8.848117941325695,
+          3.4170510884143552
+        ],
+        "matrix": [
+          [
+            0.930510953212016,
+            0.045214374795320804,
+            2.3092638912203256e-14
+          ],
+          [
+            -0.045214374795320804,
+            0.930510953212016,
+            45.226448255528936
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 8.780126720855002,
+        "contrast": -0.03558709118797694,
+        "gamma": 0.06940625703836198,
+        "saturation": -0.07614334389782533,
+        "temperature": 3.9560682863180556,
+        "gradient": -0.07009380962601648
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "8eef83694db1b877d8a4388524a1200ac925512b6dc3469645835d8139cdc54f",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 134774
+  },
+  {
+    "image_id": "6a5d2884158a8ef94644b925",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0051.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0051.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/6a5d2884158a8ef94644b925.jpg",
+    "width": 768,
+    "height": 768,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "776b4438a7670cb19690dd89",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 7664326688616648441,
+      "geometry": {
+        "angle": 2.502572638019341,
+        "scale": 0.9010768709563698,
+        "shift": [
+          -4.9947929563359015,
+          6.403294608673544
+        ],
+        "matrix": [
+          [
+            0.9002174797220768,
+            0.03934484178840615,
+            18.213275583638655
+          ],
+          [
+            -0.03934484178840615,
+            0.9002174797220768,
+            59.82820164214402
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -3.7844136845283973,
+        "contrast": -0.0542680450142404,
+        "gamma": 0.08779674408142393,
+        "saturation": 0.07163003518782333,
+        "temperature": -5.016047245920632,
+        "gradient": 0.040285252473841224
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "f830b3f0fa621d7cc4f5de067d57abd91cb9cc6ab55e435f27eaa48e2a93ce57",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 162143
+  },
+  {
+    "image_id": "da01b1ce1d4ed39e7f6d798a",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0051.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0051.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/da01b1ce1d4ed39e7f6d798a.jpg",
+    "width": 768,
+    "height": 768,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "776b4438a7670cb19690dd89",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 15709032474058085278,
+      "geometry": {
+        "angle": -7.635139681212147,
+        "scale": 0.8290379553450746,
+        "shift": [
+          26.174424539588255,
+          -7.483603392455489
+        ],
+        "matrix": [
+          [
+            0.8216879042825712,
+            -0.11014953181225115,
+            136.94368951098534
+          ],
+          [
+            0.11014953181225115,
+            0.8216879042825712,
+            18.690821147132727
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -9.365721430934599,
+        "contrast": -0.026492512994972836,
+        "gamma": -0.018702825571167675,
+        "saturation": 0.05574852545904542,
+        "temperature": -0.6938460711860799,
+        "gradient": 0.02454032623621394
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "7660c3773ac108dae5cbb89a1e6465921e8dc0efa71215549fcd81f4452f839c",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 156316
+  },
+  {
+    "image_id": "af8b9af1f6a016f49931bfb4",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0059.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0059.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/af8b9af1f6a016f49931bfb4.jpg",
+    "width": 729,
+    "height": 729,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "c5f2115544801397293d7786",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 12649374342415652596,
+      "geometry": {
+        "angle": -0.03887865711009297,
+        "scale": 0.9075899334631812,
+        "shift": [
+          18.86146686563618,
+          -33.45906637578182
+        ],
+        "matrix": [
+          [
+            0.9075897245158133,
+            -0.0006158547001488288,
+            52.76949131782648
+          ],
+          [
+            0.0006158547001488288,
+            0.9075897245158133,
+            -2.842170943040401e-14
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 8.035073288821998,
+        "contrast": 0.04507081859716325,
+        "gamma": 0.08915416327297421,
+        "saturation": -0.031435286482455124,
+        "temperature": -5.931397744030365,
+        "gradient": 0.032826268835096165
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "06493644b0a06a79c4590e6e1890afe7e34cab96910eb54ae70a4992d900de27",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 129482
+  },
+  {
+    "image_id": "2bc81200374e4e0442825703",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0059.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0059.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/2bc81200374e4e0442825703.jpg",
+    "width": 729,
+    "height": 729,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "c5f2115544801397293d7786",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 3154791331110211076,
+      "geometry": {
+        "angle": -5.295252174723597,
+        "scale": 0.8595470192355013,
+        "shift": [
+          23.61788195601535,
+          9.279164421651421
+        ],
+        "matrix": [
+          [
+            0.8558787726008578,
+            -0.07932594082571179,
+            105.06437477397465
+          ],
+          [
+            0.07932594082571179,
+            0.8558787726008578,
+            32.89704637766682
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 11.823154358368953,
+        "contrast": -0.04217669194141346,
+        "gamma": 0.0911211039206708,
+        "saturation": -0.05745250134878839,
+        "temperature": 1.9152031761249653,
+        "gradient": -0.046180116223338334
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "1e9d68d01accd6b26059653442199fb88081742b132c1d146366068e78ba46fa",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 124377
+  },
+  {
+    "image_id": "50b2060012162acefcfcfa70",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0067.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0067.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/50b2060012162acefcfcfa70.jpg",
+    "width": 737,
+    "height": 737,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "ce01595eef6046823dc48ea0",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 5814716666261940942,
+      "geometry": {
+        "angle": 5.002852726187744,
+        "scale": 0.8662583632686952,
+        "shift": [
+          10.991030613798106,
+          -22.662534093683053
+        ],
+        "matrix": [
+          [
+            0.8629582285220104,
+            0.07554235738387008,
+            33.65356470748114
+          ],
+          [
+            -0.07554235738387008,
+            0.8629582285220104,
+            55.674717391912225
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 6.470335348884145,
+        "contrast": -0.06899754747316489,
+        "gamma": 0.09691096649558528,
+        "saturation": 0.027977523646086258,
+        "temperature": -5.746112473813193,
+        "gradient": 0.06266744459011865
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "9fdcd7a7f64304d8ece8d401e4b02e7738bbf38e626b4797f0d23629dd4eac41",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 135311
+  },
+  {
+    "image_id": "bd4f3762c596abde6b73469a",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0067.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0067.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/bd4f3762c596abde6b73469a.jpg",
+    "width": 737,
+    "height": 737,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "ce01595eef6046823dc48ea0",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 13641182693689830366,
+      "geometry": {
+        "angle": -4.4111896339732315,
+        "scale": 0.8785865634240148,
+        "shift": [
+          12.70680224806869,
+          -20.798377563712105
+        ],
+        "matrix": [
+          [
+            0.8759839706375455,
+            -0.0675753846848097,
+            83.30823832448553
+          ],
+          [
+            0.0675753846848097,
+            0.8759839706375455,
+            0.0
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -2.474039907443462,
+        "contrast": -0.06626525310124984,
+        "gamma": 0.09173667158875234,
+        "saturation": 0.05937206717039044,
+        "temperature": -3.647188343746121,
+        "gradient": 0.04444152224670907
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "5e4f9f4c1dda35e9256b5c25d31bfcf048af9d99ffa36096ed7e12e825995962",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 136637
+  },
+  {
+    "image_id": "7ce8af9bf4068888564fcf7a",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0075.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0075.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/7ce8af9bf4068888564fcf7a.jpg",
+    "width": 1359,
+    "height": 1359,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "21fc51752352ce7dd249869e",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 9000636939648796808,
+      "geometry": {
+        "angle": 0.5861822359507247,
+        "scale": 0.9035638592559884,
+        "shift": [
+          -28.89564799466718,
+          -59.27917173875489
+        ],
+        "matrix": [
+          [
+            0.903516571891537,
+            0.00924402893443071,
+            30.383523744087768
+          ],
+          [
+            -0.00924402893443071,
+            0.903516571891537,
+            12.562635321891385
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 9.132993068816038,
+        "contrast": 0.06791408436418675,
+        "gamma": 0.05768283898357057,
+        "saturation": 0.06745171925266567,
+        "temperature": -4.487094611114562,
+        "gradient": -0.04802888392238831
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "9485a292c7402433b89c56e1347ca4d2ab7d4b91eb41258c1e45901adf28d5f7",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 353302
+  },
+  {
+    "image_id": "c152ca11a5022b4111bdad3f",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0075.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0075.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/c152ca11a5022b4111bdad3f.jpg",
+    "width": 1359,
+    "height": 1359,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "21fc51752352ce7dd249869e",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 13930418774542003009,
+      "geometry": {
+        "angle": -3.00047692026713,
+        "scale": 0.864456671219568,
+        "shift": [
+          62.160021933892764,
+          -26.12903339600892
+        ],
+        "matrix": [
+          [
+            0.8632715867775239,
+            -0.04524935224544494,
+            185.81391356934512
+          ],
+          [
+            0.04524935224544494,
+            0.8632715867775239,
+            36.030988537883744
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -4.450905366759568,
+        "contrast": 0.06663014843113432,
+        "gamma": 0.09322342209010745,
+        "saturation": 0.036355190436914014,
+        "temperature": -4.84778770604609,
+        "gradient": 0.041149145716601665
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "92338418ce006bcf54c35452db1c5b0648ad21f4b0c5a9471a4756e70844c47e",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 336751
+  },
+  {
+    "image_id": "e0dfdff06185e57842c126c0",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0085.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0085.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/e0dfdff06185e57842c126c0.jpg",
+    "width": 574,
+    "height": 574,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "2c06957082e458b5b5676d88",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 16203916207823644024,
+      "geometry": {
+        "angle": -3.7113867452663722,
+        "scale": 0.8823104138110685,
+        "shift": [
+          17.916687572324356,
+          -16.79419224808492
+        ],
+        "matrix": [
+          [
+            0.8804600091711039,
+            -0.05711250799849767,
+            68.61595473578637
+          ],
+          [
+            0.05711250799849767,
+            0.8804600091711039,
+            1.1224953242394307
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -3.5906307455413344,
+        "contrast": -0.012893611093202445,
+        "gamma": 0.037491588508129975,
+        "saturation": -0.008567982860587742,
+        "temperature": 5.148628394297807,
+        "gradient": -0.05142920826811704
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "f965b17b8c91abf183673710875e66c05d657b9bf2ca9e0074a2175ff30e47d4",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 83509
+  },
+  {
+    "image_id": "f0b3cdfe4681d32e7a81cc7b",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0085.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0085.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/f0b3cdfe4681d32e7a81cc7b.jpg",
+    "width": 574,
+    "height": 574,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "2c06957082e458b5b5676d88",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 17344433081922212654,
+      "geometry": {
+        "angle": -1.759481104321953,
+        "scale": 0.9037856052033277,
+        "shift": [
+          9.369969781015019,
+          -19.771646532980455
+        ],
+        "matrix": [
+          [
+            0.9033594917517668,
+            -0.027749753777918048,
+            45.069974982520435
+          ],
+          [
+            0.027749753777918048,
+            0.9033594917517668,
+            3.552713678800501e-15
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -1.8562932491824569,
+        "contrast": -0.0133389245776937,
+        "gamma": -0.011444055712989926,
+        "saturation": 0.032139328837015965,
+        "temperature": -2.2961670519777817,
+        "gradient": 0.024663331474241032
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "d57f3509fbcf337f5d5d63831c7e359ebcc945776a5fee0cf1542adb8df244b6",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 84740
+  },
+  {
+    "image_id": "d3c2cede244f703ed78a909e",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0093.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0093.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/d3c2cede244f703ed78a909e.jpg",
+    "width": 634,
+    "height": 634,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "c2281de0a6d4b9fc02762fff",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 15258985940971909182,
+      "geometry": {
+        "angle": -2.997552740758098,
+        "scale": 0.8963844341779589,
+        "shift": [
+          -18.375578510660926,
+          8.592560619231115
+        ],
+        "matrix": [
+          [
+            0.8951579734360258,
+            -0.04687490192466522,
+            29.71868782023778
+          ],
+          [
+            0.04687490192466522,
+            0.8951579734360258,
+            26.968139129892073
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": 2.7320230010091535,
+        "contrast": -0.016847920535546138,
+        "gamma": 0.0245644293393579,
+        "saturation": 0.05532514401996198,
+        "temperature": -2.1105114804004215,
+        "gradient": -0.06515511759894085
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "4be7607c4188b3d0d00ab2637073b9802295e723dd0481df3d254763f221f509",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 99974
+  },
+  {
+    "image_id": "ffadb92496191bb69165c1e4",
+    "source_dataset": "smt_v4",
+    "source_url": "https://github.com/lovelypoet/Uni-Graduate-Thesis-2026",
+    "source_version": "c38a8510afd4d16072d07ca1093788f30239ed71",
+    "source_image_id": "dataset_v4/train/tombstone/tombstone_0093.jpg",
+    "original_path": "datasets/dataset_v4/train/tombstone/tombstone_0093.jpg",
+    "processed_path": "data_prepared/augmented/combined_2_minority/ffadb92496191bb69165c1e4.jpg",
+    "width": 634,
+    "height": 634,
+    "original_class": "tombstone",
+    "unified_class": "tombstone",
+    "annotation_type": "class",
+    "domain": "component_roi",
+    "board_id": null,
+    "split": "train",
+    "is_augmented": true,
+    "parent_image_id": "c2281de0a6d4b9fc02762fff",
+    "augmentation_parameters": {
+      "profile": "combined",
+      "seed": 18423585217430756278,
+      "geometry": {
+        "angle": -9.926504997106544,
+        "scale": 0.7987468441034262,
+        "shift": [
+          -18.000987843924047,
+          -23.939471421857654
+        ],
+        "matrix": [
+          [
+            0.7867893533933272,
+            -0.13769180931374636,
+            93.23509068284882
+          ],
+          [
+            0.13769180931374636,
+            0.7867893533933272,
+            1.4210854715202004e-14
+          ]
+        ]
+      },
+      "lighting": {
+        "brightness": -7.781206362172547,
+        "contrast": 0.06998494658979407,
+        "gamma": -0.015639102030338317,
+        "saturation": -0.07688303216260618,
+        "temperature": 0.7006203189144316,
+        "gradient": 0.0017621638409632823
+      },
+      "camera": {
+        "noise": 2.0,
+        "blur": 0.55,
+        "jpeg_quality": 89
+      }
+    },
+    "license": "MIT (репозиторий)",
+    "checksum": "5dffa7da8d4cfd1e906c079c6263d99a8c29cfd418c0c5f4e2347a3c1dd259f0",
+    "pixel_checksum": null,
+    "dhash": null,
+    "annotation_status": "valid",
+    "annotation_path": null,
+    "objects": [],
+    "binary_anomaly": null,
+    "bytes": 94700
+  }
+]

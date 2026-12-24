@@ -1,0 +1,22 @@
+seed: 42
+max_disk_mib: 256
+geometry:
+  rotate: 10
+  translate: 0.05
+  scale: 0.10
+  min_box_px: 4
+lighting:
+  brightness: 12
+  contrast: 0.12
+  gamma: 0.10
+  saturation: 0.08
+  temperature: 7
+  gradient: 0.08
+camera:
+  noise: 2.0
+  blur: 0.55
+  jpeg_quality: 89
+minority:
+  - missing_component
+  - tombstone
+  - solder_bridge

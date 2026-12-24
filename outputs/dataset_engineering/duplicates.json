@@ -1,0 +1,121 @@
+[
+  {
+    "a": "62b26fb57fe2ae6ea7042fa4",
+    "b": "6678af924a3c17e43e816037",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "d68dbd88c8bb35f737ee5b41",
+    "b": "54ac6afac99dd630e47baf50",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "c3c0a50f6886372f93ce969b",
+    "b": "1fb53bb0b68cf41ce801982a",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "fe6afda6392d6da89e3613f8",
+    "b": "45d30356ceda108b9aa0dbb0",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "7deb55abdfde2551a10ea9af",
+    "b": "1b4a81b2e7329b70bc29dfa9",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "e83bcc4de1e126e77ee77e88",
+    "b": "236b1f1d8bd9d083041fb797",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "f871f024543e1114b0e3269c",
+    "b": "f1fb67d0f33b5f98348b8b92",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "d4dfeb21a9c8f79180d10892",
+    "b": "5bc13ed0226a098f24bbb8c3",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "7142e0afb4fd136d2e816c60",
+    "b": "c7c731d953a78cb3707f9d16",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "83a18fc09a4cecb370026da9",
+    "b": "b11767ed513a84bcf259c1d2",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "6c5b3bad2aa34838bd6b45ab",
+    "b": "97a1ce49770df1a46b31378e",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "7d60f0e7a9006ca53b826b10",
+    "b": "37e2354be10b3d48686968dc",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "c8928e48fd36f3d43f95267b",
+    "b": "c3c63e7ee3418d7765601ec5",
+    "kind": "bytes",
+    "cross_split": false,
+    "distance": 0
+  },
+  {
+    "a": "3f7815cbad437d8ec89bb10f",
+    "b": "e6ba63d4b7cea3bb0dd3d632",
+    "kind": "near",
+    "cross_split": false,
+    "distance": 4
+  },
+  {
+    "a": "8cc56bff574a074a7b6fd225",
+    "b": "af85b7502f45e0056104a5dd",
+    "kind": "near",
+    "cross_split": false,
+    "distance": 1
+  },
+  {
+    "a": "892cb2fee694d13b2cbe0189",
+    "b": "32f3a9d84d0e05af91472d98",
+    "kind": "near",
+    "cross_split": false,
+    "distance": 2
+  },
+  {
+    "a": "7704c31b81cc2165f592244a",
+    "b": "803538ef3505f5da62a91040",
+    "kind": "near",
+    "cross_split": false,
+    "distance": 0
+  }
+]

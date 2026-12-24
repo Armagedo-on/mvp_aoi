@@ -58,7 +58,7 @@ class Locator:
         self.model = YOLO(path)
         self.names = self.model.names
 
-    def locate(self, im):
+    def locate(self, im, confidence=0.2):
         import torch
 
         t = perf_counter()
@@ -67,7 +67,7 @@ class Locator:
             im,
             imgsz=1024,
             device="cpu",
-            conf=0.2,
+            conf=confidence,
             max_det=1000,
             verbose=False,
             workers=0,

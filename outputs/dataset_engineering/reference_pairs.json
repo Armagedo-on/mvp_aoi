@@ -1,0 +1,22 @@
+[
+  {
+    "reference": "32f3a9d84d0e05af91472d98",
+    "inspection": "892cb2fee694d13b2cbe0189",
+    "board_id": "nano-pair"
+  },
+  {
+    "reference": "61ace70357e0b46aad1b0026",
+    "inspection": "8d1c22485fed98691682672a",
+    "board_id": "visa-pcb1-demo"
+  },
+  {
+    "reference": "61ace70357e0b46aad1b0026",
+    "inspection": "2da6156febc6cb34a38136fc",
+    "board_id": "visa-pcb1-demo"
+  },
+  {
+    "reference": "8cc56bff574a074a7b6fd225",
+    "inspection": "af85b7502f45e0056104a5dd",
+    "board_id": "roland-pair"
+  }
+]
